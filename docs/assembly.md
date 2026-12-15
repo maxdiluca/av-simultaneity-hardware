@@ -15,7 +15,9 @@ Leave the 9 V supply and the laptop disconnected while wiring. Label the two amp
 | Barrel socket negative | Common ground |
 | Ground connection on both amplifiers | Common ground |
 
-Use a breadboard rail for common ground and a separate rail for +9 V. Put the laptop sleeve and the supply negative on the ground rail. Run separate jumper leads from each amplifier's ground and supply pins to those rails. If the module has separate labelled signal and power ground pins, connect both to common ground. Check continuity across any rail breaks. Keep the tip and ring wires on separate breadboard rows.
+Use a breadboard rail for common ground and a separate rail for +9 V. Put the laptop sleeve and the supply negative on the ground rail. Connect each amplifier's input, ground and supply pins with female-to-male leads. Push the female ends onto the amplifier pins and the male ends into the breadboard. If the module has separate labelled signal and power ground pins, connect both to common ground. Keep the tip and ring wires on separate breadboard rows.
+
+Use stripped solid-core wire from the screw terminals to the breadboard. If you need to bridge a split rail or connect two breadboard rows, use a male-to-male jumper or a short length of stripped solid-core wire. Verify continuity across any bridge with power disconnected.
 
 ## 2. Connect the speaker
 
