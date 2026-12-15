@@ -2,6 +2,10 @@
 
 Use the [parts list](parts.md) and [solderless wiring diagram](assembly.svg). The [electrical schematic](circuit.svg) shows the circuit connections and the [physical rendering](physical-render.svg) shows a possible layout. All connections use screw terminals, push-on jumper leads or the breadboard. Follow the markings on your modules and adapters for the physical pin positions.
 
+## Mount the boards
+
+Lay the breadboard flat and mount both LM386 boards and, for the USB-C build, the PD board **upright at 90° to the breadboard**. Use nonconductive edge clips or right-angle mounts on clear areas of each PCB. Leave room to reach the amplifier trims and screw terminals and to insert and remove the USB-C plug. In the USB-A build, secure the boost cable and its terminal strip to the base.
+
 ## 1. Wire the inputs and power
 
 Choose one [USB power version](usb-power.md). Leave it and the laptop disconnected while wiring. Label the two amplifier boards **Sound** and **Light**. Strip enough insulation for the screw clamps and keep exposed wire inside the terminals.

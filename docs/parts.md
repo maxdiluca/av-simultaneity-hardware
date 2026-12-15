@@ -39,6 +39,6 @@ Follow the [USB power instructions](usb-power.md) to verify output polarity and 
 
 Tools for assembly are a small flat-blade screwdriver, wire cutters and strippers, and a multimeter for checking continuity and supply polarity. For commissioning, use an oscilloscope to set peak LED current. Add a photodiode and microphone on a shared recorder to verify optical and acoustic timing.
 
-A nonconductive base or enclosure keeps the modules and breadboard fixed. Route leads through strain relief and cover the modules’ onboard power LEDs or enclose them so the red stimulus LED is the only visible light at the participant position.
+A nonconductive base or enclosure keeps the modules and breadboard fixed. Use nonconductive PCB edge clips or right-angle mounts sized to hold both LM386 boards and the USB-C PD board upright. The USB-A build needs mounting for the two amplifier boards plus strain relief for the boost cable. Route leads through strain relief and cover the modules’ onboard power LEDs or enclose them so the red stimulus LED is the only visible light at the participant position.
 
 For the optional front-panel layout, add a nonconductive plate, a holder sized for the LED body (5 mm for the specified LED), and a two-position insulated screw terminal to extend both LED leads to the breadboard.

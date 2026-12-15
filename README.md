@@ -15,7 +15,7 @@ Choose a **USB-A** build with a 5 V-to-9 V boost cable or a **USB-C** build with
 
 - [Electrical schematic](docs/circuit.svg) shows the input and power nets, speaker connection, and LED, reverse-protection diode and series resistor.
 - [Solderless wiring diagram](docs/assembly.svg) shows which terminals and breadboard groups to connect.
-- [Physical rendering](docs/physical-render.svg) illustrates the relative placement of the parts and the two USB power options. Use the wiring diagram for connections and the actual parts to determine mounting positions.
+- [Physical rendering](docs/physical-render.svg) shows the PCBs mounted upright at 90° to the breadboard and illustrates both USB power options. Use the wiring diagram for connections and the actual parts to determine mounting positions.
 
 Set **system output volume to 100%** on Windows or macOS with **both amplifier trims at minimum** and playback stopped. Then play the controlled test stimulus and adjust each output during commissioning. Keep the system volume fixed after calibration.
 
