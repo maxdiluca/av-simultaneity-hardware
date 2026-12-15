@@ -4,7 +4,7 @@ A solderless apparatus for presenting a sound and a red flash at programmable of
 
 Power the unit with a **builder-supplied USB-C Power Delivery charger or power bank that offers fixed 9 V at 1 A or more**. The USB-C board feeds both amplifiers. The 3.5 mm cable carries the stereo stimulus. [USB-C power setup](docs/usb-power.md)
 
-![Physical rendering of the speaker and red LED on the breadboard, with two LM386 modules and the USB-C PD board lying flat along its edge](docs/physical-render.svg)
+![Physical rendering of the speaker and red LED on the breadboard, with two LM386 modules and the USB-C PD board lying flat on a raised insulating bridge](docs/physical-render.svg)
 
 1. [Parts list](docs/parts.md)
 2. [Assembly instructions](docs/assembly.md)
@@ -15,7 +15,7 @@ Power the unit with a **builder-supplied USB-C Power Delivery charger or power b
 
 - [Electrical schematic](docs/circuit.svg) shows the input and power nets, speaker connection, and LED, reverse-protection diode and series resistor.
 - [Solderless wiring diagram](docs/assembly.svg) shows which terminals and breadboard groups to connect.
-- [Physical rendering](docs/physical-render.svg) shows all three PCBs flat, with their long axes perpendicular to the breadboard's long edge. The speaker and LED sit together on the breadboard. Use the actual parts to determine mounting positions.
+- [Physical rendering](docs/physical-render.svg) shows all three PCBs lying flat on a raised insulating bridge over the rear of the breadboard. The two amplifier output terminals face the exposed rows and the USB-C socket faces out. The speaker and LED sit together at the open end of the breadboard.
 
 Set **system output volume to 100%** on Windows or macOS with **both amplifier trims at minimum** and playback stopped. Then play the controlled test stimulus and adjust each output during commissioning. Keep the system volume fixed after calibration.
 

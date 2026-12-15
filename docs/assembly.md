@@ -4,7 +4,11 @@ Use the [parts list](parts.md) and [solderless wiring diagram](assembly.svg). Th
 
 ## Mount the boards
 
-Mount the breadboard, the two LM386 modules and the USB-C PD board **flat, components facing up**, on the same nonconductive base. Place the three modules side by side along one long breadboard edge with their **long axes perpendicular to that edge** and parallel to the five-hole terminal strips. Use nonconductive standoffs or adhesive mounting pads under clear areas of the PCBs. Place each module close to its wiring area and leave access to headers, trim controls and screw terminals. Face the USB-C receptacle outwards. Reserve one end of the breadboard for the speaker and nearby LED.
+Mount the 830-point breadboard flat on a nonconductive base. Support a rigid insulating bridge from the base so it overlaps the rear of the breadboard by about **15–20 mm**. Leave the front rows and the speaker and LED end exposed. Start with about **15 mm of clearance below the bridge**, measured from the breadboard surface. Before fastening the bridge, check that the jumpers can reach the holes and that the short speaker leads can reach the Sound amplifier. Adjust the clearance and relative positions to suit the parts.
+
+Mount the two LM386 modules and the USB-C PD board **flat, components facing up**, on the bridge. Use insulating standoffs or adhesive pads under clear areas of the PCBs. Place the modules side by side with their **long axes perpendicular to the breadboard's long edge** and parallel to the five-hole terminal strips. Starting near the speaker and LED end, arrange them **Sound → Light → USB-C power**.
+
+Face both amplifier **output screw terminals toward the exposed rows** and keep access to the input and power headers at the rear. Face the **USB-C receptacle outwards** so the power wires leave the opposite end toward the breadboard rails. Dry-fit the wires and the USB-C plug before fixing the modules. Support the bridge from the base so plugging in a cable places no load on the breadboard.
 
 ## 1. Wire the inputs and power
 
