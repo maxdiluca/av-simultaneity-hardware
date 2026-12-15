@@ -1,0 +1,149 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="825" viewBox="0 0 1200 825"
+     role="img" aria-labelledby="title description">
+  <title id="title">Electrical schematic for audiovisual simultaneity hardware</title>
+  <desc id="description">The 3.5 mm stereo input feeds two LM386 modules. Tip goes to the sound
+    input, ring to the light input, and sleeve to ground. The speaker connects across the sound
+    module's two output terminals. On the light module, output positive is node A. The red LED
+    anode and 1N4148 cathode connect to A. The opposite diode leads meet at node B. A 100 ohm
+    resistor connects B to node C, the light module's output negative. Measure the positive
+    B-to-C voltage peak to determine LED peak current. Choose a USB-A boost cable or a USB-C
+    Power Delivery board so each module receives the same 9 V supply and common ground. The
+    amplifiers are shown by their external connections.</desc>
+  <style>
+    text { font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; fill: #182a3c; }
+    .title { font-size: 37px; font-weight: 730; letter-spacing: -.9px; }
+    .subtitle { font-size: 17px; fill: #526576; }
+    .heading { font-size: 21px; font-weight: 710; }
+    .subheading { font-size: 18px; font-weight: 680; }
+    .label { font-size: 17px; font-weight: 640; }
+    .small { font-size: 15px; }
+    .muted { fill: #526576; }
+    .panel { fill: #f2f6fa; stroke: #dce5ed; stroke-width: 1.4; }
+    .component { fill: #fff; stroke: #a8bacb; stroke-width: 1.6; }
+    .header-rule { stroke: #e1e8ef; stroke-width: 1.2; }
+    .wire { fill: none; stroke: #263c51; stroke-width: 2.6; stroke-linecap: round; stroke-linejoin: round; }
+    .pwr { stroke: #a64824; }
+    .gnd { stroke: #506274; }
+    .left { stroke: #276e91; }
+    .right { stroke: #7251a3; }
+    .pwr-text { fill: #943d1a; }
+    .gnd-text { fill: #475b6e; }
+    .left-text { fill: #195e7e; }
+    .right-text { fill: #613c99; }
+    .junction { fill: #263c51; }
+    .terminal { fill: #fff; stroke: #263c51; stroke-width: 2.2; }
+    .symbol { fill: #fff; stroke: #263c51; stroke-width: 2.4; stroke-linejoin: round; }
+  </style>
+  <defs>
+    <g id="supply-up">
+      <path d="M0 28V0M-7 8L0 0 7 8" class="wire pwr"/>
+    </g>
+    <g id="ground">
+      <path d="M0 0V18M-10 18H10M-7 23H7M-3 28H3" class="wire gnd"/>
+    </g>
+    <marker id="ray-arrow" markerWidth="6" markerHeight="6" refX="5" refY="3"
+            viewBox="0 0 6 6" orient="auto">
+      <path d="M0 0L6 3 0 6" fill="#263c51"/>
+    </marker>
+  </defs>
+
+  <rect width="1200" height="825" fill="#fff"/>
+  <text x="37" y="53" class="title">Electrical schematic</text>
+  <text x="39" y="84" class="subtitle">Two LM386 modules with a shared 9 V supply and separate speaker and light circuits.</text>
+
+  <g aria-label="3.5 mm stereo input">
+    <rect x="36" y="182" width="228" height="186" rx="12" class="component"/>
+    <text x="54" y="212" class="heading">J1 · 3.5 mm TRS</text>
+    <path d="M36 226H264" class="header-rule"/>
+    <text x="54" y="252" class="label left-text">Tip · left</text>
+    <text x="54" y="289" class="label right-text">Ring · right</text>
+    <text x="54" y="326" class="label gnd-text">Sleeve · ground</text>
+    <path d="M264 246H371" class="wire left"/>
+    <path d="M264 283H318V447H371" class="wire right"/>
+    <path d="M264 320H287V334" class="wire gnd"/>
+    <use href="#ground" x="287" y="334"/>
+    <circle cx="264" cy="246" r="4" class="terminal"/>
+    <circle cx="264" cy="283" r="4" class="terminal"/>
+    <circle cx="264" cy="320" r="4" class="terminal"/>
+  </g>
+
+  <g aria-label="Sound amplifier external terminals">
+    <rect x="371" y="180" width="277" height="146" rx="12" class="component"/>
+    <text x="389" y="211" class="heading">U1 · Sound</text>
+    <text x="389" y="230" class="small muted">ModLM386</text>
+    <text x="383" y="253" class="label left-text">IN</text>
+    <text x="636" y="253" class="label" text-anchor="end">OUT+</text>
+    <text x="636" y="303" class="label" text-anchor="end">OUT−</text>
+    <text x="558" y="206" class="small pwr-text" text-anchor="middle">VCC</text>
+    <text x="558" y="315" class="small gnd-text" text-anchor="middle">GND</text>
+    <use href="#supply-up" x="558" y="152"/>
+    <text x="575" y="156" class="small pwr-text">+9 V</text>
+    <use href="#ground" x="558" y="326"/>
+  </g>
+
+  <g aria-label="Independent speaker load">
+    <rect x="678" y="180" width="486" height="146" rx="12" class="panel"/>
+    <path d="M648 246H861V260H896M648 296H861V282H896" class="wire"/>
+    <path d="M896 254H911L937 237V305L911 288H896Z" class="symbol"/>
+    <path d="M948 253Q968 271 948 289M960 244Q987 271 960 298" class="wire"/>
+    <text x="997" y="253" class="subheading">SP1 · Speaker</text>
+    <text x="997" y="281" class="label">8 Ω, 1 W</text>
+    <text x="997" y="305" class="small muted">Passive</text>
+  </g>
+
+  <g aria-label="Light amplifier external terminals">
+    <rect x="371" y="381" width="277" height="180" rx="12" class="component"/>
+    <text x="389" y="413" class="heading">U2 · Light</text>
+    <text x="389" y="432" class="small muted">ModLM386</text>
+    <text x="383" y="454" class="label right-text">IN</text>
+    <text x="636" y="454" class="label" text-anchor="end">OUT+</text>
+    <text x="636" y="530" class="label" text-anchor="end">OUT−</text>
+    <text x="512" y="407" class="small pwr-text" text-anchor="middle">VCC</text>
+    <text x="558" y="548" class="small gnd-text" text-anchor="middle">GND</text>
+    <use href="#supply-up" x="512" y="353"/>
+    <text x="499" y="366" class="small pwr-text" text-anchor="end">+9 V</text>
+    <use href="#ground" x="558" y="561"/>
+  </g>
+
+  <g aria-label="Red LED, reverse-protection diode and series sense resistor">
+    <rect x="678" y="362" width="486" height="232" rx="12" class="panel"/>
+    <path d="M648 447H747M747 413V480M747 413H826M858 413H1024V523H970
+             M747 480H826M858 480H1024M648 523H900" class="wire"/>
+    <circle cx="747" cy="447" r="4.8" class="junction"/>
+    <circle cx="1024" cy="480" r="4.8" class="junction"/>
+    <text x="725" y="437" class="label" text-anchor="end">A</text>
+    <!-- LED1 conducts from A toward B. The upright bar marks its cathode. -->
+    <path d="M826 401L850 413 826 425ZM851 400V426M851 413H858" class="symbol"/>
+    <path d="M837 396L849 386M850 398L862 388" fill="none" stroke="#263c51"
+          stroke-width="1.8" marker-end="url(#ray-arrow)"/>
+    <text x="884" y="400" class="label">LED1 · Red</text>
+    <!-- D1 conducts from B toward A. Its cathode bar is on node A. -->
+    <path d="M858 468L834 480 858 492ZM833 467V493M826 480H833" class="symbol"/>
+    <text x="884" y="467" class="label">D1 · 1N4148</text>
+    <!-- R1 lies between B and C, in series with both conducting paths. -->
+    <rect x="900" y="514" width="70" height="18" class="symbol"/>
+    <circle cx="1024" cy="523" r="4.8" class="junction"/>
+    <circle cx="863" cy="523" r="4.8" class="junction"/>
+    <text x="1040" y="529" class="label">B</text>
+    <text x="863" y="512" class="label" text-anchor="middle">C</text>
+    <text x="935" y="553" class="label" text-anchor="middle">R1 · 100 Ω, ¼ W</text>
+    <text x="935" y="575" class="small muted" text-anchor="middle">LED peak current = positive B-to-C voltage peak ÷ 100 Ω.</text>
+  </g>
+
+  <g aria-label="Two mutually exclusive USB power options">
+    <text x="36" y="631" class="heading">Power · use one option</text>
+    <rect x="36" y="649" width="551" height="114" rx="12" class="panel"/>
+    <rect x="613" y="649" width="551" height="114" rx="12" class="panel"/>
+    <text x="54" y="680" class="subheading">USB-A · fixed boost</text>
+    <text x="54" y="708" class="small">5 V USB-A, ≥2 A → Adafruit 2777</text>
+    <text x="54" y="735" class="small muted">Fixed 9 V output</text>
+    <text x="632" y="680" class="subheading">USB-C · Power Delivery</text>
+    <text x="632" y="708" class="small">Fixed 9 V PD source → Adafruit 5991</text>
+    <text x="632" y="735" class="small muted">Only the 9 V switch ON</text>
+    <text x="562" y="705" text-anchor="end" class="label pwr-text">OUT+ → +9 V</text>
+    <text x="562" y="733" text-anchor="end" class="label gnd-text">OUT− → GND</text>
+    <text x="1140" y="705" text-anchor="end" class="label pwr-text">OUT+ → +9 V</text>
+    <text x="1140" y="733" text-anchor="end" class="label gnd-text">OUT− → GND</text>
+    <text x="37" y="797" class="small muted">Repeated +9 V and ground symbols indicate shared rails. Module pin labels describe functions.</text>
+  </g>
+</svg>

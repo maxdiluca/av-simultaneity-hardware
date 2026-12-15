@@ -1,6 +1,6 @@
 # Assemble the device
 
-Use the [parts list](parts.md) and [editable diagram](assembly.svg). All connections use screw terminals, push-on jumper leads or the breadboard. The diagram shows electrical connections. Follow the markings on your modules and adapters for the physical pin positions.
+Use the [parts list](parts.md) and [solderless wiring diagram](assembly.svg). The [electrical schematic](circuit.svg) shows the circuit connections and the [physical rendering](physical-render.svg) shows a possible layout. All connections use screw terminals, push-on jumper leads or the breadboard. Follow the markings on your modules and adapters for the physical pin positions.
 
 ## 1. Wire the inputs and power
 
@@ -34,6 +34,8 @@ Choose three electrically separate tie-point groups on the breadboard. For examp
 | **C** | Other end of the 100 Ω resistor, Light amplifier output − |
 
 Check the LED's polarity against its datasheet. With this wiring the LED conducts on one half-cycle and the 1N4148 conducts on the other. **The 100 Ω resistor stays in series on both half-cycles.** Both load wires return to their respective amplifier's output terminals.
+
+For the front-panel layout shown in the rendering, mount the LED beside the speaker on a nonconductive panel. Use two insulated wires to extend its anode and cathode to nodes A and B respectively, using separate insulated screw terminals for the LED leads. The resistor and 1N4148 stay on the breadboard. The LED can also sit directly on the breadboard if it faces the participant and can be placed close to the speaker.
 
 ## 4. Check before powering up
 
