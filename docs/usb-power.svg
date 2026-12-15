@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1160" height="506" viewBox="0 0 1160 506"
+     role="img" aria-labelledby="title description">
+  <title id="title">USB power options for the audiovisual simultaneity tester</title>
+  <desc id="description">Choose one of two USB power options. Option USB-A uses a 5 volt charger
+    rated for at least 2 amps and an Adafruit 2777 fixed 9 volt boost cable. With the charger
+    disconnected, remove the barrel plug at the cable's output and terminate the stripped leads
+    in insulated screw terminals. Option USB-C uses a charger offering fixed 9 volt USB Power
+    Delivery, a USB-C to USB-C cable, and the Adafruit 5991 breakout with only the 9 volt switch
+    on. Both variants connect positive to both amplifier VCC pins and negative to common ground.
+    Check output voltage and polarity with a meter before connecting the amplifiers.</desc>
+  <style>
+    text { font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; fill: #172536; }
+    .title { font-size: 37px; font-weight: 710; letter-spacing: -.8px; }
+    .subtitle { font-size: 18px; fill: #45586a; }
+    .heading { font-size: 22px; font-weight: 680; }
+    .label { font-size: 17px; font-weight: 650; }
+    .small { font-size: 15px; fill: #45586a; }
+    .note { font-size: 17px; fill: #45586a; }
+    .panel { fill: #f4f7fa; stroke: #dce4ec; stroke-width: 1.3; }
+    .card { fill: #fff; stroke: #c7d3df; stroke-width: 1.5; }
+    .wire { fill: none; stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; }
+    .power { stroke: #ad4925; stroke-dasharray: 7 5; }
+    .ground { stroke: #445467; }
+  </style>
+
+  <rect width="1160" height="506" fill="#fff"/>
+  <text x="36" y="54" class="title">USB power options</text>
+  <text x="37" y="83" class="subtitle">Choose one option to supply both amplifier modules.</text>
+
+  <g aria-label="USB-A with a fixed 9 volt booster cable">
+    <rect x="22" y="105" width="1116" height="165" rx="15" class="panel"/>
+    <text x="43" y="137" class="heading">USB-A</text>
+    <rect x="43" y="154" width="251" height="95" rx="10" class="card"/>
+    <text x="62" y="187" class="label">USB-A wall charger</text>
+    <text x="62" y="214" class="small">5 V output rated for at least 2 A</text>
+    <path d="M294 201H344" class="wire ground"/>
+    <path d="M335 195L344 201 335 207" class="wire ground"/>
+
+    <rect x="347" y="154" width="365" height="95" rx="10" class="card"/>
+    <text x="366" y="181" class="label">Adafruit 2777 boost cable</text>
+    <text x="367" y="205" class="small">Fixed 9 V output, rated 500 mA</text>
+    <text x="367" y="228" class="small">Unplug before removing the output barrel plug.</text>
+
+    <path d="M712 204H791" class="wire power"/>
+    <path d="M712 226H791" class="wire ground"/>
+    <rect x="791" y="154" width="325" height="95" rx="10" class="card"/>
+    <text x="809" y="181" class="label">Insulated screw terminals</text>
+    <text x="809" y="208" class="small">+9 V → both VCC pins</text>
+    <text x="809" y="231" class="small">Ground → common GND</text>
+    <circle cx="791" cy="204" r="4.5" fill="#ad4925"/>
+    <circle cx="791" cy="226" r="4.5" fill="#445467"/>
+  </g>
+
+  <g aria-label="USB-C with a 9 volt Power Delivery breakout">
+    <rect x="22" y="286" width="1116" height="165" rx="15" class="panel"/>
+    <text x="43" y="318" class="heading">USB-C</text>
+    <rect x="43" y="335" width="251" height="95" rx="10" class="card"/>
+    <text x="62" y="368" class="label">USB-C PD wall charger</text>
+    <text x="62" y="395" class="small">Fixed 9 V PD output required</text>
+    <path d="M294 382H344" class="wire ground"/>
+    <path d="M335 376L344 382 335 388" class="wire ground"/>
+
+    <rect x="347" y="335" width="365" height="95" rx="10" class="card"/>
+    <text x="366" y="362" class="label">Adafruit 5991 PD breakout</text>
+    <text x="367" y="386" class="small">Connect with a USB-C to USB-C cable.</text>
+    <text x="367" y="409" class="small">Unplug and set only the 9 V switch to ON.</text>
+
+    <path d="M712 385H791" class="wire power"/>
+    <path d="M712 407H791" class="wire ground"/>
+    <rect x="791" y="335" width="325" height="95" rx="10" class="card"/>
+    <text x="809" y="362" class="label">Breakout output screw terminals</text>
+    <text x="809" y="389" class="small">+9 V → both VCC pins</text>
+    <text x="809" y="412" class="small">Ground → common GND</text>
+    <circle cx="791" cy="385" r="4.5" fill="#ad4925"/>
+    <circle cx="791" cy="407" r="4.5" fill="#445467"/>
+  </g>
+
+  <text x="37" y="483" class="note">Meter the output voltage and polarity before connecting either variant to the amplifiers.</text>
+</svg>

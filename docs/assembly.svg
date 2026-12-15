@@ -2,9 +2,10 @@
      role="img" aria-labelledby="title description">
   <title id="title">Laptop audiovisual simultaneity tester wiring</title>
   <desc id="description">The laptop’s stereo 3.5 mm headphone plug connects tip to the left
-    amplifier input and ring to the right amplifier input. Sleeve and the 9 V supply return
-    connect to both amplifier grounds. The regulated 9 V supply positive connects to both VCC
-    inputs. The left amplifier screw terminals connect directly to the passive speaker.
+    amplifier input and ring to the right amplifier input. Use one of the USB power variants to
+    provide 9 V DC. Sleeve and the USB power output return connect to both amplifier grounds.
+    The USB power output positive connects to both VCC inputs. The left amplifier screw
+    terminals connect directly to the passive speaker.
     On the right amplifier, the output screw terminals are connected through a 100 ohm resistor
     in series with a red LED. A 1N4148 diode is connected in parallel with the LED in the
     reverse direction. The 1N4148 stripe and the LED anode share the output positive node A.
@@ -59,9 +60,9 @@
     <circle cx="266" cy="245" r="4.8" fill="#445467" stroke="#fff" stroke-width="1.5"/>
   </g>
 
-  <g aria-label="Regulated 9 volt supply">
+  <g aria-label="Output of one of the 9 volt USB power variants">
     <rect x="43" y="413" width="223" height="145" rx="10" class="card"/>
-    <text x="60" y="442" class="heading">Regulated 9 V DC</text>
+    <text x="60" y="442" class="heading">USB power output</text>
     <text x="61" y="479" class="label">− · ground</text>
     <text x="61" y="531" class="label">+ · 9 V</text>
     <circle cx="266" cy="474" r="4.8" fill="#445467" stroke="#fff" stroke-width="1.5"/>

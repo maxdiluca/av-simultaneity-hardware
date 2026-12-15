@@ -1,13 +1,16 @@
 # Audiovisual Simultaneity Hardware
 
-A solderless apparatus for presenting a sound and a red flash at programmable offsets. A laptop plays a stereo waveform through its wired 3.5 mm headphone jack. Two separately adjustable LM386 modules drive a passive speaker from the left channel and a red LED from the right. The two channels share the laptop's audio clock. A regulated 9 V supply powers both modules.
+A solderless apparatus for presenting a sound and a red flash at programmable offsets. A laptop plays a stereo waveform through its wired 3.5 mm headphone jack. Two separately adjustable LM386 modules drive a passive speaker from the left channel and a red LED from the right. The two channels share the laptop's audio clock.
+
+Choose a **USB-A** build with a 5 V-to-9 V boost cable or a **USB-C** build with a 9 V Power Delivery (PD) board. Both supply the same 9 V rail. The 3.5 mm cable carries the stereo stimulus in either version. [Compare the two USB power versions](docs/usb-power.md)
 
 ![Wiring diagram showing the laptop stereo breakout, the 9 V supply, both amplifiers, the speaker and the LED circuit](docs/assembly.svg)
 
 1. [Parts list](docs/parts.md)
 2. [Assembly instructions](docs/assembly.md)
-3. [Commissioning and timing checks](docs/commissioning.md)
-4. [Editable assembly diagram](docs/assembly.svg)
+3. [USB-A and USB-C power wiring](docs/usb-power.md)
+4. [Commissioning and timing checks](docs/commissioning.md)
+5. [Editable assembly diagram](docs/assembly.svg)
 
 Set **system output volume to 100%** on Windows or macOS with **both amplifier trims at minimum** and playback stopped. Then play the controlled test stimulus and adjust each output during commissioning. Keep the system volume fixed after calibration.
 

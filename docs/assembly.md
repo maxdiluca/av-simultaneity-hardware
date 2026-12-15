@@ -4,15 +4,15 @@ Use the [parts list](parts.md) and [editable diagram](assembly.svg). All connect
 
 ## 1. Wire the inputs and power
 
-Leave the 9 V supply and the laptop disconnected while wiring. Label the two amplifier boards **Sound** and **Light**. Strip enough insulation for the screw clamps and keep exposed wire inside the terminals.
+Choose one [USB power version](usb-power.md). Leave it and the laptop disconnected while wiring. Label the two amplifier boards **Sound** and **Light**. Strip enough insulation for the screw clamps and keep exposed wire inside the terminals.
 
 | From | To |
 | --- | --- |
 | 3.5 mm plug tip (left) | Sound amplifier audio input |
 | 3.5 mm plug ring (right) | Light amplifier audio input |
 | 3.5 mm plug sleeve | Common ground |
-| Barrel socket positive | 9 V input on both amplifiers |
-| Barrel socket negative | Common ground |
+| Selected USB power circuit's +9 V output | 9 V input on both amplifiers |
+| Selected USB power circuit's ground | Common ground |
 | Ground connection on both amplifiers | Common ground |
 
 Use a breadboard rail for common ground and a separate rail for +9 V. Put the laptop sleeve and the supply negative on the ground rail. Connect each amplifier's input, ground and supply pins with female-to-male leads. Push the female ends onto the amplifier pins and the male ends into the breadboard. If the module has separate labelled signal and power ground pins, connect both to common ground. Keep the tip and ring wires on separate breadboard rows.
@@ -38,6 +38,6 @@ Check the LED's polarity against its datasheet. With this wiring the LED conduct
 ## 4. Check before powering up
 
 1. With power disconnected, check continuity from each plug contact to its intended input. Check that the two input signal wires are separate and that the +9 V and ground rails have no direct short.
-2. Verify the barrel socket's polarity with a multimeter before connecting it to the amplifiers. Then disconnect the supply while attaching the leads.
+2. Follow the [USB power checks](usb-power.md) to verify the selected circuit's voltage and polarity with a multimeter before connecting it to the amplifiers. Disconnect USB power while attaching the leads.
 3. Confirm the LED and 1N4148 point in opposite directions and the resistor bridges only nodes B and C. Check each terminal with a gentle tug and secure the cables with strain relief.
 4. Turn both amplifier trims to minimum. Connect the laptop and follow the [commissioning guide](commissioning.md) to set system volume to **100%** and check the sound and light at controlled levels.
