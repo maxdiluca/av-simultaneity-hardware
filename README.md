@@ -15,7 +15,7 @@ Power the unit with a **builder-supplied USB-C Power Delivery charger or power b
 
 - [Electrical schematic](docs/circuit.svg) shows the input and power nets, speaker connection, and LED, reverse-protection diode and series resistor.
 - [Solderless wiring diagram](docs/assembly.svg) shows which terminals and breadboard groups to connect.
-- [Physical rendering](docs/physical-render.svg) shows all three PCBs lying flat on a raised insulating bridge over the rear of the breadboard. The two amplifier output terminals face the exposed rows and the USB-C socket faces out. The speaker and LED sit together at the open end of the breadboard.
+- [Physical rendering](docs/physical-render.svg) shows all three PCBs lying flat on a raised insulating bridge over the rear of the breadboard. The two amplifier output terminals face the exposed rows and the USB-C socket faces out. The LED sits immediately beside the speaker at the open end of the breadboard.
 
 Set **system output volume to 100%** on Windows or macOS with **both amplifier trims at minimum** and playback stopped. Then play the controlled test stimulus and adjust each output during commissioning. Keep the system volume fixed after calibration.
 

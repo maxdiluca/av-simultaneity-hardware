@@ -33,7 +33,9 @@ Secure the compact 8 Ω speaker to the unused end of the breadboard with removab
 
 ## 3. Assemble the LED branch
 
-Plug the red LED directly into the breadboard beside the speaker. Use three electrically separate tie-point groups. For example, on a board with standard five-hole strips use **A13–E13** for node **A**, **A14–E14** for node **B** and **A17–E17** for node **C**. The adjacent A and B rows take the two LED legs. Confirm the strips with a continuity meter. Use a separate hole for each lead or wire.
+Plug the red LED directly into the **closest exposed pair of breadboard rows beside the speaker housing**. Aim for a gap of a few millimetres between the LED body and the housing. Keep the speaker opening clear and point both sources toward the participant.
+
+Use three electrically separate tie-point groups. For example, if the closest pair is at strips 13 and 14, use **A13–E13** for node **A**, **A14–E14** for node **B** and **A17–E17** for node **C**. Adjust the row numbers to suit the speaker's placement. The adjacent A and B rows take the two LED legs. Confirm the strips with a continuity meter. Use a separate hole for each lead or wire.
 
 | Node | Connections |
 | --- | --- |
