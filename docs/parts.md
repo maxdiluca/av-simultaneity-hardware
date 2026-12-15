@@ -1,44 +1,29 @@
 # Parts list
 
-Quantities are for one solderless unit. Use the common parts with one of the two USB power options below. The links give example UK listings. Check stock and pack sizes before ordering.
+Order from **Switch Electronics** and **SB Components**. The stock column records what the UK retailer listings showed when checked on **15 December 2026**. Quantities are for one tester. Confirm availability before ordering, especially for low-stock items.
 
-## Common parts
+## Switch Electronics
 
-| Qty | Part | Specification | Example source |
+| Qty | Part | Specification | Retailer stock when checked |
 | ---: | --- | --- | --- |
-| 2 | Mono amplifier modules | TechnoFix ModLM386, preassembled, 4–12 V DC, adjustable input level. Fitted input and power pin header and two-way speaker screw terminal. | [TechnoFix ModLM386](https://shop.technofix.uk/lm386-mini-audio-amplifier-module-4-12vdc-500mw) |
-| 1 | Laptop audio plug | 3.5 mm stereo TRS male plug with three screw terminals. Tip is left, ring is right, sleeve is common. | [The Pi Hut 103737](https://thepihut.com/products/3-5mm-1-8-stereo-audio-plug-terminal-block) |
-| 1 | Passive speaker | 8 Ω, rated at least 0.5 W. The 1 W enclosed example has a factory lead. Cut its plug off and strip the wire ends for the amplifier’s screw terminals. | [SB Components ADA5986](https://shop.sb-components.co.uk/collections/brand-store/products/mono-enclosed-speaker-1w-8-ohm) |
-| 1 | Red LED | Kingbright WP7113ID or equivalent diffused through-hole red LED with documented forward-current rating. WP7113ID forward voltage is typically 1.9 V at 10 mA. | [DigiKey WP7113ID](https://www.digikey.co.uk/en/products/detail/kingbright/WP7113ID/1747663) · [Kingbright datasheet](https://www.kingbrightusa.com/images/catalog/SPEC/WP7113ID.pdf) |
-| 1 | Reverse-protection diode | Axial 1N4148 in DO-35. The stripe marks the cathode. | [DigiKey 1N4148-TAP](https://www.digikey.co.uk/en/products/detail/vishay-general-semiconductor-diodes-division/1N4148-TAP/3104053) · [Vishay datasheet](https://www.vishay.com/docs/81857/1n4148.pdf) |
-| 1 | LED current-limiting resistor | 100 Ω, ¼ W, 1%, axial metal film. An optional 39 Ω, ¼ W, 1% resistor can be fitted after checking current at the operating setting. | [Bitsbox 100 Ω, MR25100R](https://www.bitsboxuk.com/index.php?cPath=83_88&main_page=product_info&products_id=546) · [Bitsbox 39 Ω, MR2539R](https://www.bitsboxuk.com/index.php?cPath=83_88&main_page=product_info&products_id=538) |
-| 1 | Solderless breadboard | 400 tie points, with power rails. | [Switch Electronics 308001](https://www.switchelectronics.co.uk/products/400-point-solderless-pcb-breadboard) |
-| 1 pack | Female-to-male jumper leads | 2.54 mm. The female end plugs onto an amplifier's male input or power pin. The male end plugs into the breadboard. Allow at least three leads per module. | [The Pi Hut 102872](https://thepihut.com/products/premium-female-male-extension-jumper-wires-20-x-3) |
-| Optional, 1 pack | Male-to-male jumper leads | 2.54 mm. Both ends plug into the breadboard, for example to bridge a break in a power rail. Short lengths of the solid-core wire below also work. | [The Pi Hut 104099](https://thepihut.com/products/premium-male-male-jumper-wires-20-x-3-75mm) |
-| About 0.5 m | Hook-up wire | Insulated 22 AWG solid-core wire for links between screw terminals and the breadboard. Strip both ends. Use colour or labels to distinguish power, ground and the two signals. | [DigiKey Adafruit 288](https://www.digikey.co.uk/en/products/detail/adafruit-industries-llc/288/6226987) |
+| 2 | [LM386 amplifier module](https://www.switchelectronics.co.uk/products/lm386-audio-amplifier-board-200-gain-amplifier-module-power) | SKU 483177. Preassembled, 4–12 V DC, with an input trim, input/power header and a speaker output screw terminal. | In stock |
+| 1 | [400-point solderless breadboard](https://www.switchelectronics.co.uk/products/400-point-solderless-pcb-breadboard) | SKU 308001. Half-size with power rails, approximately 84 × 55 mm. | In stock |
+| 1 | [5 mm diffused red LED](https://www.switchelectronics.co.uk/products/red-5mm-led-diffused-lens-350mcd-60) | Through-hole, 60° lens. Keep the same LED type across builds. | In stock |
+| 1 | [1N4148 protection diode](https://www.switchelectronics.co.uk/products/1n4148-signal-diode-100v) | Through-hole DO-35. The stripe marks the cathode. [Vishay electrical ratings](https://www.vishay.com/docs/81857/1n4148.pdf) | In stock |
+| 1 | [100 Ω resistor](https://www.switchelectronics.co.uk/products/100r-0-25w-carbon-film-resistor-5-pack-of-100) | Axial, ¼ W, 5%. Sold in a pack. Measure the fitted resistance when setting LED current. | In stock |
+| 1 pack | [Female-to-male jumper leads](https://www.switchelectronics.co.uk/products/40pcs-dupont-male-to-female-10cm-jumper-wire-connectors) | 2.54 mm, 10 cm. Use the female ends on the amplifier headers and the male ends in the breadboard. | In stock |
+| 1 pack | [Pre-stripped solid jumper wires](https://www.switchelectronics.co.uk/products/140pc-jumper-wire-kit) | 22 AWG. Use suitable lengths for screw-terminal-to-breadboard connections and any rail bridges. Existing 22 AWG solid-core hook-up wire also works. | In stock |
 
-## USB-A power
+## SB Components
 
-| Qty | Part | Specification | Example source |
+| Qty | Part | Specification | Retailer stock when checked |
 | ---: | --- | --- | --- |
-| 1 | USB-A boost cable | Adafruit 2777, fixed 5 V input to nominal 9 V DC output. Remove the DC output plug with the cable unplugged. | [SB Components A2777](https://shop.sb-components.co.uk/collections/best-selling-collection/products/usb-to-2-1mm-dc-booster-cable-9v) · [Adafruit specifications](https://www.adafruit.com/product/2777) |
-| 1 | USB-A charger or power bank | Use an external USB-A charging port rated for regulated 5 V DC at 2 A or more. | [The Pi Hut ANSMANN 5 V, 2.4 A charger](https://thepihut.com/collections/maker-store/products/dual-usb-charger-uk-plug) |
-| 1 two-pole strip | Insulated screw-terminal strip | Two independent wire-to-wire connections, one per conductor, sized for the cable leads and 22 AWG wire. Use solid-core tails from the terminals to the breadboard. Use crimp ferrules if the chosen terminals require them for stranded wire. | [S D Tools 3 A screw-terminal strip](https://sdtools.co.uk/products/3a-connector-block-strip-12-way-terminal-strip-for-electrical-wiring) |
+| 1 | [USB-C PD board](https://shop.sb-components.co.uk/products/adafruit-usb-type-c-power-delivery-dummy-i2c-switchable-husb238-stemma-qt-qwiic) | Adafruit 5991. Fitted screw terminals and selectors. With power disconnected, turn on **only the 9 V switch**. | In stock |
+| 1 | [3.5 mm stereo screw-terminal plug](https://shop.sb-components.co.uk/products/3-5mm-1-8-stereo-audio-plug-terminal-block) | Three contacts for left, right and ground. | In stock |
+| 1 | [Compact prewired speaker](https://shop.sb-components.co.uk/products/mini-oval-speaker-8-ohm-1-watt) | Adafruit 3923, **8 Ω, 1 W**, 30 × 20 × 5 mm. Leave room at one breadboard end. Remove its connector to clamp the two wires into the Sound module. [Manufacturer specifications](https://www.adafruit.com/product/3923) | Low stock |
 
-## USB-C power
+## Supply and mounting
 
-| Qty | Part | Specification | Example source |
-| ---: | --- | --- | --- |
-| 1 | USB-C Power Delivery trigger | Adafruit 5991 switchable HUSB238 board with a fitted output screw terminal. With power disconnected, switch only 9 V on. | [SB Components A5991](https://shop.sb-components.co.uk/products/adafruit-usb-type-c-power-delivery-dummy-i2c-switchable-husb238-stemma-qt-qwiic) · [Adafruit pinout](https://learn.adafruit.com/adafruit-usb-type-c-power-delivery-switchable-breakout/pinouts) |
-| 1 | USB-C PD charger or power bank | The selected port must explicitly offer a fixed 9 V PD profile at 1 A or more. | [Raspberry Pi 27 W USB-C supply, 9 V at 3 A, with captive cable](https://www.raspberrypi.com/products/27w-power-supply/?variant=27w-power-supply-uk-white) |
-| 1 if needed | USB-C to USB-C cable | If the power source has a detachable cable, use a USB-C PD charging cable rated for 9 V or higher. | [Apple 60 W USB-C Charge Cable](https://www.apple.com/uk/shop/product/mw493zm/a/60w-usb-c-charge-cable-1m) |
+Supply a USB-C PD charger or power bank that lists fixed **9 V at 1 A or more**. If it has a detachable lead, supply a USB-C-to-USB-C PD cable rated for 9 V or higher. The [Raspberry Pi 27 W USB-C supply](https://www.raspberrypi.com/products/27w-power-supply/?variant=27w-power-supply-uk-white) is an example with a captive cable and a documented 9 V profile. [USB-C setup](usb-power.md)
 
-Follow the [USB power instructions](usb-power.md) to verify output polarity and voltage before connecting either power option to the amplifiers.
-
-## Tools and mounting
-
-Tools for assembly are a small flat-blade screwdriver, wire cutters and strippers, and a multimeter for checking continuity and supply polarity. For commissioning, use an oscilloscope to set peak LED current. Add a photodiode and microphone on a shared recorder to verify optical and acoustic timing.
-
-A nonconductive base or enclosure keeps the modules and breadboard fixed. Use nonconductive PCB edge clips or right-angle mounts sized to hold both LM386 boards and the USB-C PD board upright. The USB-A build needs mounting for the two amplifier boards plus strain relief for the boost cable. Route leads through strain relief and cover the modules’ onboard power LEDs or enclose them so the red stimulus LED is the only visible light at the participant position.
-
-For the optional front-panel layout, add a nonconductive plate, a holder sized for the LED body (5 mm for the specified LED), and a two-position insulated screw terminal to extend both LED leads to the breadboard.
+Use a nonconductive base, low insulating PCB standoffs or adhesive pads, and a small piece of removable double-sided foam tape for the speaker. Bring a small screwdriver, wire cutters, wire strippers and a multimeter. The [commissioning guide](commissioning.md) lists the equipment for electrical and timing measurements.

@@ -2,20 +2,20 @@
 
 A solderless apparatus for presenting a sound and a red flash at programmable offsets. A laptop plays a stereo waveform through its wired 3.5 mm headphone jack. Two separately adjustable LM386 modules drive a passive speaker from the left channel and a red LED from the right. The two channels share the laptop's audio clock.
 
-Choose a **USB-A** build with a 5 V-to-9 V boost cable or a **USB-C** build with a 9 V Power Delivery (PD) board. Both supply the same 9 V rail. The 3.5 mm cable carries the stereo stimulus in either version. [Compare the two USB power versions](docs/usb-power.md)
+Power the unit with a **builder-supplied USB-C Power Delivery charger or power bank that offers fixed 9 V at 1 A or more**. The USB-C board feeds both amplifiers. The 3.5 mm cable carries the stereo stimulus. [USB-C power setup](docs/usb-power.md)
 
-![Illustrative physical rendering of the assembled tester with the speaker and red LED close together, a breadboard, two LM386 modules and USB power](docs/physical-render.svg)
+![Physical rendering of the speaker and red LED on the breadboard, with two LM386 modules and the USB-C PD board lying flat along its edge](docs/physical-render.svg)
 
 1. [Parts list](docs/parts.md)
 2. [Assembly instructions](docs/assembly.md)
-3. [USB-A and USB-C power wiring](docs/usb-power.md)
+3. [USB-C power wiring](docs/usb-power.md)
 4. [Commissioning and timing checks](docs/commissioning.md)
 
 ## Editable design drawings
 
 - [Electrical schematic](docs/circuit.svg) shows the input and power nets, speaker connection, and LED, reverse-protection diode and series resistor.
 - [Solderless wiring diagram](docs/assembly.svg) shows which terminals and breadboard groups to connect.
-- [Physical rendering](docs/physical-render.svg) shows the PCBs mounted upright at 90° to the breadboard and illustrates both USB power options. Use the wiring diagram for connections and the actual parts to determine mounting positions.
+- [Physical rendering](docs/physical-render.svg) shows all three PCBs flat, with their long axes perpendicular to the breadboard's long edge. The speaker and LED sit together on the breadboard. Use the actual parts to determine mounting positions.
 
 Set **system output volume to 100%** on Windows or macOS with **both amplifier trims at minimum** and playback stopped. Then play the controlled test stimulus and adjust each output during commissioning. Keep the system volume fixed after calibration.
 

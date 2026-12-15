@@ -6,9 +6,9 @@
     module's two output terminals. On the light module, output positive is node A. The red LED
     anode and 1N4148 cathode connect to A. The opposite diode leads meet at node B. A 100 ohm
     resistor connects B to node C, the light module's output negative. Measure the positive
-    B-to-C voltage peak to determine LED peak current. Choose a USB-A boost cable or a USB-C
-    Power Delivery board so each module receives the same 9 V supply and common ground. The
-    amplifiers are shown by their external connections.</desc>
+    B-to-C voltage peak to determine LED peak current. A USB-C Power Delivery charger that
+    offers fixed 9 V at 1 A or more powers both modules through an Adafruit 5991 board with
+    only its 9 V switch on. The amplifiers are shown by their external connections.</desc>
   <style>
     text { font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; fill: #182a3c; }
     .title { font-size: 37px; font-weight: 730; letter-spacing: -.9px; }
@@ -70,7 +70,7 @@
   <g aria-label="Sound amplifier external terminals">
     <rect x="371" y="180" width="277" height="146" rx="12" class="component"/>
     <text x="389" y="211" class="heading">U1 · Sound</text>
-    <text x="389" y="230" class="small muted">ModLM386</text>
+    <text x="389" y="230" class="small muted">LM386 module</text>
     <text x="383" y="253" class="label left-text">IN</text>
     <text x="636" y="253" class="label" text-anchor="end">OUT+</text>
     <text x="636" y="303" class="label" text-anchor="end">OUT−</text>
@@ -94,7 +94,7 @@
   <g aria-label="Light amplifier external terminals">
     <rect x="371" y="381" width="277" height="180" rx="12" class="component"/>
     <text x="389" y="413" class="heading">U2 · Light</text>
-    <text x="389" y="432" class="small muted">ModLM386</text>
+    <text x="389" y="432" class="small muted">LM386 module</text>
     <text x="383" y="454" class="label right-text">IN</text>
     <text x="636" y="454" class="label" text-anchor="end">OUT+</text>
     <text x="636" y="530" class="label" text-anchor="end">OUT−</text>
@@ -127,23 +127,24 @@
     <text x="1040" y="529" class="label">B</text>
     <text x="863" y="512" class="label" text-anchor="middle">C</text>
     <text x="935" y="553" class="label" text-anchor="middle">R1 · 100 Ω, ¼ W</text>
-    <text x="935" y="575" class="small muted" text-anchor="middle">LED peak current = positive B-to-C voltage peak ÷ 100 Ω.</text>
+    <text x="935" y="575" class="small muted" text-anchor="middle">LED peak current = positive B-to-C voltage peak ÷ measured R1.</text>
   </g>
 
-  <g aria-label="Two mutually exclusive USB power options">
-    <text x="36" y="631" class="heading">Power · use one option</text>
-    <rect x="36" y="649" width="551" height="114" rx="12" class="panel"/>
-    <rect x="613" y="649" width="551" height="114" rx="12" class="panel"/>
-    <text x="54" y="680" class="subheading">USB-A · fixed boost</text>
-    <text x="54" y="708" class="small">5 V USB-A, ≥2 A → Adafruit 2777</text>
-    <text x="54" y="735" class="small muted">Fixed 9 V output</text>
-    <text x="632" y="680" class="subheading">USB-C · Power Delivery</text>
-    <text x="632" y="708" class="small">Fixed 9 V PD source → Adafruit 5991</text>
-    <text x="632" y="735" class="small muted">Only the 9 V switch ON</text>
-    <text x="562" y="705" text-anchor="end" class="label pwr-text">OUT+ → +9 V</text>
-    <text x="562" y="733" text-anchor="end" class="label gnd-text">OUT− → GND</text>
-    <text x="1140" y="705" text-anchor="end" class="label pwr-text">OUT+ → +9 V</text>
-    <text x="1140" y="733" text-anchor="end" class="label gnd-text">OUT− → GND</text>
+  <g aria-label="USB-C Power Delivery supply">
+    <text x="36" y="631" class="heading">USB-C power</text>
+    <rect x="36" y="649" width="1128" height="114" rx="12" class="panel"/>
+    <rect x="54" y="667" width="324" height="78" rx="8" class="component"/>
+    <rect x="431" y="667" width="344" height="78" rx="8" class="component"/>
+    <rect x="829" y="667" width="317" height="78" rx="8" class="component"/>
+    <text x="70" y="695" class="subheading">Builder-supplied USB-C charger</text>
+    <text x="70" y="722" class="small muted">Fixed 9 V PD at 1 A or more</text>
+    <path d="M378 706H431M422 700L430 706 422 712" class="wire"/>
+    <text x="447" y="695" class="subheading">Adafruit 5991 PD breakout</text>
+    <text x="447" y="722" class="small muted">Only the 9 V switch ON</text>
+    <path d="M775 692H829" class="wire pwr"/>
+    <path d="M775 722H829" class="wire gnd"/>
+    <text x="848" y="698" class="label pwr-text">OUT+ → +9 V rail</text>
+    <text x="848" y="728" class="label gnd-text">OUT− → GND rail</text>
     <text x="37" y="797" class="small muted">Repeated +9 V and ground symbols indicate shared rails. Module pin labels describe functions.</text>
   </g>
 </svg>

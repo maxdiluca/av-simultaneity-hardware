@@ -4,32 +4,32 @@ Use the [parts list](parts.md) and [solderless wiring diagram](assembly.svg). Th
 
 ## Mount the boards
 
-Lay the breadboard flat and mount both LM386 boards and, for the USB-C build, the PD board **upright at 90° to the breadboard**. Use nonconductive edge clips or right-angle mounts on clear areas of each PCB. Leave room to reach the amplifier trims and screw terminals and to insert and remove the USB-C plug. In the USB-A build, secure the boost cable and its terminal strip to the base.
+Mount the breadboard, the two LM386 modules and the USB-C PD board **flat, components facing up**, on the same nonconductive base. Place the three modules side by side along one long breadboard edge with their **long axes perpendicular to that edge** and parallel to the five-hole terminal strips. Use nonconductive standoffs or adhesive mounting pads under clear areas of the PCBs. Place each module close to its wiring area and leave access to headers, trim controls and screw terminals. Face the USB-C receptacle outwards. Reserve one end of the breadboard for the speaker and nearby LED.
 
 ## 1. Wire the inputs and power
 
-Choose one [USB power version](usb-power.md). Leave it and the laptop disconnected while wiring. Label the two amplifier boards **Sound** and **Light**. Strip enough insulation for the screw clamps and keep exposed wire inside the terminals.
+Leave the [USB-C supply](usb-power.md) and the laptop disconnected while wiring. Label the two amplifier boards **Sound** and **Light**. Strip enough insulation for the screw clamps and keep exposed wire inside the terminals.
 
 | From | To |
 | --- | --- |
 | 3.5 mm plug tip (left) | Sound amplifier audio input |
 | 3.5 mm plug ring (right) | Light amplifier audio input |
 | 3.5 mm plug sleeve | Common ground |
-| Selected USB power circuit's +9 V output | 9 V input on both amplifiers |
-| Selected USB power circuit's ground | Common ground |
+| USB-C PD board's +9 V output | 9 V input on both amplifiers |
+| USB-C PD board's ground | Common ground |
 | Ground connection on both amplifiers | Common ground |
 
 Use a breadboard rail for common ground and a separate rail for +9 V. Put the laptop sleeve and the supply negative on the ground rail. Connect each amplifier's input, ground and supply pins with female-to-male leads. Push the female ends onto the amplifier pins and the male ends into the breadboard. If the module has separate labelled signal and power ground pins, connect both to common ground. Keep the tip and ring wires on separate breadboard rows.
 
 Use stripped solid-core wire from the screw terminals to the breadboard. If you need to bridge a split rail or connect two breadboard rows, use a male-to-male jumper or a short length of stripped solid-core wire. Verify continuity across any bridge with power disconnected.
 
-## 2. Connect the speaker
+## 2. Mount and connect the speaker
 
-Clamp the passive 8 Ω speaker's two leads into the two output screws on the Sound amplifier. If the speaker comes with a plug, cut off the plug and strip the two ends. Attach the speaker and red LED close together on a nonconductive support, and screen the modules' power indicators from the participant.
+Secure the compact 8 Ω speaker to the unused end of the breadboard with removable double-sided foam tape on its frame or housing. Leave the sound opening and the nearby LED holes clear. The speaker's electrical connection goes directly to the two output screws on the Sound amplifier. If it has a factory plug, remove it and strip the ends with the unit unpowered. Keep the Sound amplifier close enough for the speaker leads to reach without tension. If needed, extend the pair with two insulated wire-to-wire connections.
 
 ## 3. Assemble the LED branch
 
-Choose three electrically separate tie-point groups on the breadboard. For example, on a board with standard five-hole strips use **A10–E10** for node **A**, **A13–E13** for node **B** and **A16–E16** for node **C**. Confirm the strips with a continuity meter. Use a separate hole for each lead or wire.
+Plug the red LED directly into the breadboard beside the speaker. Use three electrically separate tie-point groups. For example, on a board with standard five-hole strips use **A13–E13** for node **A**, **A14–E14** for node **B** and **A17–E17** for node **C**. The adjacent A and B rows take the two LED legs. Confirm the strips with a continuity meter. Use a separate hole for each lead or wire.
 
 | Node | Connections |
 | --- | --- |
@@ -39,11 +39,11 @@ Choose three electrically separate tie-point groups on the breadboard. For examp
 
 Check the LED's polarity against its datasheet. With this wiring the LED conducts on one half-cycle and the 1N4148 conducts on the other. **The 100 Ω resistor stays in series on both half-cycles.** Both load wires return to their respective amplifier's output terminals.
 
-For the front-panel layout shown in the rendering, mount the LED beside the speaker on a nonconductive panel. Use two insulated wires to extend its anode and cathode to nodes A and B respectively, using separate insulated screw terminals for the LED leads. The resistor and 1N4148 stay on the breadboard. The LED can also sit directly on the breadboard if it faces the participant and can be placed close to the speaker.
+Orient the whole unit so the speaker opening and LED face the participant. Screen the module power indicators from the participant's view.
 
 ## 4. Check before powering up
 
 1. With power disconnected, check continuity from each plug contact to its intended input. Check that the two input signal wires are separate and that the +9 V and ground rails have no direct short.
-2. Follow the [USB power checks](usb-power.md) to verify the selected circuit's voltage and polarity with a multimeter before connecting it to the amplifiers. Disconnect USB power while attaching the leads.
+2. Follow the [USB-C power checks](usb-power.md) to verify the PD board's voltage and polarity with a multimeter before connecting the amplifiers. Disconnect USB power while attaching the leads.
 3. Confirm the LED and 1N4148 point in opposite directions and the resistor bridges only nodes B and C. Check each terminal with a gentle tug and secure the cables with strain relief.
 4. Turn both amplifier trims to minimum. Connect the laptop and follow the [commissioning guide](commissioning.md) to set system volume to **100%** and check the sound and light at controlled levels.

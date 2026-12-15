@@ -2,10 +2,10 @@
      role="img" aria-labelledby="title description">
   <title id="title">Laptop audiovisual simultaneity tester wiring</title>
   <desc id="description">The laptop’s stereo 3.5 mm headphone plug connects tip to the left
-    amplifier input and ring to the right amplifier input. Use one of the USB power variants to
-    provide 9 V DC. Sleeve and the USB power output return connect to both amplifier grounds.
-    The USB power output positive connects to both VCC inputs. The left amplifier screw
-    terminals connect directly to the passive speaker.
+    amplifier input and ring to the right amplifier input. The USB-C Power Delivery breakout
+    provides 9 V DC. Sleeve and the breakout output return connect to both amplifier grounds.
+    The breakout output positive connects to both VCC inputs. The passive speaker sits on the
+    breadboard and both speaker leads connect directly to the left amplifier screw terminals.
     On the right amplifier, the output screw terminals are connected through a 100 ohm resistor
     in series with a red LED. A 1N4148 diode is connected in parallel with the LED in the
     reverse direction. The 1N4148 stripe and the LED anode share the output positive node A.
@@ -60,9 +60,9 @@
     <circle cx="266" cy="245" r="4.8" fill="#445467" stroke="#fff" stroke-width="1.5"/>
   </g>
 
-  <g aria-label="Output of one of the 9 volt USB power variants">
+  <g aria-label="9 volt output of the USB-C Power Delivery breakout">
     <rect x="43" y="413" width="223" height="145" rx="10" class="card"/>
-    <text x="60" y="442" class="heading">USB power output</text>
+    <text x="60" y="442" class="heading">USB-C PD output</text>
     <text x="61" y="479" class="label">− · ground</text>
     <text x="61" y="531" class="label">+ · 9 V</text>
     <circle cx="266" cy="474" r="4.8" fill="#445467" stroke="#fff" stroke-width="1.5"/>
@@ -71,7 +71,7 @@
 
   <g aria-label="Left LM386 amplifier">
     <rect x="444" y="119" width="252" height="171" rx="10" class="card"/>
-    <text x="461" y="149" class="heading">Left amplifier</text>
+    <text x="461" y="149" class="heading">Left amplifier · sound</text>
     <text x="461" y="181" class="label">IN</text>
     <text x="461" y="224" class="label">GND</text>
     <text x="461" y="264" class="label">VCC</text>
@@ -91,11 +91,12 @@
     <path d="M859 183Q872 200 859 217M868 174Q891 200 868 226" class="symbol left" stroke-width="2.1"/>
     <text x="906" y="193" class="heading">Passive speaker</text>
     <text x="907" y="221" class="label">8 Ω</text>
+    <text x="907" y="244" class="small">Mounted on the breadboard</text>
   </g>
 
   <g aria-label="Right LM386 amplifier">
     <rect x="444" y="377" width="252" height="181" rx="10" class="card"/>
-    <text x="461" y="407" class="heading">Right amplifier</text>
+    <text x="461" y="407" class="heading">Right amplifier · light</text>
     <text x="461" y="439" class="label">IN</text>
     <text x="461" y="480" class="label">GND</text>
     <text x="461" y="531" class="label">VCC</text>
@@ -108,7 +109,7 @@
 
   <g aria-label="LED and protection diode on the breadboard">
     <rect x="765" y="355" width="351" height="238" rx="10" class="card"/>
-    <text x="783" y="386" class="heading">LED on the breadboard</text>
+    <text x="783" y="386" class="heading">LED plugged into the breadboard</text>
     <text x="784" y="407" class="small">Choose three rows on one side of the centre gap.</text>
     <path d="M696 434H805M696 526H805" class="wire output"/>
     <circle cx="696" cy="434" r="4.8" fill="#283c50" stroke="#fff" stroke-width="1.5"/>
