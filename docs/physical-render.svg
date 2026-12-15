@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1160" height="620" viewBox="0 0 1160 620" role="img" aria-labelledby="title description">
 <title id="title">Physical rendering of the solderless audiovisual simultaneity tester</title>
-<desc id="description">Illustrative isometric view of a complete 830-point breadboard assembly. Two LM386 amplifier boards and a USB-C power delivery board lie flat directly on the breadboard, held with removable nonconductive double-sided foam pads. The amplifier boards lie perpendicular to the rails with their output screw terminals at the front and input headers at the rear. The USB-C board is at the right short end, its receptacle facing out and its power terminal facing in. The common 9 V and ground rails remain exposed at the rear. Left and right audio input use adjacent electrically separate five-hole strips. The sound amplifier connects directly to the compact speaker. The red LED is immediately beside the speaker and the resistor and diode connect in the open rows. A laptop stereo TRS plug and external 9 V USB-C Power Delivery source complete the setup.</desc>
+<desc id="description">Illustrative isometric view of a complete 830-point breadboard assembly. Two LM386 amplifier boards and a USB-C power delivery board lie flat directly on the breadboard, held with removable nonconductive double-sided foam pads. The amplifier boards lie perpendicular to the rails with their output screw terminals at the front and input headers at the rear. The USB-C board is at the right short end, its receptacle facing out and its power terminal facing in. The common 9 V and ground rails remain exposed at the rear. Left and right audio input use adjacent electrically separate five-hole strips. The sound amplifier connects directly to the compact speaker. The red LED sits beside the speaker with a visible gap between their bodies. The resistor and diode connect in the open rows. A laptop stereo TRS plug and external 9 V USB-C Power Delivery source complete the setup.</desc>
 <defs>
   <linearGradient id="base" x2="1" y2="1" gradientUnits="objectBoundingBox"><stop stop-color="#e8eef5"/><stop offset="1" stop-color="#c0ccda"/></linearGradient>
   <linearGradient id="bread" x2="1" y2="1"><stop stop-color="#fffef9"/><stop offset="1" stop-color="#e6e6df"/></linearGradient>
@@ -69,10 +69,10 @@
 <path d="M417.1 347.2C381.2 345.5 360.0 325.6 340.2 321.4C333.7 315.7 338.5 304.0 329.5 298.9" stroke="#df7659" stroke-width="3.05" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
 <path d="M404.8 342.5C369.2 340.9 353.8 333.2 332.2 322.2C324.5 318.3 329.7 306.1 322.7 302.1" stroke="#172e43" stroke-width="4.25" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
 <path d="M404.8 342.5C369.2 340.9 353.8 333.2 332.2 322.2C324.5 318.3 329.7 306.1 322.7 302.1" stroke="#3c5166" stroke-width="3.05" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
-<path d="M523.1 389.8C520.4 398.7 493.8 405.2 472.5 401.2C438.9 383.6 337.6 335.1 350.4 326.0" stroke="#172e43" stroke-width="3.9000000000000004" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
-<path d="M523.1 389.8C520.4 398.7 493.8 405.2 472.5 401.2C438.9 383.6 337.6 335.1 350.4 326.0" stroke="#dc7459" stroke-width="2.7" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
-<path d="M509.6 383.9C504.3 394.1 485.0 398.7 467.1 393.6C442.3 379.4 379.0 348.9 398.4 344.5" stroke="#172e43" stroke-width="3.9000000000000004" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
-<path d="M509.6 383.9C504.3 394.1 485.0 398.7 467.1 393.6C442.3 379.4 379.0 348.9 398.4 344.5" stroke="#3a5066" stroke-width="2.7" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M523.1 389.8C520.4 398.7 493.8 405.2 472.5 401.2C438.9 383.6 341.1 328.5 366.8 325.3" stroke="#172e43" stroke-width="3.9000000000000004" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M523.1 389.8C520.4 398.7 493.8 405.2 472.5 401.2C438.9 383.6 341.1 328.5 366.8 325.3" stroke="#dc7459" stroke-width="2.7" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M509.6 383.9C504.3 394.1 485.0 398.7 467.1 393.6C442.3 379.4 379.0 348.9 397.5 344.2" stroke="#172e43" stroke-width="3.9000000000000004" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M509.6 383.9C504.3 394.1 485.0 398.7 467.1 393.6C442.3 379.4 379.0 348.9 397.5 344.2" stroke="#3a5066" stroke-width="2.7" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
 <path d="M660.1 405.8C665.9 382.9 696.7 376.2 717.4 392.0" stroke="#172e43" stroke-width="4.0" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
 <path d="M660.1 405.8C665.9 382.9 696.7 376.2 717.4 392.0" stroke="#db6c55" stroke-width="2.8" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
 <path d="M647.9 411.3C656.8 389.7 676.5 382.3 697.8 390.7" stroke="#172e43" stroke-width="4.0" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
@@ -81,24 +81,27 @@
 <path d="M775.9 443.0C806.1 454.5 845.5 473.6 877.4 488.6C908.0 497.0 942.3 502.8 966.4 506.6" stroke="#2d3b4d" stroke-width="6.8" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
 </g>
 <g id="led-branch" aria-label="Red LED, reverse protection diode and resistor">
-<path d="M341.8 329.8C348.4 314.1 357.1 317.4 365.8 339.0" stroke="#6d8194" stroke-width="3.02" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
-<path d="M341.8 329.8C348.4 314.1 357.1 317.4 365.8 339.0" stroke="#a1aeb6" stroke-width="1.82" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
-<polygon points="362.7,320.1 357.0,322.7 357.0,328.1 362.7,325.6" fill="#1d2230"/>
-<polygon points="345.0,318.0 357.0,322.7 357.0,328.1 345.0,323.5" fill="#302630"/>
-<polygon points="350.7,315.5 362.7,320.1 357.0,322.7 345.0,318.0" fill="#503842"/>
-<g transform="matrix(1.09 .42 -.95 .42 353.4 316.4)"><rect x="0" y="0" width="3" height="6" fill="#dfe3dd"/></g>
-<path d="M357.3 342.8C363.8 327.1 372.5 330.4 381.3 352.1" stroke="#6d8194" stroke-width="3.02" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
-<path d="M357.3 342.8C363.8 327.1 372.5 330.4 381.3 352.1" stroke="#a1aeb6" stroke-width="1.82" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
-<polygon points="380.2,333.4 373.6,336.3 373.6,342.1 380.2,339.1" fill="#a48261"/>
-<polygon points="358.3,330.4 373.6,336.3 373.6,342.1 358.3,336.2" fill="#a88d66"/>
-<polygon points="365.0,327.5 380.2,333.4 373.6,336.3 358.3,330.4" fill="#d8c397"/>
-<g transform="matrix(1.09 .42 -.95 .42 365.0 327.2)"><path d="M2.8 0V7M10.7 0V7" stroke="#776041" stroke-width="1.7"/><path d="M5.1 0V7M7.7 0V7" stroke="#353342" stroke-width="1.4"/></g>
-<path d="M358.9 322.2C361.1 311.1 365.1 300.8 365.1 295.6" stroke="#708799" stroke-width="3.3" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
-<path d="M358.9 322.2C361.1 311.1 365.1 300.8 365.1 295.6" stroke="#a9bac2" stroke-width="2.1" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
-<path d="M382.9 331.5C379.6 318.2 373.8 304.2 373.8 298.9" stroke="#708799" stroke-width="3.3" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
-<path d="M382.9 331.5C379.6 318.2 373.8 304.2 373.8 298.9" stroke="#a9bac2" stroke-width="2.1" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
-<g transform="matrix(1.09 .42 -.95 .42 369.4 297.2)"><ellipse rx="11" ry="10" fill="#b72c35" stroke="#7c2331" stroke-width="1.1"/></g>
-<path d="M 355.4 297.1 v -11 q0 -10 14 -11 q14 1 14 11 v 11 q-14 11 -28 0z" fill="url(#red)" stroke="#8b2635" stroke-width="1.05"/><path d="M 362.4 283.1 q2 -5 8 -5" fill="none" stroke="#ffd3c7" stroke-width="2.2" opacity=".78" stroke-linecap="round"/>
+<path d="M358.2 329.0C357.8 320.8 356.0 318.1 356.0 318.1" stroke="#718799" stroke-width="2.9" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M358.2 329.0C357.8 320.8 356.0 318.1 356.0 318.1" stroke="#a1aeb6" stroke-width="1.7" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M351.2 323.5C351.2 323.5 349.5 330.3 349.0 339.6" stroke="#718799" stroke-width="2.9" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M351.2 323.5C351.2 323.5 349.5 330.3 349.0 339.6" stroke="#a1aeb6" stroke-width="1.7" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M356.0 318.1L351.2 323.5" stroke="#483441" stroke-width="6.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M351.5 318.3L358.1 319.5" stroke="#d5dde1" stroke-width="1.55" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M357.5 335.8C358.6 327.4 365.1 325.2 365.1 325.2" stroke="#718799" stroke-width="2.9" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M357.5 335.8C358.6 327.4 365.1 325.2 365.1 325.2" stroke="#a1aeb6" stroke-width="1.7" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M381.4 331.5C381.4 331.5 387.8 338.7 388.9 347.9" stroke="#718799" stroke-width="2.9" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M381.4 331.5C381.4 331.5 387.8 338.7 388.9 347.9" stroke="#a1aeb6" stroke-width="1.7" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M365.1 325.2L381.4 331.5" stroke="#c9a977" stroke-width="6.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M370.2 325.0L365.4 327.1" stroke="#745941" stroke-width="1.25" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M373.6 326.3L368.9 328.4" stroke="#4a3d40" stroke-width="1.25" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M377.5 327.8L372.7 329.9" stroke="#4a3d40" stroke-width="1.25" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M381.1 329.2L376.3 331.3" stroke="#745941" stroke-width="1.25" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M375.3 321.5C375.3 310.6 390.1 298.2 390.1 291.3" stroke="#708799" stroke-width="3.3" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M375.3 321.5C375.3 310.6 390.1 298.2 390.1 291.3" stroke="#a9bac2" stroke-width="2.1" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M383.2 324.5C383.2 313.6 397.9 301.2 397.9 294.4" stroke="#708799" stroke-width="3.3" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M383.2 324.5C383.2 313.6 397.9 301.2 397.9 294.4" stroke="#a9bac2" stroke-width="2.1" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<g transform="matrix(1.09 .42 -.95 .42 394.0 292.8)"><ellipse rx="10.4" ry="9.3" fill="#b72c35" stroke="#7c2331" stroke-width="1.1"/></g>
+<path d="M 381.0 292.7 v -11 q0 -10 13 -11 q13 1 13 11 v 11 q-13 11 -26 0z" fill="url(#red)" stroke="#8b2635" stroke-width="1.05"/><path d="M 387.0 278.7 q2 -5 8 -5" fill="none" stroke="#ffd3c7" stroke-width="2.2" opacity=".78" stroke-linecap="round"/>
 </g>
 <g id="speaker" aria-label="Compact oval 8-ohm speaker mounted on the breadboard">
 <polygon points="376.1,301.0 329.6,321.6 329.6,323.7 376.1,303.1" fill="#7997a9" stroke="#809cad" stroke-width="1" stroke-linejoin="round"/>
@@ -253,12 +256,14 @@
 <circle cx="395.0" cy="141.0" r="3.4" class="target"/>
 <text x="46" y="158" class="label">Laptop audio</text>
 <text x="46" y="178" class="small">3.5 mm stereo TRS</text>
-<path d="M213.0 380.0L245.0 350.0L301.0 280.9" class="leader"/>
+<path d="M120.0 215.0L227.0 215.0L339.0 241.0L394.0 278.1" class="leader"/>
+<circle cx="394.0" cy="278.1" r="3.4" class="target"/>
+<text x="48" y="220" class="label">Red LED</text>
+<text x="48" y="240" class="small">Clear of the speaker housing</text>
+<path d="M116.0 380.0L212.0 380.0L245.0 350.0L301.0 280.9" class="leader"/>
 <circle cx="301.0" cy="280.9" r="3.4" class="target"/>
-<text x="46" y="385" class="label">Speaker and red LED</text>
-<text x="46" y="405" class="small">Side by side on the breadboard</text>
-<path d="M245 350L281 347L369.4 283.6" class="leader"/>
-<circle cx="369.4" cy="283.6" r="3.4" class="target"/>
+<text x="46" y="385" class="label">Speaker</text>
+<text x="46" y="405" class="small">On the open breadboard end</text>
 <path d="M595.0 167.0L570.0 167.0L459.1 332.5" class="leader"/>
 <circle cx="459.1" cy="332.5" r="3.4" class="target"/>
 <text x="596" y="133" class="label">Two LM386 modules</text>
@@ -280,8 +285,8 @@
 <circle cx="495.3" cy="397.4" r="3.4" class="target"/>
 <text x="824" y="534" class="label">Removable foam pads</text>
 <text x="824" y="554" class="small">Nonconductive, under each PCB</text>
-<path d="M267.0 472.0L233.0 472.0L370.2 331.9" class="leader"/>
-<circle cx="370.2" cy="331.9" r="3.4" class="target"/>
+<path d="M267.0 472.0L233.0 472.0L377.8 329.6" class="leader"/>
+<circle cx="377.8" cy="329.6" r="3.4" class="target"/>
 <text x="270" y="479" class="label">LED circuit</text>
 <text x="270" y="499" class="small">100 Ω resistor and protection diode</text>
 <text x="41" y="572" class="small">Illustrative placement. Follow the labels on your modules. The speaker leads go to the sound amplifier’s output screws.</text>

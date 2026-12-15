@@ -33,13 +33,13 @@ Use stripped solid-core wire from the screw terminals to the breadboard. With po
 
 ## 2. Mount and connect the speaker
 
-Secure the compact 8 Ω speaker to the unused end of the breadboard with removable double-sided foam tape on its frame or housing. Leave the sound opening and the nearby LED holes clear. The speaker's electrical connection goes directly to the two output screws on the Sound amplifier. If it has a factory plug, remove it and strip the ends with the unit unpowered. Keep the Sound amplifier close enough for the speaker leads to reach without tension. If needed, extend the pair with two insulated wire-to-wire connections.
+Dry-fit the compact 8 Ω speaker and LED together at the unused end of the breadboard before applying tape. Check from the participant's viewing position that the whole LED lens is visible beside the speaker. Secure the speaker with removable double-sided foam tape on its frame or housing and keep the sound opening clear. The speaker's electrical connection goes directly to the two output screws on the Sound amplifier. If it has a factory plug, remove it and strip the ends with the unit unpowered. Keep the Sound amplifier close enough for the speaker leads to reach without tension. If needed, extend the pair with two insulated wire-to-wire connections.
 
 ## 3. Assemble the LED branch
 
-Plug the red LED directly into the **closest exposed pair of breadboard rows beside the speaker housing**. Aim for a gap of a few millimetres between the LED body and the housing. Keep the speaker opening clear and point both sources toward the participant.
+Plug the red LED directly into an **exposed pair of breadboard strips beside and outside the speaker housing's footprint**. Leave a gap of a few millimetres between the LED body and the housing. Point both sources toward the participant and route jumpers clear of the LED lens and speaker opening.
 
-Use three electrically separate tie-point groups. For example, if the closest pair is at strips 13 and 14, use **A13–E13** for node **A**, **A14–E14** for node **B** and **A17–E17** for node **C**. Adjust the row numbers to suit the speaker's placement. The adjacent A and B rows take the two LED legs. Confirm the strips with a continuity meter. Use a separate hole for each lead or wire.
+Use three electrically separate tie-point groups. For example, use **A17–E17** for node **A**, **A18–E18** for node **B** and **A22–E22** for node **C**. Adjust the strip numbers to suit the speaker's placement. The two LED legs go in the adjacent strips for nodes A and B. Confirm the strips with a continuity meter. Use a separate hole for each lead or wire.
 
 | Node | Connections |
 | --- | --- |
