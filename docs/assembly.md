@@ -4,11 +4,15 @@ Use the [parts list](parts.md) and [solderless wiring diagram](assembly.svg). Th
 
 ## Mount the boards
 
-Mount the 830-point breadboard flat on a nonconductive base. Support a rigid insulating bridge from the base so it overlaps the rear of the breadboard by about **15–20 mm**. Leave the front rows and the speaker and LED end exposed. Start with about **15 mm of clearance below the bridge**, measured from the breadboard surface. Before fastening the bridge, check that the jumpers can reach the holes and that the short speaker leads can reach the Sound amplifier. Adjust the clearance and relative positions to suit the parts.
+Set the 830-point breadboard flat on a nonconductive surface, with the speaker and LED at one short end. Dry-fit all three modules **flat, components facing up**, in this order from that end.
 
-Mount the two LM386 modules and the USB-C PD board **flat, components facing up**, on the bridge. Use insulating standoffs or adhesive pads under clear areas of the PCBs. Place the modules side by side with their **long axes perpendicular to the breadboard's long edge** and parallel to the five-hole terminal strips. Starting near the speaker and LED end, arrange them **Sound → Light → USB-C power**.
+1. **Sound amplifier.** Place it close enough for the speaker's short leads to reach. Turn the board crosswise, parallel to the five-hole terminal strips. Face its input and power header toward the rear power rails and its output screws toward the front edge and the speaker.
+2. **Light amplifier.** Place it beside Sound in the same orientation. Route its output pair along the front edge to the three exposed LED strips beside the speaker.
+3. **USB-C PD board.** Place it at the opposite short end with the USB-C socket facing out and the DC screw terminals facing inward. Leave room to plug and unplug the cable and to turn the DC leads toward the rear rails.
 
-Face both amplifier **output screw terminals toward the exposed rows** and keep access to the input and power headers at the rear. Face the **USB-C receptacle outwards** so the power wires leave the opposite end toward the breadboard rails. Dry-fit the wires and the USB-C plug before fixing the modules. Support the bridge from the base so plugging in a cable places no load on the breadboard.
+Leave one pair of rear power rails and an accessible five-hole strip for each audio input. Check that you can insert the jumpers and reach the screws, trim controls and USB-C selectors before attaching the boards. Keep an open path for the load wires along the front.
+
+Use small pieces of **nonconductive, removable double-sided foam tape** between each PCB and the plastic breadboard. Place the tape on flat underside areas clear of solder joints and choose a thickness that keeps protruding pin ends clear of the breadboard. Keep the holes used for wiring uncovered. Steady the power board by its edges when plugging in or removing USB-C, and secure the cable to the base if you use one.
 
 ## 1. Wire the inputs and power
 
@@ -23,9 +27,9 @@ Leave the [USB-C supply](usb-power.md) and the laptop disconnected while wiring.
 | USB-C PD board's ground | Common ground |
 | Ground connection on both amplifiers | Common ground |
 
-Use a breadboard rail for common ground and a separate rail for +9 V. Put the laptop sleeve and the supply negative on the ground rail. Connect each amplifier's input, ground and supply pins with female-to-male leads. Push the female ends onto the amplifier pins and the male ends into the breadboard. If the module has separate labelled signal and power ground pins, connect both to common ground. Keep the tip and ring wires on separate breadboard rows.
+Use the rear red rail for **+9 V** and the rear blue rail for **common ground**. Feed them from the PD board and connect the laptop sleeve to the ground rail. Route tip and ring to **two separate five-hole terminal strips** and connect each strip to its amplifier's IN pin. Use female-to-male jumpers from the amplifier headers to the rails and signal strips. If the module has separate labelled signal and power ground pins, connect both to common ground.
 
-Use stripped solid-core wire from the screw terminals to the breadboard. If you need to bridge a split rail or connect two breadboard rows, use a male-to-male jumper or a short length of stripped solid-core wire. Verify continuity across any bridge with power disconnected.
+Use stripped solid-core wire from the screw terminals to the breadboard. With power disconnected, check continuity along each rail between the PD feed and both amplifier taps. If a rail splits between those points, bridge its two sections with a male-to-male jumper or a short piece of stripped solid-core wire and check it again.
 
 ## 2. Mount and connect the speaker
 
