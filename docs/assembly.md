@@ -1,0 +1,41 @@
+# Assemble the device
+
+Use the [parts list](parts.md) and [editable diagram](assembly.svg). All connections use screw terminals, push-on jumper leads or the breadboard. The diagram shows electrical connections. Follow the markings on your modules and adapters for the physical pin positions.
+
+## 1. Wire the inputs and power
+
+Leave the 9 V supply and the laptop disconnected while wiring. Label the two amplifier boards **Sound** and **Light**. Strip enough insulation for the screw clamps and keep exposed wire inside the terminals.
+
+| From | To |
+| --- | --- |
+| 3.5 mm plug tip (left) | Sound amplifier audio input |
+| 3.5 mm plug ring (right) | Light amplifier audio input |
+| 3.5 mm plug sleeve | Common ground |
+| Barrel socket positive | 9 V input on both amplifiers |
+| Barrel socket negative | Common ground |
+| Ground connection on both amplifiers | Common ground |
+
+Use a breadboard rail for common ground and a separate rail for +9 V. Put the laptop sleeve and the supply negative on the ground rail. Run separate jumper leads from each amplifier's ground and supply pins to those rails. If the module has separate labelled signal and power ground pins, connect both to common ground. Check continuity across any rail breaks. Keep the tip and ring wires on separate breadboard rows.
+
+## 2. Connect the speaker
+
+Clamp the passive 8 Ω speaker's two leads into the two output screws on the Sound amplifier. If the speaker comes with a plug, cut off the plug and strip the two ends. Attach the speaker and red LED close together on a nonconductive support, and screen the modules' power indicators from the participant.
+
+## 3. Assemble the LED branch
+
+Choose three electrically separate tie-point groups on the breadboard. For example, on a board with standard five-hole strips use **A10–E10** for node **A**, **A13–E13** for node **B** and **A16–E16** for node **C**. Confirm the strips with a continuity meter. Use a separate hole for each lead or wire.
+
+| Node | Connections |
+| --- | --- |
+| **A** | Light amplifier output +, LED anode, 1N4148 cathode (striped end) |
+| **B** | LED cathode, 1N4148 anode, one end of the 100 Ω resistor |
+| **C** | Other end of the 100 Ω resistor, Light amplifier output − |
+
+Check the LED's polarity against its datasheet. With this wiring the LED conducts on one half-cycle and the 1N4148 conducts on the other. **The 100 Ω resistor stays in series on both half-cycles.** Both load wires return to their respective amplifier's output terminals.
+
+## 4. Check before powering up
+
+1. With power disconnected, check continuity from each plug contact to its intended input. Check that the two input signal wires are separate and that the +9 V and ground rails have no direct short.
+2. Verify the barrel socket's polarity with a multimeter before connecting it to the amplifiers. Then disconnect the supply while attaching the leads.
+3. Confirm the LED and 1N4148 point in opposite directions and the resistor bridges only nodes B and C. Check each terminal with a gentle tug and secure the cables with strain relief.
+4. Turn both amplifier trims to minimum. Connect the laptop and follow the [commissioning guide](commissioning.md) to set system volume to **100%** and check the sound and light at controlled levels.
