@@ -1,23 +1,23 @@
 # Audiovisual Simultaneity Hardware
 
-A breadboard prototype for presenting sound and red light at programmable offsets. The laptop plays a stereo PCM file through a **Vention CDKHB USB-A audio adapter**, which has no physical volume controls. A fixed-gain PAM8406 stereo board in Class AB drives the speaker and LED on separate output pairs. The speaker has a fixed 100 Ω series resistor that limits its load on USB power. The LED branch uses a 470 Ω resistor and a reverse-protection diode.
+A direct-wired prototype for presenting sound and red light at programmable offsets. A **Vention CDKHB USB-A audio adapter** with no physical volume controls plays stereo PCM. Its left channel drives an 8 Ω speaker through a fixed 100 Ω series resistor. Its right channel drives a red LED through a fixed 470 Ω resistor, with a 1N4148 protecting the LED on negative half-cycles. One fixed-gain PAM8406 stereo module in Class AB drives both loads on separate output pairs.
 
-A second **laptop USB-A port** feeds the 5 V rails through a pigtail. This setup needs a suitable port and a bench check of startup current and the intended stimulus levels. The build uses one amplifier module and three solder joints. [Parts list](docs/parts.md) · [USB-A power](docs/usb-power.md)
+A second **laptop USB-A port** supplies 5 V directly to the amplifier's K3 pads through a passive pigtail. The amplifier, speaker and unobstructed LED mount on a small insulating plate. The two insulated load assemblies plug into the amplifier's screw terminals. [USB-A power](docs/usb-power.md)
 
-![Fixed-gain board on the breadboard, with USB-A audio and power connections and the red LED beside the speaker](docs/physical-render.svg)
+![Direct-wired tester on an insulating base, with the red LED beside the speaker and two laptop USB-A connections](docs/physical-render.svg)
 
-1. [Parts and prices](docs/parts.md)
+1. [Parts, suppliers and prices](docs/parts.md)
 2. [Assembly and mounting](docs/assembly.md)
 3. [Commissioning, intensity matching and timing](docs/commissioning.md)
 
 ## Editable drawings
 
 - [Circuit schematic](docs/circuit.svg)
-- [Breadboard wiring](docs/assembly.svg)
+- [Assembly wiring and mounting](docs/assembly.svg)
 - [Physical rendering](docs/physical-render.svg)
 - [5 V USB-A wiring](docs/usb-power.svg)
 
-Select the specified adapter and set system volume to **100%** with playback stopped. Start with low digital stimulus amplitudes. The right-channel burst produces a train of light pulses. Measure both intensities and onsets, and check for cross-cues before collecting data. The output levels and USB-A power behaviour of this revision await bench validation.
+With playback stopped, select the USB audio adapter in Windows or macOS and set system volume to **100%** where the system exposes a control. Start with low digital stimulus amplitudes. The right-channel burst produces a train of light pulses. Measure sound level, optical output, physical onsets and any unintended cues before collecting data. This revision awaits electrical and stimulus verification on the intended laptop.
 
 The use of a common sound card for stimulus generation and physical sensors for timing calibration follows [Di Luca, Machulla and Ernst (2009), Figure 3](https://massimilianodiluca.info/publication/di-luca-2009/Di-Luca-2009.pdf#page=4).
 

@@ -17,6 +17,8 @@
 
 ## Verify isolation and timing
 
-1. Run left-only, right-only and simultaneous trials at the largest intended levels. Check for light during left-only trials and for any audible cue during right-only trials. Compare each modality's intensity and onset with its result when both are active. Check for hum and monitor the 5 V rail and current at startup and under the largest simultaneous load. Repeat if the port, laptop or charging state changes.
+1. Run left-only, right-only and simultaneous trials at the largest intended levels. Check for light during left-only trials and for any audible cue during right-only trials. Compare each modality's intensity and onset with its result when both are active. Check for hum and monitor the voltage at K3 and USB-A current at startup and under the largest simultaneous load. Repeat if the port, laptop or charging state changes.
 2. Record the microphone at the ear position and the photodiode on the same clock. Use fixed onset criteria above the sensor noise and fix the recording gain. Repeat at nominal zero offset and with each modality leading. Define physical asynchrony as **sound onset minus light onset**. Positive values mean sound arrives later. [Photodiode and microphone timing method](https://psychtoolbox.org/docs/PsychPortAudioTimingTest)
 3. Record mean and trial-to-trial standard deviation of physical asynchrony at each programmed offset. Also record adapter and amplifier IDs, software settings, digital levels, geometry, optical metric and SPL. Compare builds against the study's tolerances. Recalibrate after changes in positioning, hardware or playback settings.
+
+The PAM8406 datasheet specifies **95 dB typical chip-level separation** at 1 kHz, 5 V and 0.5 W into 8 Ω. Measure cue leakage with the actual dongle and both loads installed. [PAM8406 datasheet, p. 4](https://www.diodes.com/datasheet/download/PAM8406.pdf#page=4)

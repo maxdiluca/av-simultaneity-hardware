@@ -1,269 +1,150 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1160" height="734" viewBox="0 0 1160 734" role="img" aria-labelledby="title description">
-  <title id="title">Fixed-gain stereo audiovisual tester breadboard wiring</title>
-  <desc id="description">Top view of an 830-point breadboard with a Waveshare 8 ohm speaker taped at the left, a nearby red LED and one Soldered PAM8406 amplifier mounted on insulating foam to the right. The Vention USB-A DAC drives K1 through a stereo male-to-male 3.5 millimetre TRS lead. A second laptop USB-A port supplies 5 volts through the Adafruit 4448 pigtail. Use male-to-male jumpers from red to the rear 5 volt rail and black to the rear ground rail. Insulate the unused D plus and D minus leads. Solder leads to K3 VCC, GND and MODE, then plug VCC into 5 volts and GND and MODE into ground for Class AB. Speaker L plus at K5 goes to J24. A 100 ohm resistor spans G24 to G21. Speaker positive goes to J21 and speaker negative to K5 L minus. LED R plus at K4 goes to J12. A 470 ohm resistor spans G12 to G16. The 1N4148 striped cathode goes in H16 and its other lead in H17. The LED anode is in I16 and cathode in I17. K4 R minus goes to J17. Each bridged output pair serves only its own load.</desc>
+<svg xmlns="http://www.w3.org/2000/svg" width="1160" height="780" viewBox="0 0 1160 780" role="img" aria-labelledby="title description">
+  <title id="title">Direct-wired audiovisual tester assembly</title>
+  <desc id="description">Top wiring view of a roughly 110 by 60 millimetre insulating plate. Tape the Waveshare 20 by 30 millimetre 8 ohm speaker at left with its grille up. Fix the unobstructed 5 millimetre red LED beside it. Mount the Soldered PAM8406 at right on insulating pads. Connect K5 L plus through a heat-shrunk 100 ohm series resistor to speaker positive and connect speaker negative to L minus. Connect K4 R plus through a heat-shrunk 470 ohm resistor to the LED anode. Connect the LED cathode directly to R minus. Connect the striped 1N4148 cathode to the LED anode and its other lead to the LED cathode. Insulate the soldered joins. The red and black female sockets from the Adafruit 4448 USB-A pigtail mate with male pin tails. Red feeds K3 VCC and black feeds K3 GND. A short soldered strap ties MODE to local GND for Class AB. Insulate D plus and D minus separately. Connect the Vention CDKHB USB-A DAC to K1 using a stereo 3.5 millimetre TRS cable. Fix both cable jackets to the plate. Each bridged output pair goes only to its own load.</desc>
   <style>
     text {font-family:system-ui,-apple-system,sans-serif;fill:#172a3b}
     .title {font-size:34px;font-weight:720;letter-spacing:-.7px}
     .subtitle {font-size:17px;fill:#40566b}
-    .heading {font-size:17px;font-weight:700}
-    .label {font-size:13px;font-weight:700}
+    .heading {font-size:18px;font-weight:700}
+    .label {font-size:14px;font-weight:700}
     .body {font-size:14px;fill:#40566b}
     .small {font-size:12px;fill:#40566b}
-    .index {font-size:10px;text-anchor:middle;fill:#536679}
-    .active {font-weight:760;fill:#56348b}
-    .card {fill:#fff;stroke:#c9d7e1;stroke-width:1.3}
-    .halo {paint-order:stroke;stroke:#fff;stroke-width:3.5;stroke-linejoin:round}
-    .wire,.component {fill:none;stroke-width:3;stroke-linecap:round;stroke-linejoin:round}
-    .audio {stroke:#40556a}
-    .positive {stroke:#b63c37}
-    .ground {stroke:#31699a}
+    .wire {fill:none;stroke-width:3.2;stroke-linecap:round;stroke-linejoin:round}
     .speaker {stroke:#08796f}
     .light {stroke:#6943a0}
-    .return {stroke-dasharray:5 4}
-    .under {fill:none;stroke:#fafbfd;stroke-width:8;stroke-linecap:round}
-    .hole {fill:#8290a0}
+    .positive {stroke:#b63c37}
+    .ground {stroke:#40556a}
+    .return {stroke-dasharray:6 4}
     .dot {stroke:#fff;stroke-width:1.4}
     .center {text-anchor:middle}
   </style>
   <defs>
-    <g id="strip">
-      <path d="M0 227V295M0 344V412" stroke="#e3e9ee" stroke-width="4.5"/>
-      <g class="hole">
-        <circle cy="227" r="2"/><circle cy="244" r="2"/><circle cy="261" r="2"/><circle cy="278" r="2"/><circle cy="295" r="2"/>
-        <circle cy="344" r="2"/><circle cy="361" r="2"/><circle cy="378" r="2"/><circle cy="395" r="2"/><circle cy="412" r="2"/>
-      </g>
-    </g>
-    <pattern id="rail-slots" width="16.5" height="20" patternUnits="userSpaceOnUse">
-      <circle cx="8.25" cy="10" r="2" fill="#fff" opacity=".83"/>
-    </pattern>
-    <pattern id="grille" width="10" height="10" patternUnits="userSpaceOnUse">
-      <circle cx="5" cy="5" r="2.2" fill="#172b3b"/>
+    <pattern id="grille" width="12" height="12" patternUnits="userSpaceOnUse">
+      <circle cx="6" cy="6" r="2.6" fill="#193143"/>
     </pattern>
   </defs>
 
-  <rect width="1160" height="734" fill="#fff"/>
-  <text x="36" y="54" class="title">Breadboard wiring</text>
-  <text x="36" y="82" class="subtitle">One fixed-gain stereo amplifier · Top view · Rear A–E, front F–J</text>
-  <rect x="29" y="132" width="1102" height="335" rx="15" fill="#f1f5f8" stroke="#c6d3df" stroke-width="1.4"/>
-  <rect x="59" y="216" width="1055" height="202" rx="6" fill="#fafbfd" stroke="#d8e0e5"/>
-  <rect x="60" y="307" width="1053" height="23" rx="3" fill="#d8e0e6"/>
+  <rect width="1160" height="780" fill="#fff"/>
+  <text x="36" y="54" class="title">Direct-wired assembly</text>
+  <text x="36" y="82" class="subtitle">Top view · Approximate layout on a 110 × 60 mm insulating base</text>
 
-  <g aria-label="Breadboard power rails">
-    <path d="M63 156H578M602 156H1108" class="wire positive"/>
-    <path d="M63 181H578M602 181H1108" class="wire ground"/>
-    <rect x="63" y="146" width="515" height="20" fill="url(#rail-slots)"/>
-    <rect x="602" y="146" width="506" height="20" fill="url(#rail-slots)"/>
-    <g transform="translate(0 25)">
-      <rect x="63" y="146" width="515" height="20" fill="url(#rail-slots)"/>
-      <rect x="602" y="146" width="506" height="20" fill="url(#rail-slots)"/>
-    </g>
-    <path d="M63 436H578M602 436H1108" class="wire positive" opacity=".33"/>
-    <path d="M63 452H578M602 452H1108" class="wire ground" opacity=".33"/>
-    <text x="53" y="160" class="label" text-anchor="end">+</text>
-    <text x="53" y="185" class="label" text-anchor="end">−</text>
-    <text x="53" y="440" class="label" text-anchor="end">+</text>
-    <text x="53" y="456" class="label" text-anchor="end">−</text>
+  <rect x="42" y="117" width="1076" height="586" rx="20" fill="#f3f6f8" stroke="#c7d4de" stroke-width="1.6"/>
+  <path d="M65 145V133H77M1083 133H1095V145M65 675V687H77M1083 687H1095V675" fill="none" stroke="#d3dfe6" stroke-width="1.4"/>
+
+  <g aria-label="USB-A pigtail power and Class AB mode strap">
+    <path d="M805 131V275" class="wire positive"/>
+    <path d="M853 131V275M853 247H906V275" class="wire ground"/>
+    <rect x="790" y="122" width="78" height="13" rx="5" fill="#c4d2db" stroke="#95a8b6"/>
+    <text x="780" y="132" class="small" text-anchor="end">Cable anchor</text>
+
+    <rect x="795" y="174" width="20" height="33" rx="4" fill="#d7a09d" stroke="#a95050"/>
+    <path d="M795 190H815" class="wire positive"/>
+    <rect x="843" y="174" width="20" height="33" rx="4" fill="#b9c7d2" stroke="#788da0"/>
+    <path d="M843 190H863" class="wire ground"/>
+    <text x="786" y="184" class="label" text-anchor="end">Red · +5 V</text>
+    <text x="871" y="224" class="small">Black · GND</text>
+    <text x="786" y="205" class="small" text-anchor="end">Female sockets and insulated male pin tails</text>
+
+    <path d="M922 159V199M950 159V199" class="wire ground"/>
+    <rect x="916" y="192" width="12" height="19" rx="3" fill="#8c9cab" stroke="#657c8e"/>
+    <rect x="944" y="192" width="12" height="19" rx="3" fill="#8c9cab" stroke="#657c8e"/>
+    <text x="964" y="147" class="small">ADA4448 pigtail</text>
+    <text x="964" y="165" class="small">Second laptop USB-A port</text>
+    <text x="965" y="196" class="small">D+ and D−</text>
+    <text x="965" y="213" class="small">Insulate separately</text>
+    <circle cx="853" cy="247" r="4.4" fill="#40556a" class="dot"/>
+    <text x="921" y="251" class="label">Local GND–MODE strap</text>
   </g>
 
-  <g aria-label="Breadboard strips. All signals use the front F to J bank.">
-    <path d="M253.5 344V412M319.5 344V412M336 344V412" stroke="#d8c9ee" stroke-width="8"/>
-    <path d="M402 344V412M451.5 344V412" stroke="#a6dcd1" stroke-width="8"/>
-    <use href="#strip" x="72"/>
-    <use href="#strip" x="88.5"/>
-    <use href="#strip" x="105"/>
-    <use href="#strip" x="121.5"/>
-    <use href="#strip" x="138"/>
-    <use href="#strip" x="154.5"/>
-    <use href="#strip" x="171"/>
-    <use href="#strip" x="187.5"/>
-    <use href="#strip" x="204"/>
-    <use href="#strip" x="220.5"/>
-    <use href="#strip" x="237"/>
-    <use href="#strip" x="253.5"/>
-    <use href="#strip" x="270"/>
-    <use href="#strip" x="286.5"/>
-    <use href="#strip" x="303"/>
-    <use href="#strip" x="319.5"/>
-    <use href="#strip" x="336"/>
-    <use href="#strip" x="352.5"/>
-    <use href="#strip" x="369"/>
-    <use href="#strip" x="385.5"/>
-    <use href="#strip" x="402"/>
-    <use href="#strip" x="418.5"/>
-    <use href="#strip" x="435"/>
-    <use href="#strip" x="451.5"/>
-    <use href="#strip" x="468"/>
-    <use href="#strip" x="484.5"/>
-    <use href="#strip" x="501"/>
-    <use href="#strip" x="517.5"/>
-    <use href="#strip" x="534"/>
-    <use href="#strip" x="550.5"/>
-    <use href="#strip" x="567"/>
-    <use href="#strip" x="583.5"/>
-    <use href="#strip" x="600"/>
-    <use href="#strip" x="616.5"/>
-    <use href="#strip" x="633"/>
-    <use href="#strip" x="649.5"/>
-    <use href="#strip" x="666"/>
-    <use href="#strip" x="682.5"/>
-    <use href="#strip" x="699"/>
-    <use href="#strip" x="715.5"/>
-    <use href="#strip" x="732"/>
-    <use href="#strip" x="748.5"/>
-    <use href="#strip" x="765"/>
-    <use href="#strip" x="781.5"/>
-    <use href="#strip" x="798"/>
-    <use href="#strip" x="814.5"/>
-    <use href="#strip" x="831"/>
-    <use href="#strip" x="847.5"/>
-    <use href="#strip" x="864"/>
-    <use href="#strip" x="880.5"/>
-    <use href="#strip" x="897"/>
-    <use href="#strip" x="913.5"/>
-    <use href="#strip" x="930"/>
-    <use href="#strip" x="946.5"/>
-    <use href="#strip" x="963"/>
-    <use href="#strip" x="979.5"/>
-    <use href="#strip" x="996"/>
-    <use href="#strip" x="1012.5"/>
-    <use href="#strip" x="1029"/>
-    <use href="#strip" x="1045.5"/>
-    <use href="#strip" x="1062"/>
-    <use href="#strip" x="1078.5"/>
-    <use href="#strip" x="1095"/>
-    <text x="72" y="214" class="index">1</text>
-    <text x="138" y="214" class="index">5</text>
-    <text x="220.5" y="214" class="index">10</text>
-    <text x="253.5" y="214" class="index active">12</text>
-    <text x="319.5" y="214" class="index active">16</text>
-    <text x="336" y="214" class="index active">17</text>
-    <text x="402" y="214" class="index active">21</text>
-    <text x="451.5" y="214" class="index active">24</text>
-    <text x="550.5" y="214" class="index">30</text>
-    <text x="633" y="214" class="index">35</text>
-    <text x="715.5" y="214" class="index">40</text>
-    <text x="798" y="214" class="index">45</text>
-    <text x="880.5" y="214" class="index">50</text>
-    <text x="963" y="214" class="index">55</text>
-    <text x="1045.5" y="214" class="index">60</text>
-    <text x="1095" y="214" class="index">63</text>
-    <text x="48" y="231" class="index">A</text><text x="48" y="248" class="index">B</text>
-    <text x="48" y="265" class="index">C</text><text x="48" y="282" class="index">D</text>
-    <text x="48" y="299" class="index">E</text><text x="48" y="348" class="index">F</text>
-    <text x="48" y="365" class="index">G</text><text x="48" y="382" class="index">H</text>
-    <text x="48" y="399" class="index">I</text><text x="48" y="416" class="index">J</text>
+  <g aria-label="Waveshare passive speaker at the left">
+    <rect x="104" y="295" width="264" height="176" rx="15" fill="#dce7ec" stroke="#acbfc9" stroke-width="2"/>
+    <rect x="115" y="306" width="242" height="154" rx="11" fill="#3b5161"/>
+    <rect x="133" y="325" width="206" height="116" rx="10" fill="url(#grille)"/>
+    <circle cx="368" cy="326" r="4.8" fill="#08796f" class="dot"/>
+    <circle cx="368" cy="371" r="4.8" fill="#08796f" class="dot"/>
+    <text x="104" y="505" class="heading">8 Ω speaker</text>
+    <text x="104" y="525" class="body">Waveshare 20 × 30 mm</text>
+    <text x="104" y="545" class="small">Tape down with the grille up.</text>
   </g>
 
-  <g aria-label="DAC audio input and USB-A pigtail power wiring">
-    <path d="M699 129V231" class="under"/>
-    <path d="M699 129V231" class="wire audio"/>
-    <rect x="692" y="118" width="14" height="15" rx="3" fill="#52677c"/>
-    <text x="686" y="112" text-anchor="end" class="label">Vention USB-A DAC · stereo male-to-male TRS</text>
-
-    <text x="1127" y="112" class="label" text-anchor="end">ADA4448 · second laptop USB-A port</text>
-    <path d="M1056 123V156" class="wire positive"/>
-    <path d="M1089 123V181" class="under"/>
-    <path d="M1089 123V181" class="wire ground"/>
-    <text x="1046" y="144" class="small halo" text-anchor="end">Red +5 V</text>
-    <text x="1077" y="174" class="small halo" text-anchor="end">Black GND</text>
-    <circle cx="1056" cy="156" r="4.5" fill="#b63c37" class="dot"/>
-    <circle cx="1089" cy="181" r="4.5" fill="#31699a" class="dot"/>
-    <text x="1126" y="202" class="small halo" text-anchor="end">Insulate D+ and D−.</text>
-
-    <path d="M822 231V156" class="under"/>
-    <path d="M822 231V156" class="wire positive"/>
-    <path d="M859 231V181M897 231V181" class="wire ground"/>
-    <circle cx="822" cy="156" r="4.5" fill="#b63c37" class="dot"/>
-    <circle cx="859" cy="181" r="4.5" fill="#31699a" class="dot"/>
-    <circle cx="897" cy="181" r="4.5" fill="#31699a" class="dot"/>
+  <g aria-label="Speaker output pair K5">
+    <path d="M368 326H665" class="wire speaker"/>
+    <path d="M368 371H665" class="wire speaker return"/>
+    <rect x="472" y="313" width="103" height="26" rx="10" fill="#deefec" stroke="#8db3aa"/>
+    <path d="M488 326H558" class="wire speaker"/>
+    <rect x="499" y="320" width="48" height="12" rx="6" fill="#e9ce97" stroke="#a28148"/>
+    <path d="M508 321V331M517 321V331M527 321V331M538 321V331" stroke="#8a5b34" stroke-width="1.6"/>
+    <text x="523" y="305" class="label center">100 Ω</text>
+    <text x="523" y="356" class="small center">Heat-shrink over resistor and joints</text>
+    <text x="381" y="320" class="small">Speaker +</text>
+    <text x="381" y="389" class="small">Speaker −</text>
   </g>
 
-  <g aria-label="Waveshare speaker mounting and K5 sound connections">
-    <rect x="79" y="234" width="141" height="107" rx="12" fill="#dce7ec" stroke="#adbfc9" stroke-width="2"/>
-    <rect x="89" y="243" width="121" height="89" rx="8" fill="#394d5b"/>
-    <rect x="99" y="253" width="101" height="69" rx="6" fill="url(#grille)"/>
-    <text x="83" y="371" class="label halo">8 Ω Waveshare speaker</text>
-    <text x="83" y="391" class="small halo">Taped to the breadboard</text>
-    <path d="M220 275H661" class="wire speaker return"/>
-    <text x="338" y="267" class="label halo">Speaker − directly to K5 L−</text>
-    <path d="M661 313H470V424H451.5V412" class="wire speaker"/>
-    <text x="483" y="305" class="label halo">K5 L+ → J24</text>
-    <circle cx="220" cy="275" r="4.4" fill="#08796f" class="dot"/>
-    <circle cx="451.5" cy="412" r="4.4" fill="#08796f" class="dot"/>
+  <g aria-label="Red LED and reverse-parallel protection diode on the K4 output pair">
+    <circle cx="408" cy="505" r="21" fill="#c72f49" stroke="#871b32" stroke-width="2"/>
+    <path d="M391 517Q404 530 424 514" fill="none" stroke="#96213a" stroke-width="1.3"/>
+    <circle cx="402" cy="499" r="6" fill="#f98b9b"/>
+    <text x="407" y="575" class="heading center">5 mm red LED</text>
+    <text x="407" y="596" class="small center">Fasten the body beside the speaker.</text>
+
+    <path d="M427 494H460V459H665M427 515H460V538H665" class="wire light"/>
+    <text x="441" y="485" class="small">Anode</text>
+    <text x="467" y="555" class="small">Cathode</text>
+    <rect x="504" y="446" width="50" height="26" rx="9" fill="#e7e0f2" stroke="#b4a8cc"/>
+    <rect x="504" y="525" width="50" height="26" rx="9" fill="#e7e0f2" stroke="#b4a8cc"/>
+    <path d="M507 459H553M507 538H553M529 459V538" class="wire light"/>
+    <rect x="524" y="476" width="10" height="36" rx="4" fill="#d58d58" stroke="#955c34"/>
+    <path d="M525 481H533" stroke="#252834" stroke-width="3"/>
+    <circle cx="529" cy="459" r="4.8" fill="#6943a0" class="dot"/>
+    <circle cx="529" cy="538" r="4.8" fill="#6943a0" class="dot"/>
+    <text x="540" y="493" class="label">1N4148</text>
+    <text x="540" y="512" class="small">Stripe to anode</text>
+
+    <rect x="557" y="446" width="89" height="26" rx="9" fill="#e7e0f2" stroke="#b4a8cc"/>
+    <path d="M559 459H646" class="wire light"/>
+    <rect x="578" y="453" width="47" height="12" rx="6" fill="#e9ce97" stroke="#a28148"/>
+    <path d="M585 454V464M593 454V464M603 454V464M616 454V464" stroke="#8a5b34" stroke-width="1.6"/>
+    <text x="602" y="439" class="label center">470 Ω</text>
+    <path d="M553 569H545L537 552" fill="none" stroke="#879bab" stroke-width="1.2"/>
+    <text x="559" y="573" class="small">Insulated joins</text>
   </g>
 
-  <g aria-label="Soldered SOL-333269 stereo PAM8406 amplifier">
-    <rect x="661" y="231" width="306" height="166" rx="11" fill="#e3edf1" stroke="#94b1c2" stroke-width="1.5"/>
-    <text x="679" y="255" class="small">K1 TRS</text>
-    <text x="786" y="255" class="small">K3</text>
-    <text x="822" y="255" class="small center">VCC</text>
-    <text x="859" y="271" class="small center">GND</text>
-    <text x="897" y="255" class="small center">MODE</text>
-    <text x="678" y="279" class="small">L−</text>
-    <text x="699" y="300" class="small">K5</text>
-    <text x="678" y="317" class="small">L+</text>
-    <text x="734" y="333" class="heading">PAM8406 stereo amplifier</text>
-    <text x="735" y="355" class="small">Soldered SOL-333269 · Class AB</text>
-    <text x="735" y="374" class="small">Flat on insulating foam tape</text>
-    <text x="706" y="386" class="small center">R−</text>
-    <text x="728" y="386" class="small center">K4</text>
-    <text x="751" y="386" class="small center">R+</text>
-    <circle cx="699" cy="231" r="4.6" fill="#40556a" class="dot"/>
-    <circle cx="822" cy="231" r="4.6" fill="#b63c37" class="dot"/>
-    <circle cx="859" cy="231" r="4.6" fill="#31699a" class="dot"/>
-    <circle cx="897" cy="231" r="4.6" fill="#31699a" class="dot"/>
-    <circle cx="661" cy="275" r="4.8" fill="#08796f" class="dot"/>
-    <circle cx="661" cy="313" r="4.8" fill="#08796f" class="dot"/>
+  <g aria-label="Stereo amplifier and input cable">
+    <rect x="659" y="281" width="342" height="315" rx="13" fill="#d5e1e7"/>
+    <rect x="665" y="275" width="330" height="311" rx="12" fill="#e3edf1" stroke="#94b1c2" stroke-width="1.5"/>
+    <text x="690" y="306" class="small">K3 · power and mode</text>
+    <text x="805" y="295" class="small center">VCC</text>
+    <text x="853" y="295" class="small center">GND</text>
+    <text x="906" y="295" class="small center">MODE</text>
+    <circle cx="805" cy="275" r="4.8" fill="#b63c37" class="dot"/>
+    <circle cx="853" cy="275" r="4.8" fill="#40556a" class="dot"/>
+    <circle cx="906" cy="275" r="4.8" fill="#40556a" class="dot"/>
+
+    <circle cx="665" cy="326" r="4.8" fill="#08796f" class="dot"/>
+    <circle cx="665" cy="371" r="4.8" fill="#08796f" class="dot"/>
+    <text x="680" y="331" class="label">L+</text>
+    <text x="680" y="376" class="label">L−</text>
+    <text x="704" y="353" class="small">K5</text>
+
+    <circle cx="665" cy="459" r="4.8" fill="#6943a0" class="dot"/>
+    <circle cx="665" cy="538" r="4.8" fill="#6943a0" class="dot"/>
+    <text x="680" y="464" class="label">R+</text>
+    <text x="680" y="543" class="label">R−</text>
+    <text x="704" y="502" class="small">K4</text>
+
+    <text x="736" y="404" class="heading">PAM8406 stereo amplifier</text>
+    <text x="737" y="427" class="body">Soldered SOL-333269 · Class AB</text>
+    <text x="737" y="550" class="small">Fix the PCB flat on insulating pads.</text>
+
+    <path d="M995 451H1127" class="wire ground"/>
+    <rect x="987" y="441" width="20" height="20" rx="4" fill="#40556a"/>
+    <rect x="1040" y="441" width="14" height="20" rx="4" fill="#c4d2db" stroke="#95a8b6"/>
+    <text x="980" y="455" class="label" text-anchor="end">K1</text>
+    <text x="1093" y="484" class="small" text-anchor="end">Stereo 3.5 mm TRS lead</text>
+    <text x="1093" y="503" class="small" text-anchor="end">From Vention CDKHB DAC</text>
   </g>
 
-  <g aria-label="Front LED branch and speaker series resistor">
-    <path d="M751 397V515H253.5V412M706 397V484H336V412" class="under"/>
-    <path d="M751 397V515H253.5V412" class="wire light"/>
-    <path d="M706 397V484H336V412" class="wire light return"/>
-    <circle cx="751" cy="397" r="4.5" fill="#6943a0" class="dot"/>
-    <circle cx="706" cy="397" r="4.5" fill="#6943a0" class="dot"/>
-    <circle cx="253.5" cy="412" r="4.5" fill="#6943a0" class="dot"/>
-    <circle cx="336" cy="412" r="4.5" fill="#6943a0" class="dot"/>
-    <text x="271" y="507" class="label halo">K4 R+ → J12</text>
-    <text x="350" y="477" class="label halo">K4 R− → J17</text>
-
-    <path d="M220 308H241V428H402V412" class="under"/>
-    <path d="M220 308H241V428H402V412" class="wire speaker"/>
-    <circle cx="220" cy="308" r="4.4" fill="#08796f" class="dot"/>
-    <circle cx="402" cy="412" r="4.4" fill="#08796f" class="dot"/>
-    <text x="365" y="445" class="small halo">Speaker + → J21</text>
-
-    <path d="M253.5 361H319.5M402 361H451.5" class="component" stroke="#595060"/>
-    <rect x="265" y="356" width="42" height="10" rx="5" fill="#dec18d" stroke="#8f6d41"/>
-    <path d="M274 357V365M281 357V365M287 357V365M300 357V365" stroke="#6d4952" stroke-width="1.4"/>
-    <rect x="409" y="356" width="35" height="10" rx="5" fill="#dec18d" stroke="#8f6d41"/>
-    <path d="M416 357V365M422 357V365M429 357V365M438 357V365" stroke="#764538" stroke-width="1.4"/>
-    <text x="426" y="352" class="small center halo">100 Ω</text>
-    <path d="M319.5 378H336" class="component" stroke="#6a5869"/>
-    <circle cx="319.5" cy="378" r="5.8" fill="#de8655" stroke="#463541" stroke-width="2"/>
-    <path d="M319.5 395H336" class="component" stroke="#a4344e"/>
-    <circle cx="327.75" cy="395" r="7.4" fill="#cf344c" stroke="#941f37" stroke-width="1.4"/>
-    <circle cx="326" cy="392.5" r="2.5" fill="#fb9aaa"/>
-    <path d="M329 361H353M344 378H353M344 395H353" stroke="#698197" stroke-width="1.3"/>
-    <text x="359" y="365" class="small halo">470 Ω</text>
-    <text x="359" y="382" class="small halo">1N4148</text>
-    <text x="359" y="399" class="small halo">Red LED</text>
-  </g>
-
-  <g aria-label="Exact breadboard holes">
-    <rect x="29" y="540" width="533" height="127" rx="12" class="card"/>
-    <text x="46" y="568" class="heading">Speaker branch · K5 left output</text>
-    <text x="46" y="594" class="body">J24 from L+ · 100 Ω resistor from G24 to G21</text>
-    <text x="46" y="617" class="body">Speaker positive to J21</text>
-    <text x="46" y="640" class="body">Speaker negative directly to L−</text>
-
-    <rect x="577" y="540" width="554" height="127" rx="12" class="card"/>
-    <text x="594" y="568" class="heading">LED branch · K4 right output</text>
-    <text x="594" y="594" class="body">J12 from R+ · 470 Ω resistor from G12 to G16</text>
-    <text x="594" y="617" class="body">1N4148 between H16 and H17 · striped end in H16</text>
-    <text x="594" y="640" class="body">I16 LED anode · I17 LED cathode · J17 from R−</text>
-  </g>
-
-  <text x="36" y="691" class="body">Use male jumpers from the pigtail to the rear rails. Solder three K3 leads and plug VCC into +5 V and GND and MODE into GND.</text>
-  <text x="36" y="714" class="body">Each bridged output pair connects only to its own load. Use a differential probe for electrical measurements.</text>
+  <path d="M98 629H1062" fill="none" stroke="#d2dce4" stroke-width="1.3"/>
+  <text x="99" y="660" class="body">Secure both cable jackets to the mounting plate. Leave the speaker grille and the whole LED lens visible.</text>
+  <text x="36" y="743" class="body">Wire each bridged output pair only to its own load. Use a differential probe for electrical measurements.</text>
 </svg>

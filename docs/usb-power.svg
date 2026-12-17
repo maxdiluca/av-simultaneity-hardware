@@ -1,63 +1,73 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="386" viewBox="0 0 1100 386"
+<svg xmlns="http://www.w3.org/2000/svg" width="1160" height="423" viewBox="0 0 1160 423"
      role="img" aria-labelledby="title description">
-  <title id="title">Laptop USB-A to the 5 V breadboard rails</title>
-  <desc id="description">Connect an Adafruit ADA4448 pigtail to a second USB-A port on the laptop. Connect its red VBUS and black ground female sockets to the breadboard rails with two male-to-male jumpers. Insulate its white and green data sockets separately. Connect amplifier VCC to the 5 V rail. Connect amplifier GND and MODE to the ground rail.</desc>
+  <title id="title">Direct 5 V power from laptop USB-A to the PAM8406</title>
+  <desc id="description">
+    Plug the Adafruit ADA4448 into the second USB-A port on the laptop. Its red female
+    socket accepts a male jumper half-lead to the K3 VCC pad. Its black female socket
+    accepts another male jumper half-lead to the K3 GND pad. Solder each stripped
+    end to its pad. Solder a short strap across K3 GND and MODE to select Class AB.
+    Leave MUTE and SHDN open. Insulate the green D plus and white D minus sockets separately.
+    Verify voltage and polarity before connecting the amplifier.
+  </desc>
   <style>
     text { font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; fill: #172536; }
-    .title { font-size: 34px; font-weight: 700; }
-    .subtitle { font-size: 17px; fill: #425771; }
-    .heading { font-size: 18px; font-weight: 700; }
-    .label { font-size: 15px; font-weight: 650; }
-    .small { font-size: 14px; fill: #425771; }
+    .title { font-size: 35px; font-weight: 710; letter-spacing: -.6px; }
+    .subtitle { font-size: 17px; fill: #45596e; }
+    .heading { font-size: 19px; font-weight: 700; }
+    .label { font-size: 16px; font-weight: 650; }
+    .small { font-size: 14px; fill: #45596e; }
     .card { fill: #fff; stroke: #c7d3df; stroke-width: 1.5; }
-    .wire { fill: none; stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; }
-    .vbus { stroke: #a63332; }
-    .gnd { stroke: #32485b; }
-    .terminal { fill: #fff; stroke-width: 2.5; }
+    .wire { fill: none; stroke: #354b60; stroke-width: 2.8; stroke-linecap: round; stroke-linejoin: round; }
+    .vbus { stroke: #a64824; }
+    .vbus-text { fill: #943d1a; }
+    .gnd-text { fill: #354b60; }
+    .socket { fill: #fff; stroke-width: 2.3; }
+    .solder-pad { fill: #fff; stroke: #354b60; stroke-width: 2.3; }
   </style>
-  <rect width="1100" height="386" fill="#fff"/>
-  <text x="34" y="52" class="title">5 V from laptop USB-A</text>
-  <text x="36" y="81" class="subtitle">One USB-A port for stereo audio and a second port for the amplifier.</text>
 
-  <rect x="20" y="108" width="1060" height="205" rx="15" fill="#f4f7fa" stroke="#dce4ec"/>
-  <rect x="34" y="132" width="168" height="146" rx="9" class="card"/>
-  <rect x="245" y="132" width="181" height="146" rx="9" class="card"/>
-  <rect x="563" y="132" width="225" height="146" rx="9" class="card"/>
-  <rect x="857" y="132" width="209" height="146" rx="9" class="card"/>
-  <path d="M202 199H245" class="wire gnd"/>
-  <rect x="194" y="189" width="15" height="20" rx="3" fill="#32485b"/>
-  <text x="49" y="163" class="heading">Laptop</text>
-  <text x="49" y="204" class="label">Second USB-A port</text>
-  <text x="260" y="163" class="heading">ADA4448 pigtail</text>
-  <text x="260" y="197" class="label">Red VBUS</text>
-  <text x="260" y="222" class="label">Black GND</text>
-  <text x="260" y="249" class="small">White and green data</text>
-  <text x="260" y="267" class="small">Insulate both separately</text>
+  <rect width="1160" height="423" fill="#fff"/>
+  <text x="35" y="54" class="title">Direct 5 V from laptop USB-A</text>
+  <text x="37" y="83" class="subtitle">One port carries stereo audio. A second port supplies the amplifier through the ADA4448.</text>
 
-  <text x="495" y="165" text-anchor="middle" class="small">2 × male-to-male</text>
-  <path d="M426 192H580 M771 192H874" class="wire vbus"/>
-  <path d="M426 217H580 M771 217H828V244H874 M828 217H874" class="wire gnd"/>
-  <circle cx="426" cy="192" r="4" class="terminal vbus"/>
-  <circle cx="426" cy="217" r="4" class="terminal gnd"/>
-  <circle cx="828" cy="217" r="4" fill="#32485b"/>
+  <rect x="22" y="107" width="1116" height="242" rx="15" fill="#f4f7fa" stroke="#dce4ec"/>
+  <g aria-label="Laptop power port and USB-A pigtail">
+    <rect x="40" y="149" width="184" height="145" rx="10" class="card"/>
+    <text x="57" y="185" class="heading">Laptop</text>
+    <text x="57" y="221" class="label">USB-A power port</text>
+    <text x="57" y="250" class="small">5 V VBUS</text>
+    <path d="M224 215H274M265 209L274 215 265 221" class="wire"/>
 
-  <text x="579" y="163" class="heading">Breadboard rails</text>
-  <path d="M580 192H771" class="wire vbus"/>
-  <path d="M580 217H771" class="wire gnd"/>
-  <circle cx="604" cy="192" r="4" class="terminal vbus"/>
-  <circle cx="743" cy="192" r="4" class="terminal vbus"/>
-  <circle cx="604" cy="217" r="4" class="terminal gnd"/>
-  <circle cx="743" cy="217" r="4" class="terminal gnd"/>
-  <text x="579" y="250" class="small">Red rail +5 V, black rail GND</text>
-  <text x="579" y="268" class="small">Use continuous rail sections</text>
+    <rect x="277" y="130" width="230" height="184" rx="10" class="card"/>
+    <text x="295" y="165" class="heading">ADA4448 pigtail</text>
+    <text x="295" y="207" class="label vbus-text">Red · +5 V</text>
+    <text x="295" y="244" class="label gnd-text">Black · GND</text>
+    <text x="295" y="277" class="small">Green D+ and white D−</text>
+    <text x="295" y="297" class="small">Insulate each socket separately.</text>
+  </g>
 
-  <text x="873" y="163" class="heading">Amplifier K3</text>
-  <circle cx="874" cy="192" r="4" class="terminal vbus"/>
-  <circle cx="874" cy="217" r="4" class="terminal gnd"/>
-  <circle cx="874" cy="244" r="4" class="terminal gnd"/>
-  <text x="887" y="197" class="label">VCC</text>
-  <text x="887" y="222" class="label">GND</text>
-  <text x="887" y="249" class="label">MODE · Class AB</text>
+  <g aria-label="Two male jumper half-leads connect the pigtail female sockets to the solder pads">
+    <text x="650" y="174" class="label" text-anchor="middle">Two male jumper half-leads</text>
+    <path d="M507 201H854" class="wire vbus"/>
+    <path d="M507 238H854" class="wire"/>
+    <rect x="501" y="195" width="12" height="12" rx="2" class="socket vbus"/>
+    <rect x="501" y="232" width="12" height="12" rx="2" class="socket" stroke="#354b60"/>
+    <text x="650" y="278" class="small" text-anchor="middle">Plug the male pins into the pigtail.</text>
+    <text x="650" y="298" class="small" text-anchor="middle">Solder the stripped ends to K3.</text>
+  </g>
 
-  <text x="35" y="350" class="subtitle">Verify rail voltage and polarity first. Check startup and peak current on the intended port.</text>
+  <g aria-label="Three K3 solder joints including the ground strap to MODE">
+    <rect x="854" y="130" width="264" height="184" rx="10" class="card"/>
+    <text x="875" y="165" class="heading">Amplifier K3</text>
+    <path d="M854 238V275" class="wire"/>
+    <rect x="849" y="196" width="10" height="10" class="solder-pad"/>
+    <rect x="849" y="233" width="10" height="10" class="solder-pad"/>
+    <rect x="849" y="270" width="10" height="10" class="solder-pad"/>
+    <text x="874" y="207" class="label vbus-text">VCC</text>
+    <text x="874" y="244" class="label gnd-text">GND</text>
+    <text x="874" y="281" class="label gnd-text">MODE · Class AB</text>
+    <text x="874" y="302" class="small">Short strap from GND to MODE</text>
+  </g>
+
+  <text x="37" y="383" class="subtitle">Verify voltage and polarity before connecting K3. Check startup and peak current on the intended port.</text>
+  <text x="37" y="404" class="small">Use the amplifier board’s printed pad labels. Leave MUTE and SHDN open.</text>
 </svg>

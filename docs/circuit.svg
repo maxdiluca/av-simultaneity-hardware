@@ -6,14 +6,16 @@
     3.5 millimetre stereo lead from its green headphone output to the K1 input on
     the Soldered SOL-333269 PAM8406. The tip carries left audio, the ring carries
     right audio and the sleeve carries audio ground. An Adafruit 4448 cable from
-    a second laptop USB-A port supplies five volts and ground to K3. Insulate its
-    two unused data wires separately. Connect MODE to K3 ground for Class AB and
-    leave MUTE and SHDN open. Connect an 8 ohm, 2 watt speaker and a 100 ohm
+    a second laptop USB-A port supplies five volts and ground to K3 through two
+    male jumper half-leads. Insulate its two unused data wires separately.
+    Connect MODE to K3 ground with a short soldered strap for Class AB and leave
+    MUTE and SHDN open. Connect an 8 ohm, 2 watt speaker and a 100 ohm
     quarter-watt series resistor across K5 L plus and L minus. Across K4, connect
     R plus through 470 ohms to the red LED anode and join the LED cathode to
     R minus. Connect the 1N4148 reverse-parallel across the LED with its cathode
     stripe at the LED anode. Keep both bridged loads isolated from ground and from
-    one another. Probe each load differentially.
+    one another. Probe each load differentially and cover all bare load joints
+    with heat-shrink tubing.
   </desc>
   <style>
     text { font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; fill: #182a3c; }
@@ -125,6 +127,7 @@
     <text x="53" y="579" class="label pwr-text">Red · +5 V</text>
     <text x="53" y="607" class="label gnd-text">Black · GND</text>
     <text x="53" y="634" class="small muted">Insulate D+ and D− separately.</text>
+    <text x="373" y="552" class="small muted">Two male jumper half-leads</text>
     <path d="M348 573H665V566" class="wire pwr"/>
     <path d="M348 601H816V566M741 601V566" class="wire gnd"/>
     <circle cx="741" cy="601" r="4.5" class="junction"/>
@@ -132,11 +135,12 @@
     <rect x="736" y="561" width="10" height="10" class="solder-pad"/>
     <rect x="811" y="561" width="10" height="10" class="solder-pad"/>
     <text x="541" y="628" class="small muted">Three square pads mark the solder joints.</text>
-    <text x="891" y="606" class="label gnd-text">MODE to GND selects Class AB.</text>
+    <text x="891" y="606" class="label gnd-text">Short strap from MODE to GND selects Class AB.</text>
   </g>
 
   <g aria-label="Floating bridge outputs and differential probing">
     <rect x="36" y="680" width="1329" height="60" rx="12" class="panel"/>
-    <text x="54" y="717" class="label">Keep both output pairs isolated from supply ground and from one another. Probe each load differentially.</text>
+    <text x="54" y="706" class="label">Keep both output pairs isolated from supply ground and from one another. Probe each load differentially.</text>
+    <text x="54" y="728" class="small muted">Cover all bare load joints with heat-shrink tubing.</text>
   </g>
 </svg>
