@@ -1,81 +1,63 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1160" height="461" viewBox="0 0 1160 461"
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="386" viewBox="0 0 1100 386"
      role="img" aria-labelledby="title description">
-  <title id="title">5 V USB-C power for audiovisual simultaneity hardware</title>
-  <desc id="description">
-    Connect a 5 V laptop USB-C source to an M5Stack A162. The converter's CC1 and
-    CC2 pins each have their own 5.1 kilohm pull-down resistor, and VBUS passes through
-    a 2 amp polyfuse. Connect Grove pin 3 red to the shared 5 V rail and Grove pin 4
-    black to common ground. Leave Grove pins 1 and 2 unused. Connect both amplifiers’ K3
-    VCC to +5 V, and K3 GND and MODE to ground. Check voltage and polarity before
-    connecting the amplifiers.
-  </desc>
+  <title id="title">Laptop USB-A to the 5 V breadboard rails</title>
+  <desc id="description">Connect an Adafruit ADA4448 pigtail to a second USB-A port on the laptop. Connect its red VBUS and black ground female sockets to the breadboard rails with two male-to-male jumpers. Insulate its white and green data sockets separately. Connect amplifier VCC to the 5 V rail. Connect amplifier GND and MODE to the ground rail.</desc>
   <style>
     text { font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; fill: #172536; }
-    .title { font-size: 37px; font-weight: 710; letter-spacing: -.8px; }
-    .subtitle { font-size: 18px; fill: #45586a; }
-    .label { font-size: 17px; font-weight: 650; }
-    .small { font-size: 15px; fill: #45586a; }
-    .note { font-size: 17px; fill: #45586a; }
-    .panel { fill: #f4f7fa; stroke: #dce4ec; stroke-width: 1.3; }
+    .title { font-size: 34px; font-weight: 700; }
+    .subtitle { font-size: 17px; fill: #425771; }
+    .heading { font-size: 18px; font-weight: 700; }
+    .label { font-size: 15px; font-weight: 650; }
+    .small { font-size: 14px; fill: #425771; }
     .card { fill: #fff; stroke: #c7d3df; stroke-width: 1.5; }
-    .rule { stroke: #dce4ec; stroke-width: 1.2; }
-    .wire { fill: none; stroke: #364b60; stroke-width: 2.6; stroke-linecap: round; stroke-linejoin: round; }
-    .power { stroke: #a64824; }
-    .ground { stroke: #495e71; }
-    .power-text { fill: #943d1a; }
-    .junction { fill: #495e71; }
-    .symbol { fill: #fff; stroke: #364b60; stroke-width: 2; }
+    .wire { fill: none; stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; }
+    .vbus { stroke: #a63332; }
+    .gnd { stroke: #32485b; }
+    .terminal { fill: #fff; stroke-width: 2.5; }
   </style>
+  <rect width="1100" height="386" fill="#fff"/>
+  <text x="34" y="52" class="title">5 V from laptop USB-A</text>
+  <text x="36" y="81" class="subtitle">One USB-A port for stereo audio and a second port for the amplifier.</text>
 
-  <rect width="1160" height="461" fill="#fff"/>
-  <text x="36" y="54" class="title">USB-C power</text>
-  <text x="37" y="83" class="subtitle">A separate laptop USB-C port feeds both amplifiers through the 5 V rails.</text>
+  <rect x="20" y="108" width="1060" height="205" rx="15" fill="#f4f7fa" stroke="#dce4ec"/>
+  <rect x="34" y="132" width="168" height="146" rx="9" class="card"/>
+  <rect x="245" y="132" width="181" height="146" rx="9" class="card"/>
+  <rect x="563" y="132" width="225" height="146" rx="9" class="card"/>
+  <rect x="857" y="132" width="209" height="146" rx="9" class="card"/>
+  <path d="M202 199H245" class="wire gnd"/>
+  <rect x="194" y="189" width="15" height="20" rx="3" fill="#32485b"/>
+  <text x="49" y="163" class="heading">Laptop</text>
+  <text x="49" y="204" class="label">Second USB-A port</text>
+  <text x="260" y="163" class="heading">ADA4448 pigtail</text>
+  <text x="260" y="197" class="label">Red VBUS</text>
+  <text x="260" y="222" class="label">Black GND</text>
+  <text x="260" y="249" class="small">White and green data</text>
+  <text x="260" y="267" class="small">Insulate both separately</text>
 
-  <g aria-label="5 V USB-C source and cable">
-    <rect x="22" y="105" width="1116" height="254" rx="15" class="panel"/>
-    <rect x="43" y="172" width="224" height="118" rx="10" class="card"/>
-    <text x="62" y="204" class="label">5 V USB-C source</text>
-    <text x="62" y="232" class="small">Separate laptop port</text>
-    <text x="62" y="258" class="small">USB-C to USB-C cable</text>
-    <path d="M267 232H315M307 226L315 232 307 238" class="wire"/>
-  </g>
+  <text x="495" y="165" text-anchor="middle" class="small">2 × male-to-male</text>
+  <path d="M426 192H580 M771 192H874" class="wire vbus"/>
+  <path d="M426 217H580 M771 217H828V244H874 M828 217H874" class="wire gnd"/>
+  <circle cx="426" cy="192" r="4" class="terminal vbus"/>
+  <circle cx="426" cy="217" r="4" class="terminal gnd"/>
+  <circle cx="828" cy="217" r="4" fill="#32485b"/>
 
-  <g aria-label="Protection and USB-C attachment components inside the A162">
-    <rect x="316" y="126" width="458" height="212" rx="10" class="card"/>
-    <text x="336" y="155" class="label">M5Stack A162 Grove Converter</text>
-    <path d="M316 168H774" class="rule"/>
-    <text x="336" y="198" class="small">VBUS</text>
-    <text x="336" y="241" class="small">CC1</text>
-    <text x="336" y="272" class="small">CC2</text>
-    <text x="336" y="311" class="small">GND</text>
+  <text x="579" y="163" class="heading">Breadboard rails</text>
+  <path d="M580 192H771" class="wire vbus"/>
+  <path d="M580 217H771" class="wire gnd"/>
+  <circle cx="604" cy="192" r="4" class="terminal vbus"/>
+  <circle cx="743" cy="192" r="4" class="terminal vbus"/>
+  <circle cx="604" cy="217" r="4" class="terminal gnd"/>
+  <circle cx="743" cy="217" r="4" class="terminal gnd"/>
+  <text x="579" y="250" class="small">Red rail +5 V, black rail GND</text>
+  <text x="579" y="268" class="small">Use continuous rail sections</text>
 
-    <path d="M397 193H453M509 193H823" class="wire power"/>
-    <rect x="453" y="185" width="56" height="16" class="symbol"/>
-    <path d="M461 193H501" class="wire power"/>
-    <text x="523" y="185" class="small">2 A polyfuse</text>
+  <text x="873" y="163" class="heading">Amplifier K3</text>
+  <circle cx="874" cy="192" r="4" class="terminal vbus"/>
+  <circle cx="874" cy="217" r="4" class="terminal gnd"/>
+  <circle cx="874" cy="244" r="4" class="terminal gnd"/>
+  <text x="887" y="197" class="label">VCC</text>
+  <text x="887" y="222" class="label">GND</text>
+  <text x="887" y="249" class="label">MODE · Class AB</text>
 
-    <path d="M397 236H453M509 236H641V306
-             M397 267H453M509 267H591V306
-             M397 306H823" class="wire ground"/>
-    <rect x="453" y="228" width="56" height="16" class="symbol"/>
-    <rect x="453" y="259" width="56" height="16" class="symbol"/>
-    <text x="526" y="227" class="small">5.1 kΩ</text>
-    <text x="526" y="258" class="small">5.1 kΩ</text>
-    <circle cx="641" cy="306" r="4" class="junction"/>
-    <circle cx="591" cy="306" r="4" class="junction"/>
-  </g>
-
-  <g aria-label="Grove power wires connected to the shared breadboard rails">
-    <rect x="823" y="126" width="293" height="212" rx="10" class="card"/>
-    <text x="844" y="155" class="label">Grove output to breadboard</text>
-    <path d="M823 168H1116" class="rule"/>
-    <circle cx="823" cy="193" r="4.5" fill="#a64824"/>
-    <text x="844" y="200" class="label power-text">Pin 3 · Red → +5 V rail</text>
-    <text x="844" y="252" class="small">Pins 1 and 2 stay disconnected.</text>
-    <circle cx="823" cy="306" r="4.5" fill="#495e71"/>
-    <text x="844" y="313" class="label">Pin 4 · Black → GND rail</text>
-  </g>
-
-  <text x="37" y="398" class="note">Connect both amplifiers’ K3 VCC to the +5 V rail, and K3 GND and MODE to the ground rail.</text>
-  <text x="37" y="428" class="note">Verify +5 V and polarity before connecting the amplifiers. Grounded MODE selects Class AB.</text>
+  <text x="35" y="350" class="subtitle">Verify rail voltage and polarity first. Check startup and peak current on the intended port.</text>
 </svg>
