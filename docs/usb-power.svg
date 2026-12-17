@@ -1,11 +1,13 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1160" height="303" viewBox="0 0 1160 303"
+<svg xmlns="http://www.w3.org/2000/svg" width="1160" height="430" viewBox="0 0 1160 430"
      role="img" aria-labelledby="title description">
-  <title id="title">USB-C power for the audiovisual simultaneity tester</title>
-  <desc id="description">Supply fixed 9 volt USB Power Delivery from a builder-supplied
-    charger or power bank over a USB-C to USB-C cable. On the Adafruit 5991 breakout, set
-    only the 9 volt DIP switch on with the cable disconnected. Connect the positive output
-    to both amplifier VCC pins and the negative output to common ground using the screw
-    terminals. Check output voltage and polarity before connecting the amplifiers.</desc>
+  <title id="title">5 V USB-C power for audiovisual simultaneity hardware</title>
+  <desc id="description">
+    Connect a standard 5 V USB-C source to an M5Stack A162. The converter's CC1 and
+    CC2 pins each have their own 5.1 kilohm pull-down resistor, and VBUS passes through
+    a 2 amp polyfuse. Connect Grove pin 3 red to the shared 5 V rail and Grove pin 4
+    black to common ground. Leave Grove pins 1 and 2 unused. Verify the rail voltage
+    and polarity before connecting the speaker module and timer.
+  </desc>
   <style>
     text { font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; fill: #172536; }
     .title { font-size: 37px; font-weight: 710; letter-spacing: -.8px; }
@@ -15,38 +17,63 @@
     .note { font-size: 17px; fill: #45586a; }
     .panel { fill: #f4f7fa; stroke: #dce4ec; stroke-width: 1.3; }
     .card { fill: #fff; stroke: #c7d3df; stroke-width: 1.5; }
-    .wire { fill: none; stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; }
-    .power { stroke: #ad4925; stroke-dasharray: 7 5; }
-    .ground { stroke: #445467; }
+    .rule { stroke: #dce4ec; stroke-width: 1.2; }
+    .wire { fill: none; stroke: #364b60; stroke-width: 2.6; stroke-linecap: round; stroke-linejoin: round; }
+    .power { stroke: #a64824; }
+    .ground { stroke: #495e71; }
+    .power-text { fill: #943d1a; }
+    .junction { fill: #495e71; }
+    .symbol { fill: #fff; stroke: #364b60; stroke-width: 2; }
   </style>
 
-  <rect width="1160" height="303" fill="#fff"/>
+  <rect width="1160" height="430" fill="#fff"/>
   <text x="36" y="54" class="title">USB-C power</text>
-  <text x="37" y="83" class="subtitle">A single 9 V supply powers both amplifier modules.</text>
+  <text x="37" y="83" class="subtitle">A single USB-C source supplies 5 V to the speaker module and the LED timer.</text>
 
-  <g aria-label="USB-C with a 9 volt Power Delivery breakout">
-    <rect x="22" y="105" width="1116" height="149" rx="15" class="panel"/>
-    <rect x="43" y="126" width="251" height="107" rx="10" class="card"/>
-    <text x="62" y="155" class="label">Your USB-C PD source</text>
-    <text x="62" y="183" class="small">Charger or power bank</text>
-    <text x="62" y="207" class="small">Must offer fixed 9 V PD</text>
-    <path d="M294 179H344" class="wire ground"/>
-    <path d="M335 173L344 179 335 185" class="wire ground"/>
-
-    <rect x="347" y="126" width="365" height="107" rx="10" class="card"/>
-    <text x="366" y="155" class="label">Adafruit 5991 PD breakout</text>
-    <text x="367" y="183" class="small">Connect via a USB-C to USB-C cable.</text>
-    <text x="367" y="207" class="small">Unplug to set only the 9 V DIP switch ON.</text>
-
-    <path d="M712 179H791" class="wire power"/>
-    <path d="M712 203H791" class="wire ground"/>
-    <rect x="791" y="126" width="325" height="107" rx="10" class="card"/>
-    <text x="809" y="155" class="label">Breakout output screw terminals</text>
-    <text x="809" y="183" class="small">+9 V → both VCC pins</text>
-    <text x="809" y="207" class="small">Ground → common GND</text>
-    <circle cx="791" cy="179" r="4.5" fill="#ad4925"/>
-    <circle cx="791" cy="203" r="4.5" fill="#445467"/>
+  <g aria-label="5 V USB-C source and cable">
+    <rect x="22" y="105" width="1116" height="254" rx="15" class="panel"/>
+    <rect x="43" y="172" width="224" height="118" rx="10" class="card"/>
+    <text x="62" y="204" class="label">5 V USB-C source</text>
+    <text x="62" y="232" class="small">Charger or power bank</text>
+    <text x="62" y="258" class="small">USB-C to USB-C cable</text>
+    <path d="M267 232H315M307 226L315 232 307 238" class="wire"/>
   </g>
 
-  <text x="37" y="281" class="note">Check the voltage and polarity with a meter before connecting the amplifiers.</text>
+  <g aria-label="Protection and USB-C attachment components inside the A162">
+    <rect x="316" y="126" width="458" height="212" rx="10" class="card"/>
+    <text x="336" y="155" class="label">M5Stack A162 Grove Converter</text>
+    <path d="M316 168H774" class="rule"/>
+    <text x="336" y="198" class="small">VBUS</text>
+    <text x="336" y="241" class="small">CC1</text>
+    <text x="336" y="272" class="small">CC2</text>
+    <text x="336" y="311" class="small">GND</text>
+
+    <path d="M397 193H453M509 193H823" class="wire power"/>
+    <rect x="453" y="185" width="56" height="16" class="symbol"/>
+    <path d="M461 193H501" class="wire power"/>
+    <text x="523" y="185" class="small">2 A polyfuse</text>
+
+    <path d="M397 236H453M509 236H641V306
+             M397 267H453M509 267H591V306
+             M397 306H823" class="wire ground"/>
+    <rect x="453" y="228" width="56" height="16" class="symbol"/>
+    <rect x="453" y="259" width="56" height="16" class="symbol"/>
+    <text x="526" y="227" class="small">5.1 kΩ</text>
+    <text x="526" y="258" class="small">5.1 kΩ</text>
+    <circle cx="641" cy="306" r="4" class="junction"/>
+    <circle cx="591" cy="306" r="4" class="junction"/>
+  </g>
+
+  <g aria-label="Grove power wires connected to the shared breadboard rails">
+    <rect x="823" y="126" width="293" height="212" rx="10" class="card"/>
+    <text x="844" y="155" class="label">Grove output to breadboard</text>
+    <path d="M823 168H1116" class="rule"/>
+    <circle cx="823" cy="193" r="4.5" fill="#a64824"/>
+    <text x="844" y="200" class="label power-text">Pin 3 · Red → +5 V rail</text>
+    <text x="844" y="252" class="small">Pins 1 and 2 stay disconnected.</text>
+    <circle cx="823" cy="306" r="4.5" fill="#495e71"/>
+    <text x="844" y="313" class="label">Pin 4 · Black → GND rail</text>
+  </g>
+
+  <text x="37" y="397" class="note">Verify +5 V and polarity with a meter before connecting the speaker module and timer.</text>
 </svg>

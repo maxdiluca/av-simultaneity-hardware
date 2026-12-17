@@ -1,12 +1,10 @@
-# USB-C power
+# Direct 5 V USB-C power
 
-Supply the unit with a **USB-C Power Delivery (PD) charger or power bank that offers fixed 9 V at 1 A or more**. The charger is supplied by the builder. If it uses a detachable lead, use a USB-C-to-USB-C PD cable rated for at least 9 V. The laptop's 3.5 mm jack carries both stimulus channels.
+Use a builder-supplied USB-C wall charger with a **5 V output rated for at least 1 A** and a USB-C cable. The M5Stack **A162 Grove Converter** acts as a 5 V sink. It has separate 5.1 kΩ pull-downs on CC1 and CC2 and passes VBUS through a resettable fuse to Grove pin 3. [M5Stack documentation and schematic](https://docs.m5stack.com/en/accessory/Grove_Converter)
 
-![USB-C PD charger to Adafruit 5991 power board and the shared 9 V amplifier rails](usb-power.svg)
+![5 V USB-C charger to M5Stack Grove Converter, with Grove pins 3 and 4 feeding the breadboard rails](usb-power.svg)
 
-A USB-C laptop port can serve as the supply if it explicitly supports sourcing the required 9 V PD profile. Many ports offer 5 V as a source. [USB power and PD](https://developerhelp.microchip.com/xwiki/bin/view/applications/usb/power-delivery/)
-
-1. Use the **Adafruit 5991 switchable HUSB238 board** with its fitted output screw terminals. With USB unplugged, set **only the 9 V switch to ON**. With all switches off, this board can request the charger's highest voltage, up to 20 V. [Adafruit switch settings and output terminals](https://learn.adafruit.com/adafruit-usb-type-c-power-delivery-switchable-breakout/pinouts)
-2. With the amplifiers disconnected, plug in the charger. Measure across the board's `+` and `−` output screws and check for approximately **+9 V** with the positive probe on `+`. Check the switch setting and charger profile if the reading differs.
-3. Unplug USB power. Connect the board's `+` screw terminal to the breadboard's 9 V rail and its `−` screw terminal to common ground. Both rails feed both amplifier modules.
-4. During [commissioning](commissioning.md), check the rail while the largest intended sound and light bursts play together. Check supply capacity and wiring if the voltage drops substantially or resets. Recheck output levels, isolation and timing after changing the supply.
+1. Plug a 4-pin male-jumper lead into the A162's recessed Grove socket. Use **pin 3 (red)** for +5 V and **pin 4 (black)** for ground. Insulate the free male tips for pins 1 and 2 individually. Confirm pin positions before applying power. The A162 has additional exposed Grove plugs. Keep their contacts clear of conductors.
+2. Before connecting the circuit, plug in USB-C and measure across the two power leads. Expect approximately **+5 V** with the positive probe on pin 3. Repeat with the cable flipped at the A162 end if verifying a new unit.
+3. Unplug USB-C. Insert red and black into the matching rear breadboard rails. Bridge these rails to the front +5 V and ground rails. With power still disconnected, use a meter to check continuity from each power lead to every corresponding rail segment in use, and check for a short between the rails.
+4. Verify the supply at the timer and speaker after assembly and while sound and light play together. Investigate supply or grounding problems if the rail droops, the LED triggers spuriously, or the speaker level changes. Secure the power cable so it cannot pull on the breadboard connections.

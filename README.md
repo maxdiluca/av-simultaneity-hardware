@@ -1,27 +1,25 @@
 # Audiovisual Simultaneity Hardware
 
-A solderless apparatus for presenting a sound and a red flash at programmable offsets. A laptop plays a stereo waveform through its wired 3.5 mm headphone jack. Two separately adjustable LM386 modules drive a passive speaker from the left channel and a red LED from the right. The two channels share the laptop's audio clock.
+A solderless apparatus for presenting a sound and a red flash at programmable offsets. A laptop plays a stereo PCM waveform through its wired 3.5 mm headphone output. The left channel drives a Seeed Grove Speaker. A short right-channel trigger starts an ICM7555 timer pulse that switches the red LED. The channels share the laptop's audio clock. The nominal flash lasts 22 ms.
 
-Power the unit with a **builder-supplied USB-C Power Delivery charger or power bank that offers fixed 9 V at 1 A or more**. The USB-C board feeds both amplifiers. The 3.5 mm cable carries the stereo stimulus. [USB-C power setup](docs/usb-power.md)
+Power the tester from a **standard 5 V USB-C charger** through the M5Stack A162 Grove Converter. The parts for one build are listed at The Pi Hut. [USB-C power setup](docs/usb-power.md) · [Parts list and prices](docs/parts.md)
 
-![Physical rendering of the two amplifiers and USB-C PD board taped flat to the breadboard, with the red LED beside the speaker](docs/physical-render.svg)
+![Breadboard assembly with the red LED next to the Grove Speaker and a direct 5 V USB-C input](docs/physical-render.svg)
 
 1. [Parts list](docs/parts.md)
 2. [Assembly instructions](docs/assembly.md)
 3. [USB-C power wiring](docs/usb-power.md)
 4. [Commissioning and timing checks](docs/commissioning.md)
 
-## Editable design drawings
+## Editable drawings
 
-- [Electrical schematic](docs/circuit.svg) shows the input and power nets, speaker connection, and LED, reverse-protection diode and series resistor.
-- [Solderless wiring diagram](docs/assembly.svg) shows which terminals and breadboard groups to connect.
-- [Physical rendering](docs/physical-render.svg) shows all three PCBs mounted flat on the breadboard with removable foam tape. The amplifier headers face the rear rails, the output terminals face the front, and the USB-C socket faces out at the end opposite the speaker and LED.
+- [Electrical schematic](docs/circuit.svg) shows the sound path, the timer and LED driver, and the 5 V supply.
+- [Solderless wiring diagram](docs/assembly.svg) shows the breadboard connections.
+- [Physical rendering](docs/physical-render.svg) shows the placement of the LED, speaker and USB-C input.
 
-Set **system output volume to 100%** on Windows or macOS with **both amplifier trims at minimum** and playback stopped. Then play the controlled test stimulus and adjust each output during commissioning. Keep the system volume fixed after calibration.
+Set **system output volume to 100%** on Windows or macOS with **playback stopped and the speaker trim at minimum**. Set the speaker level and LED trigger threshold during commissioning. Measure the optical and acoustic onsets together and check for cross-cues before collecting data. This redesign awaits bench validation.
 
-The right-channel waveform controls when the LED starts to conduct. Its phase, level and envelope affect the light pulse. Measure the optical and acoustic onsets together and check for cross-cues before collecting data. This is a prototype design awaiting bench validation of its timing, output levels and channel isolation.
-
-The use of a common sound card for stimulus generation and physical sensors for calibration follows the approach in [Di Luca, Machulla and Ernst (2009), Figure 3](https://massimilianodiluca.info/publication/di-luca-2009/Di-Luca-2009.pdf#page=4).
+The use of a common sound card for stimulus generation and physical sensors for calibration follows [Di Luca, Machulla and Ernst (2009), Figure 3](https://massimilianodiluca.info/publication/di-luca-2009/Di-Luca-2009.pdf#page=4).
 
 ## Open hardware
 
