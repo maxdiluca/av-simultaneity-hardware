@@ -1,25 +1,28 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="835" viewBox="0 0 1400 835"
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="910" viewBox="0 0 1400 910"
      role="img" aria-labelledby="title description">
-  <title id="title">Electrical schematic for audiovisual simultaneity hardware</title>
+  <title id="title">Electrical schematic for the two-amplifier audiovisual simultaneity tester</title>
   <desc id="description">
-    A USB-C M5Stack A162 supplies 5 V and common ground. The laptop audio plug tip
-    drives a Seeed Grove Speaker module and the sleeve connects to ground. The ring
-    is AC coupled through C1 and R1 into the ICM7555 trigger input. RV1 biases the
-    trigger just above its threshold. A short negative pulse produces a positive
-    output pulse of about 22 milliseconds. The timer drives a 2N3904 transistor through
-    R4. The transistor switches the red LED, which receives current from 5 V through R5.
-    R2, R3 and C2 set the pulse duration. C3 decouples the timer supply.
+    A USB audio dongle sends the laptop's stereo signal through a passive split of three
+    3.5 millimetre screw-terminal plugs. The dongle tip connects to the speaker amplifier's
+    K1 tip. The dongle ring connects to the LED amplifier's K1 tip. Join the three sleeves
+    and tie each amplifier plug's ring to its own sleeve. A separate laptop USB-C port
+    sources 5 volts through the M5Stack A162 to both K3 VCC pads. Connect each MODE pad
+    to its own K3 ground pad to select Class AB. Leave both K4 output pairs, MUTE and SHDN
+    open. The speaker spans its board's K5 left output pair. On the other board, K5 L plus
+    feeds a 470 ohm resistor, then the red LED anode and the 1N4148 cathode. The other
+    diode leads tie to that board's K5 L minus. Keep both loads floating and separate
+    from one another. Probe each load differentially.
   </desc>
   <style>
     text { font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; fill: #182a3c; }
     .title { font-size: 38px; font-weight: 730; letter-spacing: -.8px; }
-    .subtitle { font-size: 18px; fill: #506575; }
+    .subtitle { font-size: 18px; fill: #455a6a; }
     .heading { font-size: 22px; font-weight: 700; }
     .label { font-size: 17px; font-weight: 640; }
     .small { font-size: 15px; }
-    .muted { fill: #506575; }
+    .muted { fill: #455a6a; }
     .panel { fill: #f2f6fa; stroke: #d9e3ec; stroke-width: 1.4; }
-    .component { fill: #fff; stroke: #a8bacb; stroke-width: 1.6; }
+    .card { fill: #fff; stroke: #a8bacb; stroke-width: 1.6; }
     .rule { stroke: #dce5ed; stroke-width: 1.2; }
     .wire { fill: none; stroke: #263c51; stroke-width: 2.6; stroke-linecap: round; stroke-linejoin: round; }
     .pwr { stroke: #a64824; }
@@ -31,163 +34,125 @@
     .left-text { fill: #195e7e; }
     .right-text { fill: #613c99; }
     .junction { fill: #263c51; }
-    .terminal { fill: #fff; stroke: #263c51; stroke-width: 2.2; }
+    .solder-pad { fill: #fff; stroke: #263c51; stroke-width: 2.2; }
     .symbol { fill: #fff; stroke: #263c51; stroke-width: 2.4; stroke-linejoin: round; }
   </style>
   <defs>
-    <g id="supply">
-      <path d="M0 23V0M-7 8L0 0 7 8" class="wire pwr"/>
-      <text x="14" y="6" class="small pwr-text">+5 V</text>
-    </g>
-    <g id="ground">
-      <path d="M0 0V16M-10 16H10M-7 21H7M-3 26H3" class="wire gnd"/>
-    </g>
-    <g id="capacitor-horizontal">
-      <path d="M0 -13V13M11 -13V13" class="wire"/>
-    </g>
-    <g id="capacitor-vertical">
-      <path d="M-13 0H13M-13 11H13" class="wire"/>
-    </g>
     <marker id="ray-arrow" markerWidth="6" markerHeight="6" refX="5" refY="3"
             viewBox="0 0 6 6" orient="auto">
       <path d="M0 0L6 3 0 6" fill="#263c51"/>
     </marker>
+    <g id="power-pins">
+      <text x="0" y="-16" text-anchor="middle" class="small pwr-text">VCC</text>
+      <text x="76" y="-16" text-anchor="middle" class="small gnd-text">GND</text>
+      <text x="162" y="-16" text-anchor="middle" class="small gnd-text">MODE</text>
+      <path d="M0 0V30" class="wire pwr"/>
+      <path d="M76 0V30H162V0" class="wire gnd"/>
+      <rect x="-5" y="-5" width="10" height="10" class="solder-pad"/>
+      <rect x="71" y="-5" width="10" height="10" class="solder-pad"/>
+      <rect x="157" y="-5" width="10" height="10" class="solder-pad"/>
+      <circle cx="0" cy="30" r="4" class="junction"/>
+      <circle cx="76" cy="30" r="4" class="junction"/>
+      <text x="0" y="54" text-anchor="middle" class="small pwr-text">+5 V</text>
+      <text x="76" y="54" text-anchor="middle" class="small gnd-text">GND</text>
+      <text x="161" y="54" text-anchor="middle" class="small muted">Class AB</text>
+    </g>
   </defs>
 
-  <rect width="1400" height="835" fill="#fff"/>
+  <rect width="1400" height="910" fill="#fff"/>
   <text x="37" y="54" class="title">Electrical schematic</text>
-  <text x="40" y="84" class="subtitle">The left audio channel drives the speaker. A negative pulse on the right channel triggers the red LED.</text>
+  <text x="40" y="84" class="subtitle">A passive stereo splitter sends the left channel to the speaker amplifier and the right channel to the LED amplifier.</text>
 
-  <rect x="36" y="337" width="1328" height="435" rx="14" class="panel"/>
-  <text x="55" y="373" class="heading">Light pulse</text>
+  <g aria-label="Laptop USB audio and passive splitter made from three 3.5 mm screw-terminal plugs">
+    <rect x="36" y="145" width="224" height="167" rx="12" class="card"/>
+    <text x="54" y="180" class="heading">USB audio dongle</text>
+    <text x="54" y="204" class="small muted">Laptop USB port</text>
+    <text x="54" y="232" class="label left-text">Tip · left</text>
+    <text x="54" y="263" class="label right-text">Ring · right</text>
+    <text x="54" y="294" class="label gnd-text">Sleeve · audio GND</text>
 
-  <g aria-label="3.5 mm stereo input J1">
-    <rect x="36" y="149" width="223" height="154" rx="12" class="component"/>
-    <text x="54" y="180" class="heading">J1 · 3.5 mm TRS</text>
-    <path d="M36 190H259" class="rule"/>
-    <text x="54" y="217" class="label left-text">Tip · left</text>
-    <text x="54" y="251" class="label right-text">Ring · right</text>
-    <text x="54" y="285" class="label gnd-text">Sleeve · ground</text>
-    <path d="M259 211H590" class="wire left"/>
-    <path d="M259 245H304V455H346" class="wire right"/>
-    <path d="M259 279H282V293" class="wire gnd"/>
-    <use href="#ground" x="282" y="293"/>
-    <circle cx="259" cy="211" r="4" class="terminal"/>
-    <circle cx="259" cy="245" r="4" class="terminal"/>
-    <circle cx="259" cy="279" r="4" class="terminal"/>
+    <rect x="281" y="145" width="224" height="467" rx="12" class="panel"/>
+    <text x="299" y="180" class="heading">Passive TRS split</text>
+    <text x="299" y="204" class="small muted">Three screw-terminal plugs</text>
+    <path d="M260 226H534" class="wire left"/>
+    <path d="M260 257H365V518H534" class="wire right"/>
+    <path d="M260 288H317V554H534" class="wire gnd"/>
+    <!-- The sleeve branch crosses the right signal, without a junction. -->
+    <path d="M317 288H353C356 276 373 276 377 288H534" fill="none"
+          stroke="#f2f6fa" stroke-width="8" stroke-linecap="round"/>
+    <path d="M317 288H353C356 276 373 276 377 288H534" class="wire gnd"/>
+    <circle cx="317" cy="288" r="4.5" class="junction"/>
+    <text x="299" y="585" class="small muted">The three sleeves share a node.</text>
   </g>
 
-  <g aria-label="Seeed Grove Speaker with integrated LM386 amplifier and volume trim">
-    <rect x="590" y="139" width="462" height="142" rx="12" class="component"/>
-    <text x="610" y="171" class="heading">Seeed Grove Speaker</text>
-    <text x="610" y="191" class="small muted">107020001 · LM386 amplifier and gain trim</text>
-    <text x="605" y="217" class="label left-text">1 · SIG</text>
-    <text x="605" y="255" class="small muted">2 · NC</text>
-    <path d="M578 250H590" class="wire"/>
-    <circle cx="576" cy="250" r="3.5" class="terminal"/>
-    <text x="927" y="161" text-anchor="middle" class="small pwr-text">3 · +5 V</text>
-    <use href="#supply" x="927" y="116"/>
-    <text x="860" y="268" text-anchor="middle" class="small gnd-text">4 · GND</text>
-    <use href="#ground" x="860" y="281"/>
-    <path d="M965 211H979L1003 196V250L979 235H965Z" class="symbol"/>
-    <path d="M1010 208Q1027 223 1010 238M1019 198Q1044 223 1019 248" class="wire"/>
+  <g aria-label="Sound amplifier PAM8406, K1 input and K5 left output pair">
+    <rect x="534" y="128" width="366" height="260" rx="12" class="card"/>
+    <text x="553" y="161" class="heading">Sound amplifier</text>
+    <text x="553" y="186" class="small muted">Soldered SOL-333269 · PAM8406</text>
+    <text x="550" y="232" class="label left-text">K1 · Tip</text>
+    <text x="550" y="294" class="label gnd-text">K1 · Ring and sleeve</text>
+    <text x="882" y="232" text-anchor="end" class="label">K5 · L+</text>
+    <text x="882" y="294" text-anchor="end" class="label">K5 · L−</text>
+    <text x="553" y="325" class="label">K3 · Power and control</text>
+    <text x="553" y="346" class="small muted">MUTE, SHDN and K4 stay open.</text>
+    <use href="#power-pins" x="660" y="388"/>
   </g>
 
-  <g aria-label="M5Stack A162 provides shared 5 V and ground rails">
-    <rect x="1082" y="124" width="282" height="174" rx="12" class="component"/>
-    <text x="1100" y="155" class="heading">M5Stack A162</text>
-    <text x="1100" y="180" class="small muted">USB-C 5 V input</text>
-    <path d="M1082 192H1364" class="rule"/>
-    <text x="1100" y="219" class="label pwr-text">Grove 3 (red) → +5 V</text>
-    <text x="1100" y="248" class="label gnd-text">Grove 4 (black) → GND</text>
-    <text x="1100" y="275" class="small muted">Grove pins 1 and 2 unused</text>
+  <g aria-label="Floating 8 ohm speaker circuit, connected only to the sound amplifier K5 outputs">
+    <rect x="932" y="145" width="433" height="193" rx="12" class="panel"/>
+    <text x="951" y="180" class="heading">8 Ω speaker</text>
+    <path d="M900 226H1056V243H1110M900 288H1056V267H1110" class="wire"/>
+    <path d="M1110 237H1127L1156 220V290L1127 273H1110Z" class="symbol"/>
+    <path d="M1168 237Q1190 255 1168 274M1181 227Q1207 255 1181 284" class="wire"/>
+    <text x="1214" y="248" class="label">Floating load</text>
+    <text x="1214" y="274" class="small muted">Across L+ and L−</text>
   </g>
 
-  <g aria-label="AC coupled negative trigger and adjustable bias">
-    <text x="321" y="407" class="small muted">Short negative trigger</text>
-    <use href="#capacitor-horizontal" x="346" y="455"/>
-    <path d="M357 455H400M459 455H596M505 455V577H440" class="wire"/>
-    <rect x="400" y="447" width="59" height="16" class="symbol"/>
-    <text x="351" y="436" text-anchor="middle" class="small">C1 · 100 nF</text>
-    <text x="351" y="483" text-anchor="middle" class="small muted">Nonpolar</text>
-    <text x="441" y="436" text-anchor="middle" class="small">R1 · 4.7 kΩ</text>
-    <circle cx="505" cy="455" r="4.5" class="junction"/>
-    <path d="M421 532V546M421 609V631" class="wire"/>
-    <use href="#supply" x="421" y="509"/>
-    <rect x="413" y="546" width="16" height="63" class="symbol"/>
-    <path d="M440 577L429 577 439 570ZM429 577L439 584 440 577Z" class="junction"/>
-    <use href="#ground" x="421" y="631"/>
-    <text x="388" y="573" text-anchor="end" class="label">RV1</text>
-    <text x="388" y="598" text-anchor="end" class="small">100 kΩ linear</text>
-    <text x="301" y="686" class="small muted">Set idle TRIG just above its trip level.</text>
+  <g aria-label="LED amplifier PAM8406, K1 input and K5 left output pair">
+    <rect x="534" y="459" width="366" height="247" rx="12" class="card"/>
+    <text x="553" y="491" class="heading">LED amplifier</text>
+    <text x="553" y="508" class="small muted">Soldered SOL-333269 · PAM8406</text>
+    <text x="550" y="524" class="label right-text">K1 · Tip</text>
+    <text x="550" y="560" class="label gnd-text">K1 · Ring and sleeve</text>
+    <text x="882" y="524" text-anchor="end" class="label">K5 · L+</text>
+    <text x="882" y="635" text-anchor="end" class="label">K5 · L−</text>
+    <text x="553" y="622" class="label">K3 · Power and control</text>
+    <text x="553" y="643" class="small muted">MUTE, SHDN and K4 stay open.</text>
+    <use href="#power-pins" x="660" y="706"/>
   </g>
 
-  <g aria-label="IC1 ICM7555 monostable timer pin connections">
-    <rect x="596" y="395" width="243" height="243" rx="11" class="component"/>
-    <text x="613" y="508" class="heading">IC1 · ICM7555</text>
-    <text x="610" y="461" class="label right-text">2 · TRIG</text>
-    <text x="610" y="584" class="label">5 · CONT</text>
-    <path d="M583 578H596" class="wire"/>
-    <circle cx="580" cy="578" r="3.5" class="terminal"/>
-    <text x="568" y="584" text-anchor="end" class="small muted">Open</text>
-    <text x="826" y="461" text-anchor="end" class="label">3 · OUT</text>
-    <text x="826" y="546" text-anchor="end" class="label">6 · THR</text>
-    <text x="826" y="593" text-anchor="end" class="label">7 · DIS</text>
-    <text x="654" y="417" text-anchor="middle" class="small pwr-text">4 · RESET</text>
-    <text x="765" y="417" text-anchor="middle" class="small pwr-text">8 · V+</text>
-    <text x="720" y="625" text-anchor="middle" class="small gnd-text">1 · GND</text>
-    <path d="M654 389V395M765 389V395" class="wire pwr"/>
-    <use href="#supply" x="654" y="366"/>
-    <use href="#supply" x="765" y="366"/>
-    <use href="#ground" x="720" y="638"/>
-  </g>
-
-  <g aria-label="2N3904 low-side LED driver with base resistor R4 and LED resistor R5">
-    <path d="M839 455H910M970 455H1085M1085 430V476
-             M1085 440L1124 410V401H1150
-             M1085 463L1124 489V490
-             M1183 401H1230M1284 401H1300V382" class="wire"/>
-    <rect x="910" y="447" width="60" height="16" class="symbol"/>
-    <rect x="1230" y="393" width="54" height="16" class="symbol"/>
-    <path d="M1183 389L1159 401 1183 413ZM1158 388V414M1150 401H1158" class="symbol"/>
-    <path d="M1167 384L1179 373M1180 385L1192 374" fill="none" stroke="#263c51"
+  <g aria-label="Floating red LED and 1N4148 circuit connected only to the LED amplifier K5 outputs">
+    <rect x="932" y="449" width="433" height="257" rx="12" class="panel"/>
+    <text x="951" y="482" class="heading">Red LED</text>
+    <path d="M900 518H969M1035 518H1099M1099 497V571M1099 497H1151
+             M1181 497H1330V629H900M1099 571H1151M1181 571H1330" class="wire"/>
+    <rect x="969" y="510" width="66" height="16" class="symbol"/>
+    <circle cx="1099" cy="518" r="4.5" class="junction"/>
+    <circle cx="1330" cy="571" r="4.5" class="junction"/>
+    <text x="1002" y="502" text-anchor="middle" class="label">470 Ω</text>
+    <path d="M1151 485L1174 497 1151 509ZM1175 484V510M1175 497H1181" class="symbol"/>
+    <path d="M1158 481L1170 470M1171 481L1183 470" fill="none" stroke="#263c51"
           stroke-width="1.8" marker-end="url(#ray-arrow)"/>
-    <path d="M1104 481L1119 486 1111 473Z" class="junction"/>
-    <use href="#supply" x="1300" y="359"/>
-    <use href="#ground" x="1124" y="490"/>
-    <text x="940" y="431" text-anchor="middle" class="small">R4 · 4.7 kΩ</text>
-    <text x="1257" y="383" text-anchor="middle" class="small">R5 · 1 kΩ</text>
-    <text x="1193" y="427" class="small">LED1 · Red</text>
-    <text x="1143" y="469" class="small">Q1 · 2N3904</text>
+    <text x="1200" y="486" class="label">LED1</text>
+    <path d="M1181 559L1158 571 1181 583ZM1157 558V584M1151 571H1157" class="symbol"/>
+    <text x="1200" y="559" class="small">D1 · 1N4148</text>
+    <text x="1080" y="604" class="small muted">D1 stripe faces the LED anode.</text>
+    <text x="951" y="676" class="small muted">The 470 Ω resistor limits current in both directions.</text>
   </g>
 
-  <g aria-label="Timing network, R2 and R3 in series to 5 V and C2 to ground">
-    <path d="M839 540H992M839 587H928V632M1047 540H1074M1129 540H1210V515
-             M928 643V662" class="wire"/>
-    <path d="M928 540V587" class="wire"/>
-    <circle cx="928" cy="540" r="4.5" class="junction"/>
-    <circle cx="928" cy="587" r="4.5" class="junction"/>
-    <rect x="992" y="532" width="55" height="16" class="symbol"/>
-    <rect x="1074" y="532" width="55" height="16" class="symbol"/>
-    <use href="#supply" x="1210" y="492"/>
-    <use href="#capacitor-vertical" x="928" y="632"/>
-    <use href="#ground" x="928" y="662"/>
-    <text x="1019" y="521" text-anchor="middle" class="small">R2 · 100 kΩ</text>
-    <text x="1102" y="572" text-anchor="middle" class="small">R3 · 100 kΩ</text>
-    <text x="950" y="643" class="small">C2 · 100 nF</text>
-    <text x="950" y="689" class="small muted">Pulse ≈ 22 ms</text>
+  <g aria-label="Separate laptop USB-C power feeds both K3 rail pairs through the M5Stack A162">
+    <rect x="36" y="656" width="469" height="121" rx="12" class="card"/>
+    <text x="54" y="689" class="heading">M5Stack A162</text>
+    <text x="54" y="713" class="small muted">Separate 5 V laptop USB-C source</text>
+    <text x="54" y="745" class="label pwr-text">Grove 3 (red) → +5 V</text>
+    <text x="283" y="745" class="label gnd-text">Grove 4 (black) → GND</text>
   </g>
 
-  <g aria-label="Supply decoupling capacitor C3 near pin 8 and pin 1">
-    <rect x="1136" y="596" width="201" height="151" rx="8" class="component"/>
-    <text x="1149" y="620" class="label">Supply bypass</text>
-    <use href="#supply" x="1186" y="636"/>
-    <path d="M1186 659V670M1186 681V696" class="wire"/>
-    <use href="#capacitor-vertical" x="1186" y="670"/>
-    <use href="#ground" x="1186" y="696"/>
-    <text x="1206" y="682" class="small">C3 · 100 nF</text>
-    <text x="1206" y="710" class="small muted">By pins 8 and 1</text>
-  </g>
+  <text x="534" y="798" class="small muted">Repeated +5 V and GND labels share the A162 supply.</text>
+  <text x="534" y="822" class="small muted">Six square pads mark the solder joints. Ground each MODE at K3.</text>
 
-  <text x="37" y="809" class="small muted">All +5 V and ground symbols refer to the shared breadboard supply rails. Pin labels identify electrical connections.</text>
+  <g aria-label="Floating bridge outputs and differential probing">
+    <rect x="36" y="846" width="1329" height="46" rx="12" class="panel"/>
+    <text x="53" y="875" class="label">Keep both output pairs isolated from supply ground and from one another. Probe each load differentially.</text>
+  </g>
 </svg>

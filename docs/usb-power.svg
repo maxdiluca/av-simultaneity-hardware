@@ -1,12 +1,13 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1160" height="430" viewBox="0 0 1160 430"
+<svg xmlns="http://www.w3.org/2000/svg" width="1160" height="461" viewBox="0 0 1160 461"
      role="img" aria-labelledby="title description">
   <title id="title">5 V USB-C power for audiovisual simultaneity hardware</title>
   <desc id="description">
-    Connect a standard 5 V USB-C source to an M5Stack A162. The converter's CC1 and
+    Connect a 5 V laptop USB-C source to an M5Stack A162. The converter's CC1 and
     CC2 pins each have their own 5.1 kilohm pull-down resistor, and VBUS passes through
     a 2 amp polyfuse. Connect Grove pin 3 red to the shared 5 V rail and Grove pin 4
-    black to common ground. Leave Grove pins 1 and 2 unused. Verify the rail voltage
-    and polarity before connecting the speaker module and timer.
+    black to common ground. Leave Grove pins 1 and 2 unused. Connect both amplifiers’ K3
+    VCC to +5 V, and K3 GND and MODE to ground. Check voltage and polarity before
+    connecting the amplifiers.
   </desc>
   <style>
     text { font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; fill: #172536; }
@@ -26,15 +27,15 @@
     .symbol { fill: #fff; stroke: #364b60; stroke-width: 2; }
   </style>
 
-  <rect width="1160" height="430" fill="#fff"/>
+  <rect width="1160" height="461" fill="#fff"/>
   <text x="36" y="54" class="title">USB-C power</text>
-  <text x="37" y="83" class="subtitle">A single USB-C source supplies 5 V to the speaker module and the LED timer.</text>
+  <text x="37" y="83" class="subtitle">A separate laptop USB-C port feeds both amplifiers through the 5 V rails.</text>
 
   <g aria-label="5 V USB-C source and cable">
     <rect x="22" y="105" width="1116" height="254" rx="15" class="panel"/>
     <rect x="43" y="172" width="224" height="118" rx="10" class="card"/>
     <text x="62" y="204" class="label">5 V USB-C source</text>
-    <text x="62" y="232" class="small">Charger or power bank</text>
+    <text x="62" y="232" class="small">Separate laptop port</text>
     <text x="62" y="258" class="small">USB-C to USB-C cable</text>
     <path d="M267 232H315M307 226L315 232 307 238" class="wire"/>
   </g>
@@ -75,5 +76,6 @@
     <text x="844" y="313" class="label">Pin 4 · Black → GND rail</text>
   </g>
 
-  <text x="37" y="397" class="note">Verify +5 V and polarity with a meter before connecting the speaker module and timer.</text>
+  <text x="37" y="398" class="note">Connect both amplifiers’ K3 VCC to the +5 V rail, and K3 GND and MODE to the ground rail.</text>
+  <text x="37" y="428" class="note">Verify +5 V and polarity before connecting the amplifiers. Grounded MODE selects Class AB.</text>
 </svg>

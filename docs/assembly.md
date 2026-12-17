@@ -1,41 +1,37 @@
 # Assemble the tester
 
-Use the [parts list](parts.md), [breadboard wiring diagram](assembly.svg) and [electrical schematic](circuit.svg). The layout below uses the numbered five-hole strips on a full-size solderless breadboard. A–E and F–J are separate banks. Orient A–E toward the rear and the column numbers increasing from the speaker toward the USB-C input.
+Use the [parts list](parts.md), [circuit schematic](circuit.svg), [breadboard wiring diagram](assembly.svg) and [physical rendering](physical-render.svg). Orient the board with A–E at the rear, F–J at the front and numbers increasing from the speaker toward the USB-C input. The two banks are separate.
 
-## Mount and connect the modules
+## Mount the modules
 
-1. Set the breadboard on a nonconductive surface. Place the Grove Speaker at the left end with the grille up. Dry-fit the red LED in **I16 and I17**, beside the speaker housing with a few millimetres of clearance. Check from the participant's viewing position that the whole LED lens is visible. Secure the speaker PCB with removable insulating foam tape, leaving the speaker opening, gain trim and LED holes clear.
-2. Mount the M5Stack A162 at the right end with its USB-C socket accessible. Use foam tape, keep its exposed plugs clear of conductive surfaces and secure the USB-C cable. Follow the [power checks](usb-power.md) before attaching the circuit.
-3. With laptop and USB-C disconnected, connect the 3.5 mm screw-terminal plug to three solid-core leads. Use continuity to identify **tip** (left) to **A22**, **ring** (right) to **J34**, and **sleeve** to ground. Secure the leads so they cannot pull out of the breadboard or put weight on the laptop jack.
-4. Use a Grove-compatible male-jumper lead for the speaker. Connect **pin 1 (SIG)** to **B22**, **pin 3 (red)** to +5 V and **pin 4 (black)** to ground. Insulate the unused pin 2 tip. Identify signal by pin position. Signal wire colours vary with the lead. Check that the plug seats securely in each module.
+1. With the laptop disconnected, dry-fit one Waveshare cavity speaker at the left end, grille up. Put the LED in **I16 and I17** just beside the housing. Leave a visible gap and check from the participant's position that the whole lens is exposed. Tape the speaker housing down with removable insulating foam tape, leaving the grille clear. Preserve the source spacing and orientation across units.
+2. Label the two fixed-gain PAM8406 boards **Sound** and **Light**. Dry-fit them flat side by side, with Sound nearer the speaker and the A162 at the right end. Leave the LED strips and rear audio input strips at columns 16–18 exposed. Orient the boards so the two stereo input plugs, both used output blocks and the A162 USB-C plug can be inserted. Lay out the wires before applying tape.
+3. Solder one insulated lead to each board's **VCC, GND and MODE** at K3. Confirm pad names on the PCB. Connect both VCC leads to +5 V. Connect each board's GND and MODE to the ground rail to fix Class AB operation. Leave MUTE and SHDN open. Use short separate power and return wires for each board. Secure the boards with insulating foam pads that keep protruding solder joints clear of the breadboard. [Amplifier pinout](https://docs.soldered.com/pam8406/hardware/)
+4. Mount the A162 with its USB-C socket accessible. Its Grove pins 3 and 4 feed the same +5 V and ground rail sections used by the amplifier leads. Bridge a split rail if necessary and confirm continuity. Secure the USB-C lead and follow the [5 V power guide](usb-power.md).
 
-## Fit the timer and LED driver
+## Split the stereo audio
 
-Place the **ICM7555IPAZ** across the centre gap at columns **27–30**, with its notch toward the speaker. The front pins from left to right are **1–4** in F27–F30. The rear pins from right to left are **5–8** in E30–E27. Keep each lead in its own hole. The following positions correspond to the [wiring diagram](assembly.svg).
+Use three solderless stereo screw-terminal plugs. Identify tip, ring and sleeve with a continuity meter. Label the plugs **USB audio**, **Sound** and **Light**. The USB audio plug goes into the adapter. The Sound and Light plugs go into K1 on their respective boards. Route each signal with its sleeve return and secure the leads near the plugs.
 
-| Component | Breadboard positions |
+| Rear terminal strip | Cable connections |
 | --- | --- |
-| C1, 100 nF input coupling | H34 to H32 |
-| R1, 4.7 kΩ input series | H32 to H28 |
-| RV1, 100 kΩ linear trigger trim | Outer legs G39 and G43, centre wiper G41 |
-| R2, 100 kΩ timing | A29 to A34 |
-| R3, 100 kΩ timing | B34 to B38 |
-| C2, 100 nF timing | D29 to D24 |
-| C3, 100 nF supply bypass | C27 to C25 |
-| R4, 4.7 kΩ base | H24 to H20 |
-| Q1, 2N3904 | Emitter G19, base G20, collector G21 |
-| R5, 1 kΩ LED current limit | H12 to H16 |
-| D1, red LED | Anode I16, cathode I17 |
+| A16–E16 | USB audio tip at A16, Sound tip at B16 |
+| A17–E17 | USB audio ring at A17, Light tip at B17 |
+| A18–E18 | USB audio sleeve at A18, Sound sleeve at B18 and ring at C18, Light sleeve at D18 and ring at E18 |
 
-Identify Q1's three leads from the part marking and pinout before insertion. Arrange the legs to match the table. For the specified diffused LED, the short leg and flat side identify the cathode. Fit the LED fully outside the speaker footprint and route wires clear of the lens.
+Each amplifier receives its signal at its left input. Its unused right input goes to audio common. Keep these rear audio strips separate from the front LED strips.
 
-| Jumper purpose | Links |
+## Connect the loads
+
+1. Use one Waveshare speaker from the prewired pair. With power off, identify that speaker's two wires, remove the shared plug and strip the two selected ends. Clamp them into **Sound K5 L+ and L−**. Leave the spare speaker disconnected and mount each fitted speaker in the same orientation.
+2. Build the LED branch using three distinct five-hole strips of the front bank.
+
+| Front terminal strip | Connections |
 | --- | --- |
-| Timer power and reset | A27 to +5 V, J30 to +5 V, J27 to ground |
-| Timing node and supply | C28 to C29, A38 to +5 V, A24 to ground |
-| Bypass return | A25 to ground |
-| Trigger trim | J39 to +5 V, J43 to ground, I41 to I28 |
-| Transistor drive and return | I29 to I24, J19 to ground |
-| LED connections | H21 to H17, J12 to +5 V |
+| F12–J12 | **Light K5 L+** to J12, 470 Ω resistor end at G12 |
+| F16–J16 | Other resistor end at G16, LED anode at I16, 1N4148 cathode (stripe) at H16 |
+| F17–J17 | LED cathode at I17, 1N4148 anode at H17, **Light K5 L−** to J17 |
 
-Timer pin 5 (E30) is open. Use either power rail pair for short runs after checking the two pairs are connected with the correct polarity. Keep the speaker power and return wires close together. Check each node and power connection with a continuity meter before plugging in the charger. Follow the [commissioning guide](commissioning.md) to set the trigger bias and output level and to measure timing.
+Stand the diode upright over H16 with its striped end toward H16. Fold the other lead back into H17 and insulate the bend if it could touch nearby leads. The red LED's shorter lead goes in I17. The diode and LED face opposite directions, with the resistor in series on both half-cycles. Keep wiring clear of the lens and grille.
+
+**Both K5 outputs are bridged.** Connect each load across its own floating + and − pair. Keep all four outputs isolated from the supply rails and the other board's outputs. Leave both unused K4 outputs open. With power disconnected, check for shorts and confirm each MODE pin has continuity to ground. Follow the [commissioning guide](commissioning.md) before presenting stimuli.

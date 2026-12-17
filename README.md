@@ -1,25 +1,25 @@
 # Audiovisual Simultaneity Hardware
 
-A solderless apparatus for presenting a sound and a red flash at programmable offsets. A laptop plays a stereo PCM waveform through its wired 3.5 mm headphone output. The left channel drives a Seeed Grove Speaker. A short right-channel trigger starts an ICM7555 timer pulse that switches the red LED. The channels share the laptop's audio clock. The nominal flash lasts 22 ms.
+A breadboard apparatus for presenting sound and red light at programmable offsets. A laptop plays a stereo PCM waveform through a specified USB audio adapter. Two separate fixed-gain PAM8406 modules in Class AB drive an 8 Ω speaker from the left channel and a red LED from the right. The LED branch uses a 470 Ω resistor and a reverse-protection diode. The two stimuli share the audio adapter's sample clock.
 
-Power the tester from a **standard 5 V USB-C charger** through the M5Stack A162 Grove Converter. The parts for one build are listed at The Pi Hut. [USB-C power setup](docs/usb-power.md) · [Parts list and prices](docs/parts.md)
+Power both amplifiers from **5 V** on a second laptop USB-C port through the A162, after checking the port capacity. The build uses six solder joints at the two amplifiers’ power and mode pads. The remaining wiring uses fitted connectors, screw terminals and the breadboard. Sound and light levels are set digitally and checked at fixed measurement positions. [Parts list](docs/parts.md) · [Power wiring](docs/usb-power.md)
 
-![Breadboard assembly with the red LED next to the Grove Speaker and a direct 5 V USB-C input](docs/physical-render.svg)
+![Fixed-gain breadboard layout with the red LED beside the speaker and a USB audio adapter feeding the two amplifier boards](docs/physical-render.svg)
 
-1. [Parts list](docs/parts.md)
-2. [Assembly instructions](docs/assembly.md)
-3. [USB-C power wiring](docs/usb-power.md)
-4. [Commissioning and timing checks](docs/commissioning.md)
+1. [Parts, prices and USB audio adapters](docs/parts.md)
+2. [Assembly and mounting](docs/assembly.md)
+3. [Commissioning, intensity matching and timing](docs/commissioning.md)
 
 ## Editable drawings
 
-- [Electrical schematic](docs/circuit.svg) shows the sound path, the timer and LED driver, and the 5 V supply.
-- [Solderless wiring diagram](docs/assembly.svg) shows the breadboard connections.
-- [Physical rendering](docs/physical-render.svg) shows the placement of the LED, speaker and USB-C input.
+- [Circuit schematic](docs/circuit.svg)
+- [Breadboard wiring](docs/assembly.svg)
+- [Physical rendering](docs/physical-render.svg)
+- [5 V power wiring](docs/usb-power.svg)
 
-Set **system output volume to 100%** on Windows or macOS with **playback stopped and the speaker trim at minimum**. Set the speaker level and LED trigger threshold during commissioning. Measure the optical and acoustic onsets together and check for cross-cues before collecting data. This redesign awaits bench validation.
+Set the selected USB audio output to **100%** on Windows or macOS with playback stopped, then start with low digital stimulus amplitudes. The right-channel burst produces a train of light pulses. Measure the light and sound intensities and onsets, and check for cross-cues before collecting data. This revision awaits bench validation.
 
-The use of a common sound card for stimulus generation and physical sensors for calibration follows [Di Luca, Machulla and Ernst (2009), Figure 3](https://massimilianodiluca.info/publication/di-luca-2009/Di-Luca-2009.pdf#page=4).
+The use of a common sound card for stimulus generation and physical sensors for timing calibration follows [Di Luca, Machulla and Ernst (2009), Figure 3](https://massimilianodiluca.info/publication/di-luca-2009/Di-Luca-2009.pdf#page=4).
 
 ## Open hardware
 
