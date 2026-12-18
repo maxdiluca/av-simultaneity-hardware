@@ -6,10 +6,12 @@
     3.5 millimetre stereo lead from its green headphone output to the K1 input on
     the Soldered SOL-333269 PAM8406. The tip carries left audio, the ring carries
     right audio and the sleeve carries audio ground. An Adafruit 4448 cable from
-    a second laptop USB-A port supplies five volts and ground to K3 through two
-    male jumper half-leads. Insulate its two unused data wires separately.
-    Connect MODE to K3 ground with a short soldered strap for Class AB and leave
-    MUTE and SHDN open. Connect an 8 ohm, 2 watt speaker and a 100 ohm
+    a second laptop USB-A port supplies five volts and ground through its red and
+    black female sockets. Plug those sockets directly onto a two-position
+    2.54 millimetre male header at K3 VCC and GND. Cap the two unused data
+    sockets separately. Solder a short insulated strap from MODE to GND on
+    the underside for Class AB and leave MUTE and SHDN open. Connect an
+    8 ohm, 2 watt speaker and a 100 ohm
     quarter-watt series resistor across K5 L plus and L minus. Across K4, connect
     R plus through 470 ohms to the red LED anode and join the LED cathode to
     R minus. Connect the 1N4148 reverse-parallel across the LED with its cathode
@@ -28,6 +30,7 @@
     .panel { fill: #f2f6fa; stroke: #d9e3ec; stroke-width: 1.4; }
     .card { fill: #fff; stroke: #a8bacb; stroke-width: 1.6; }
     .wire { fill: none; stroke: #263c51; stroke-width: 2.6; stroke-linecap: round; stroke-linejoin: round; }
+    .strap { stroke-dasharray: 4 3; }
     .pwr { stroke: #a64824; }
     .gnd { stroke: #526171; }
     .left { stroke: #276e91; }
@@ -120,22 +123,24 @@
     <text x="953" y="555" class="small muted">The 470 Ω resistor limits current in both directions.</text>
   </g>
 
-  <g aria-label="Power from second laptop USB-A port through Adafruit 4448, with data leads individually insulated">
+  <g aria-label="Adafruit 4448 female power sockets plug onto the two-pin K3 header. MODE is strapped to GND beneath the board.">
     <rect x="36" y="478" width="312" height="175" rx="12" class="card"/>
     <text x="53" y="511" class="heading">Adafruit 4448 breakout</text>
     <text x="53" y="538" class="small muted">Laptop USB-A power port</text>
     <text x="53" y="579" class="label pwr-text">Red · +5 V</text>
     <text x="53" y="607" class="label gnd-text">Black · GND</text>
-    <text x="53" y="634" class="small muted">Insulate D+ and D− separately.</text>
-    <text x="373" y="552" class="small muted">Two male jumper half-leads</text>
-    <path d="M348 573H665V566" class="wire pwr"/>
-    <path d="M348 601H816V566M741 601V566" class="wire gnd"/>
-    <circle cx="741" cy="601" r="4.5" class="junction"/>
+    <text x="53" y="634" class="small muted">Cap D+ and D− separately.</text>
+    <text x="373" y="552" class="small muted">4448 sockets plug directly onto K3.</text>
+    <path d="M348 573H600V614H665V566" class="wire pwr"/>
+    <path d="M348 601H539V642H741V566" class="wire gnd"/>
+    <path d="M741 566V574H816V566" class="wire gnd strap"/>
     <rect x="660" y="561" width="10" height="10" class="solder-pad"/>
     <rect x="736" y="561" width="10" height="10" class="solder-pad"/>
     <rect x="811" y="561" width="10" height="10" class="solder-pad"/>
-    <text x="541" y="628" class="small muted">Three square pads mark the solder joints.</text>
-    <text x="891" y="606" class="label gnd-text">Short strap from MODE to GND selects Class AB.</text>
+    <rect x="657" y="581" width="16" height="14" rx="3" class="symbol pwr"/>
+    <rect x="733" y="581" width="16" height="14" rx="3" class="symbol gnd"/>
+    <text x="562" y="663" class="small muted">2.54 mm male header at VCC and GND.</text>
+    <text x="857" y="608" class="label gnd-text">Insulated GND–MODE strap on the underside.</text>
   </g>
 
   <g aria-label="Floating bridge outputs and differential probing">

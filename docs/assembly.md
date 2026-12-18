@@ -4,14 +4,14 @@ Use the [parts list](parts.md), [circuit schematic](circuit.svg), [wiring and mo
 
 ## Mount the components
 
-1. Use a rigid insulating plate about **110 × 60 mm** or the larger acrylic plate in the parts list. Dry-fit the 38 × 38 mm amplifier at one end and the speaker with its grille facing the participant at the other. Leave the audio jack, K3 pads and output screw terminals accessible.
+1. Use a rigid insulating plate about **110 × 60 mm** or the larger acrylic plate in the parts list. Dry-fit the 38 × 38 mm amplifier at one end and the speaker with its grille facing the participant at the other. Leave the audio jack, K3 header and output screw terminals accessible.
 2. Put the red LED beside the speaker, with its lens fully visible from the participant position. Use a small insulating support to hold the lens upright and attach the support to the plate with insulating foam tape. Choose a fixed LED position and record its distance from the speaker centre for repeat builds.
-3. Mount the amplifier on insulating foam pads with clearance under solder joints and the speaker on foam tape with its grille and vents clear. Secure both incoming cable jackets to the plate with cable ties or strong adhesive tape for strain relief.
+3. After soldering the K3 header and MODE strap, mount the amplifier on insulating foam pads with clearance beneath the joints. Mount the speaker on foam tape with its grille and vents clear. Secure both incoming cable jackets to the plate with cable ties or strong adhesive tape for strain relief.
 
 ## Wire K3 power and the stereo input
 
-1. Prepare short insulated leads ending in one male pin each. Cut matching-colour male-to-male jumpers in half if needed. Solder the red lead to **K3 VCC** and the black lead to **K3 GND**. Solder a short insulated strap from **K3 MODE** to **K3 GND** for Class AB. Leave MUTE and SHDN open. [Amplifier pinout](https://docs.soldered.com/pam8406/hardware/)
-2. Connect the pigtail's red and black female sockets to the corresponding male leads. Insulate each connection individually. Cap the white and green data sockets separately. Follow the polarity and startup checks in the [USB-A power guide](usb-power.md).
+1. Use a two-position segment of a straight **2.54 mm male header**. Solder it into the adjacent **VCC** and **GND** holes at K3 with the long pins facing up. On the documented board, K3 reads VCC, GND, MUTE, SHDN, MODE from left to right when the output screw terminals are on the right and the audio jack is at the lower left. On the underside of the PCB, solder a short insulated strap from the **MODE** pad to the **GND** header joint for Class AB. Leave MUTE and SHDN open. [Amplifier pinout](https://docs.soldered.com/pam8406/hardware/)
+2. With the pigtail unplugged from the laptop, fit its **red female socket directly onto VCC** and its **black female socket directly onto GND**. Read the PCB labels before plugging them in. Cap the white and green data sockets separately and secure the cable so it cannot pull on the header. Follow the polarity and startup checks in the [USB-A power guide](usb-power.md).
 3. Connect the Vention adapter's headphone socket to **K1** with a stereo 3.5 mm plug-to-plug cable.
 
 ## Assemble the two loads

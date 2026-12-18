@@ -2,7 +2,7 @@
 
 A direct-wired prototype for presenting sound and red light at programmable offsets. A **Vention CDKHB USB-A audio adapter** with no physical volume controls plays stereo PCM. Its left channel drives an 8 Ω speaker through a fixed 100 Ω series resistor. Its right channel drives a red LED through a fixed 470 Ω resistor, with a 1N4148 protecting the LED on negative half-cycles. One fixed-gain PAM8406 stereo module in Class AB drives both loads on separate output pairs.
 
-A second **laptop USB-A port** supplies 5 V directly to the amplifier's K3 pads through a passive pigtail. The amplifier, speaker and unobstructed LED mount on a small insulating plate. The two insulated load assemblies plug into the amplifier's screw terminals. [USB-A power](docs/usb-power.md)
+A second **laptop USB-A port** supplies 5 V through a passive Adafruit 4448 pigtail whose red and black sockets plug directly onto a two-pin header at K3. The amplifier, speaker and unobstructed LED mount on a small insulating plate. The two insulated load assemblies plug into the amplifier's screw terminals. [USB-A power](docs/usb-power.md)
 
 ![Direct-wired tester on an insulating base, with the red LED beside the speaker and two laptop USB-A connections](docs/physical-render.svg)
 
