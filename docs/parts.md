@@ -18,9 +18,7 @@ UK price estimates use supplier listings checked on **17–18 December 2026**. P
 | | **Electronics subtotal** | | **£32.85** |
 | 1 pack | [Heat-shrink tubing assortment](https://thepihut.com/products/265-piece-ultimate-heat-shrink-kit), 104745. Use small sizes for the load joints and suitably sized separate caps for the unused USB data sockets. | The Pi Hut | £6.00 |
 | 1 roll | [6 mm insulating double-sided foam tape](https://thepihut.com/products/double-sided-foam-tape-10m), 103427. | The Pi Hut | £2.50 |
-| 1 | Rigid insulating offcut, about 110 × 60 mm. Use a small insulating foam block for the LED support and spare cable ties or strong adhesive tape for strain relief. | Workshop stock | — |
-| | **Total with heat-shrink and foam tape, using a workshop offcut** | | **£41.35** |
-| Optional | [Adafruit ADA275 acrylic mounting plate](https://thepihut.com/products/adafruit-plastic-mounting-plate-for-breadboard-and-arduino-rubber-feet), about 114 × 94 mm, with rubber feet. Use as the base. | The Pi Hut | £5.50 |
-| | **Total with the purchased mounting plate** | | **£46.85** |
+| As needed | Small insulating foam support for the LED and strong adhesive tape or a cable anchor for strain relief. | Workshop stock | — |
+| | **Total with heat-shrink and foam tape** | | **£41.35** |
 
 The 10-pack of [through-hole 1N4148 diodes](https://thepihut.com/products/1n4148-signal-diode-10-pack) was £1.50 and marked sold out. The basket above uses the in-stock assortment. [Vention model and photos](https://ventiontech.com/products/usb-external-sound-card) · [The Pi Hut delivery](https://thepihut.com/pages/delivery) · [ManThings delivery terms](https://manthings.uk/pages/free-delivery-terms-and-conditions)

@@ -4,9 +4,9 @@ Use the [parts list](parts.md), [circuit schematic](circuit.svg), [wiring and mo
 
 ## Mount the components
 
-1. Use a rigid insulating plate about **110 × 60 mm** or the larger acrylic plate in the parts list. Dry-fit the 38 × 38 mm amplifier at one end and the speaker with its grille facing the participant at the other. Leave the audio jack, K3 header and output screw terminals accessible.
-2. Put the red LED beside the speaker, with its lens fully visible from the participant position. Use a small insulating support to hold the lens upright and attach the support to the plate with insulating foam tape. Choose a fixed LED position and record its distance from the speaker centre for repeat builds.
-3. After soldering the K3 header and MODE strap, mount the amplifier on insulating foam pads with clearance beneath the joints. Mount the speaker on foam tape with its grille and vents clear. Secure both incoming cable jackets to the plate with cable ties or strong adhesive tape for strain relief.
+1. Arrange the components on a flat, nonconductive test surface. Lay out the speaker with its grille facing the participant and place the red LED beside it where the whole lens is visible. Leave the amplifier's audio jack, K3 header and screw terminals accessible.
+2. After soldering the K3 header and MODE strap, fix the amplifier to the test surface with individual insulating foam pads near its mounting holes. Leave clearance beneath the exposed underside joints. Fix the speaker with foam tape and keep its grille and vents clear. Hold the LED upright with a small insulating foam support. Record the speaker–LED spacing and orientation for repeat builds.
+3. Secure both incoming cable jackets to the test surface with strong adhesive tape or an existing cable anchor. Leave a little slack between the anchor and the amplifier connectors.
 
 ## Wire K3 power and the stereo input
 
@@ -16,7 +16,7 @@ Use the [parts list](parts.md), [circuit schematic](circuit.svg), [wiring and mo
 
 ## Assemble the two loads
 
-Slide heat-shrink tubing onto the leads before soldering. Insulate individual joints and exposed component leads, including the LED legs near the mounting plate. Use short 22 AWG solid-core insulated tails at the amplifier's screw terminals. Strip only enough wire to enter the clamp. Use one lead per terminal and check each connection with a light tug.
+Slide heat-shrink tubing onto the leads before soldering. Insulate individual joints and exposed component leads, including the LED legs near the foam support. Use short 22 AWG solid-core insulated tails at the amplifier's screw terminals. Strip only enough wire to enter the clamp. Use one lead per terminal and check each connection with a light tug.
 
 | Output | Connections |
 | --- | --- |

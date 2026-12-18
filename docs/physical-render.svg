@@ -1,8 +1,8 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1160" height="620" viewBox="0 0 1160 620" role="img" aria-labelledby="title description">
 <title id="title">Physical rendering of the fixed-gain audiovisual simultaneity tester</title>
-<desc id="description">Illustrative fixed-gain tester on a small insulating mounting plate. The cavity speaker and unobstructed red LED face the participant side by side. One PAM8406 stereo amplifier drives a 100-ohm series resistor and the speaker from K5, and a 470-ohm series resistor and the LED from K4. A 1N4148 diode spans the LED legs with reverse polarity. Each joint is insulated. A Vention CDKHB USB-A audio adapter supplies the 3.5 mm stereo input. A separate USB-A pigtail plugs directly into a soldered two-pin header at K3 VCC and GND. The unused white and green data sockets are individually capped beside the amplifier. An insulated underside strap connects MODE to GND.</desc>
+<desc id="description">Illustrative fixed-gain tester attached directly to the existing nonconductive test surface. The cavity speaker and unobstructed red LED face the participant side by side. One PAM8406 stereo amplifier drives a 100-ohm series resistor and the speaker from K5, and a 470-ohm series resistor and the LED from K4. A 1N4148 diode spans the LED legs with reverse polarity. Each joint is insulated. A Vention CDKHB USB-A audio adapter supplies the 3.5 mm stereo input. A separate USB-A pigtail plugs directly into a soldered two-pin header at K3 VCC and GND. The unused white and green data sockets are individually capped beside the amplifier. An insulated underside strap connects MODE to GND. Foam pads hold the components and a clip provides cable strain relief on the test surface.</desc>
 <defs>
-  <linearGradient id="base" x2="1" y2="1" gradientUnits="objectBoundingBox"><stop stop-color="#e8eef5"/><stop offset="1" stop-color="#c0ccda"/></linearGradient>
+  <radialGradient id="contact-shadow"><stop stop-color="#6c8196" stop-opacity=".28"/><stop offset=".65" stop-color="#6c8196" stop-opacity=".17"/><stop offset="1" stop-color="#6c8196" stop-opacity="0"/></radialGradient>
   <linearGradient id="grille" x2=".75" y2="1"><stop stop-color="#344557"/><stop offset=".45" stop-color="#253346"/><stop offset="1" stop-color="#141d2a"/></linearGradient>
   <linearGradient id="pcb" x2="1" y2="1"><stop stop-color="#2078b7"/><stop offset="1" stop-color="#114467"/></linearGradient>
   <linearGradient id="cable-metal" x2="0" y2="1"><stop stop-color="#a2afba"/><stop offset=".4" stop-color="#f2f5f5"/><stop offset=".7" stop-color="#9aabb9"/><stop offset="1" stop-color="#8495a6"/></linearGradient>
@@ -20,23 +20,26 @@
 </style>
 <rect width="1160" height="620" fill="#fff"/>
 <text x="34" y="55" class="title">Fixed-gain tester · physical layout</text>
-<text x="36" y="84" class="sub">Insulating plate with a fixed-gain stereo amplifier and two independent outputs.</text>
+<text x="36" y="84" class="sub">Fixed-gain stereo amplifier with separate outputs for sound and light.</text>
 <rect x="22" y="108" width="1116" height="489" rx="15" class="panel"/>
 
-<ellipse cx="418" cy="361" rx="276" ry="75" fill="#a8bbcc" opacity=".19"/>
-<g id="insulating-base" aria-label="Approx. 110 by 60 mm plastic or acrylic base">
-<polygon points="666.6,363.6 505.1,435.0 505.1,442.4 666.6,371.0" fill="#aabdcc" stroke="#829bab" stroke-width="1" stroke-linejoin="round"/>
-<polygon points="167.2,304.8 505.1,435.0 505.1,442.4 167.2,312.2" fill="#bccbd6" stroke="#829bab" stroke-width="1" stroke-linejoin="round"/>
-<polygon points="328.7,233.4 666.6,363.6 505.1,435.0 167.2,304.8" fill="url(#base)" stroke="#829bab" stroke-width="1" stroke-linejoin="round"/>
-<g transform="matrix(1.09 .42 -.95 .42 328.7 233.2)"><rect x="3" y="3" width="304" height="164" fill="none" stroke="#eef4f9" opacity=".9"/></g>
+<g id="component-shadows" aria-label="Shadows under the individual components on the test surface">
+<g transform="matrix(1.09 .42 -.95 .42 314.3 287.8)"><ellipse rx="60" ry="39" fill="url(#contact-shadow)"/></g>
+<g transform="matrix(1.09 .42 -.95 .42 310.5 350.8)"><ellipse rx="24" ry="19" fill="url(#contact-shadow)"/></g>
+<g transform="matrix(1.09 .42 -.95 .42 493.9 368.0)"><ellipse rx="74" ry="72" fill="url(#contact-shadow)"/></g>
+<g transform="matrix(1.09 .42 -.95 .42 620.5 368.9)"><ellipse rx="17" ry="17" fill="url(#contact-shadow)"/></g>
+<g transform="matrix(1.09 .42 -.95 .42 599.4 382.7)"><ellipse rx="15" ry="24" fill="url(#contact-shadow)"/></g>
 </g>
-<g id="mounts" aria-label="Insulating foam pads beneath the speaker and amplifier">
-<polygon points="378.9,286.4 330.4,307.9 330.4,311.1 378.9,289.7" fill="#b6a58b" stroke="#af9e7c" stroke-width="1" stroke-linejoin="round"/>
-<polygon points="247.6,275.9 330.4,307.9 330.4,311.1 247.6,279.2" fill="#cebfa1" stroke="#af9e7c" stroke-width="1" stroke-linejoin="round"/>
-<polygon points="296.0,254.5 378.9,286.4 330.4,307.9 247.6,275.9" fill="#eee4cb" stroke="#af9e7c" stroke-width="1" stroke-linejoin="round"/>
-<polygon points="600.5,361.6 502.7,404.9 502.7,408.1 600.5,364.9" fill="#b6a58b" stroke="#af9e7c" stroke-width="1" stroke-linejoin="round"/>
-<polygon points="389.3,361.2 502.7,404.9 502.7,408.1 389.3,364.4" fill="#cebfa1" stroke="#af9e7c" stroke-width="1" stroke-linejoin="round"/>
-<polygon points="487.1,317.9 600.5,361.6 502.7,404.9 389.3,361.2" fill="#eee4cb" stroke="#af9e7c" stroke-width="1" stroke-linejoin="round"/>
+<g id="mounts" aria-label="Insulating foam pads beneath the speaker, LED holder and amplifier">
+<polygon points="386.4,288.5 332.2,312.5 332.2,315.7 386.4,291.8" fill="#b6a58b" stroke="#af9e7c" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="239.6,276.8 332.2,312.5 332.2,315.7 239.6,280.0" fill="#cebfa1" stroke="#af9e7c" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="293.7,252.8 386.4,288.5 332.2,312.5 239.6,276.8" fill="#eee4cb" stroke="#af9e7c" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="511.3,334.3 418.2,375.5 418.2,378.7 511.3,337.6" fill="#b6a58b" stroke="#af9e7c" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="389.9,364.6 418.2,375.5 418.2,378.7 389.9,367.8" fill="#cebfa1" stroke="#af9e7c" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="483.0,323.4 511.3,334.3 418.2,375.5 389.9,364.6" fill="#eee4cb" stroke="#af9e7c" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="584.3,362.5 491.2,403.6 491.2,406.9 584.3,365.7" fill="#b6a58b" stroke="#af9e7c" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="462.9,392.7 491.2,403.6 491.2,406.9 462.9,395.9" fill="#cebfa1" stroke="#af9e7c" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="556.0,351.5 584.3,362.5 491.2,403.6 462.9,392.7" fill="#eee4cb" stroke="#af9e7c" stroke-width="1" stroke-linejoin="round"/>
 <polygon points="333.9,346.9 313.9,355.7 313.9,359.0 333.9,350.2" fill="#b6a58b" stroke="#af9e7c" stroke-width="1" stroke-linejoin="round"/>
 <polygon points="284.5,344.4 313.9,355.7 313.9,359.0 284.5,347.6" fill="#cebfa1" stroke="#af9e7c" stroke-width="1" stroke-linejoin="round"/>
 <polygon points="304.5,335.6 333.9,346.9 313.9,355.7 284.5,344.4" fill="#eee4cb" stroke="#af9e7c" stroke-width="1" stroke-linejoin="round"/>
@@ -260,18 +263,14 @@
 <circle cx="582.9" cy="379.4" r="3.4" class="target"/>
 <text x="817" y="363" class="label">Data sockets capped separately</text>
 <text x="817" y="383" class="small">White and green leads</text>
-<path d="M162.0 446.0L223.0 446.0L240.2 336.0" class="leader"/>
-<circle cx="240.2" cy="336.0" r="3.4" class="target"/>
-<text x="50" y="454" class="label">Insulating plate</text>
-<text x="50" y="474" class="small">About 110 × 60 mm · foam tape mounts</text>
 <path d="M456.0 486.0L434.0 486.0L426.0 412.0L388.2 321.7" class="leader"/>
 <circle cx="388.2" cy="321.7" r="3.4" class="target"/>
 <text x="465" y="491" class="label">Speaker series resistor</text>
 <text x="465" y="511" class="small">100 Ω under heat-shrink</text>
-<path d="M620.0 415.0L612.0 415.0L623.4 359.6" class="leader"/>
+<path d="M603.0 418.0L595.0 418.0L623.4 359.6" class="leader"/>
 <circle cx="623.4" cy="359.6" r="3.4" class="target"/>
-<text x="625" y="420" class="label">Strain relief</text>
-<text x="625" y="440" class="small">Cable clip on base</text>
+<text x="608" y="423" class="label">Strain relief</text>
+<text x="608" y="443" class="small">Clip on test surface</text>
 <path d="M643.0 240.0L615.0 244.0L551.4 321.0" class="leader"/>
 <circle cx="551.4" cy="321.0" r="3.4" class="target"/>
 <text x="649" y="232" class="label">Pigtail plugs into K3</text>
